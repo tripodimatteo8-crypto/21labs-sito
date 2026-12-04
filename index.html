@@ -2034,11 +2034,16 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
     aggiorna();
   }
 
-  avanti.addEventListener('click', function () { mostra(corrente + 1); });
-  indietro.addEventListener('click', function () { mostra(corrente - 1); });
+  // Cambiando passo il modulo si accorcia: riporta in vista l'inizio del calcolatore
+  function vaiAlPasso(i) {
+    mostra(i);
+    if (form.getBoundingClientRect().top < 72) form.scrollIntoView({ block: 'start' });
+  }
+  avanti.addEventListener('click', function () { vaiAlPasso(corrente + 1); });
+  indietro.addEventListener('click', function () { vaiAlPasso(corrente - 1); });
   form.addEventListener('input', aggiorna);
   form.addEventListener('change', aggiorna);
-  form.addEventListener('submit', function (e) { e.preventDefault(); if (corrente < passi.length - 1) mostra(corrente + 1); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); if (corrente < passi.length - 1) vaiAlPasso(corrente + 1); });
 
   // I link "Chiedi la bozza" delle tessere spuntano il servizio nel preventivo
   [].forEach.call(document.querySelectorAll('[data-servizio]'), function (link) {
