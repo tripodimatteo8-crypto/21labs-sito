@@ -2310,7 +2310,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   <a class="cta-wa" data-wa href="https://wa.me/393471903026?text=Ciao%2021Labs!%20Vorrei%20la%20bozza%20gratuita%20del%20mio%20sito.">WhatsApp</a>
 </div>
 <div class="consenso" id="consenso" role="dialog" aria-labelledby="consenso-testo" hidden>
-  <p id="consenso-testo">Usiamo statistiche anonime (Google Analytics) per capire quali pagine funzionano. Le attiviamo solo se sei d'accordo. <a href="cookie.html">Cookie policy</a></p>
+  <p id="consenso-testo">Usiamo Google Analytics e Google Ads per contare le visite e capire quali annunci ci portano richieste. Niente pubblicità personalizzata. Li attiviamo solo se sei d'accordo. <a href="cookie.html">Cookie policy</a></p>
   <div class="consenso-azioni"><button type="button" data-consenso="no">Rifiuta</button><button type="button" class="si" data-consenso="si">Accetta</button></div>
 </div>
 <script>
@@ -2324,13 +2324,20 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
     if (window.gtag) return;
     var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
     window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
-    gtag('js', new Date()); gtag('config', GA_ID, { anonymize_ip: true });
+    // Consent Mode v2: misura visite e conversioni, mai pubblicità personalizzata
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
   }
   function scelta() { try { return localStorage.getItem(CHIAVE); } catch (e) { return null; } }
   function salva(v) { try { localStorage.setItem(CHIAVE, v); } catch (e) {} banner.hidden = true; if (v === 'si') carica(); }
   [].forEach.call(banner.querySelectorAll('[data-consenso]'), function (b) { b.addEventListener('click', function () { salva(b.getAttribute('data-consenso')); }); });
   document.querySelector('[data-preferenze-cookie]').addEventListener('click', function (e) { e.preventDefault(); banner.hidden = false; });
   if (scelta() === 'si') carica(); else if (!scelta()) banner.hidden = false;
+  // Anche la chiamata dal sito conta come contatto
+  [].forEach.call(document.querySelectorAll('a[href^="tel:"]'), function (a) {
+    a.addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'generate_lead', { canale: 'telefono' }); });
+  });
 })();
 </script>
 </body>
