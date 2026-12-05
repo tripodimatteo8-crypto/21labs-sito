@@ -581,7 +581,7 @@ function attivaConfronto(box) {
   function parquetScelto() { var r = document.querySelector('input[name="parquet"]:checked'); return r ? r.value : null; }
   function aggiornaPulsante() {
     genera.disabled = !foto || inCorso;
-    nota.textContent = !foto ? 'Prima scegli o carica una stanza.' : (inCorso ? 'Ci vogliono circa 10-20 secondi.' : 'Pronto: ' + NOMI[parquetScelto()] + '.');
+    nota.textContent = !foto ? 'Prima scegli o carica una stanza.' : (inCorso ? 'Ci vogliono circa 20-40 secondi.' : 'Pronto: ' + NOMI[parquetScelto()] + '.');
   }
   function mostraMessaggio(tipo, codice) {
     var m = MESSAGGI[codice] || MESSAGGI.server;
