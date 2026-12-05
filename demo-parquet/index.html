@@ -113,8 +113,17 @@ h2 { color: var(--rosso); font-size: clamp(36px, 6.2vw, 72px); text-wrap: balanc
 .carica-zona svg { width: 34px; height: 34px; }
 .carica-zona strong { font-size: 17px; }
 .carica-zona small { color: var(--testo-tenue); font-size: 13px; }
-.carica-zona input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
-.carica-zona:has(input:focus-visible) { outline: 3px solid #FFB800; outline-offset: 3px; }
+.carica-zona { cursor: default; overflow: hidden; }
+.carica-zona .zona-vuota { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.zona-bottoni { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 8px; position: relative; z-index: 1; }
+.zona-bottoni .pillola { position: relative; }
+.zona-bottoni input { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.zona-bottoni .pillola:has(input:focus-visible) { outline: 3px solid #FFB800; outline-offset: 3px; }
+#zona-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.carica-zona.piena { border-style: solid; border-color: var(--rosso); justify-content: flex-end; padding: 12px; }
+.carica-zona.piena .zona-vuota { display: none; }
+.carica-zona.piena::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgba(43,28,18,.55)); pointer-events: none; }
+@media (pointer: fine) { .solo-telefono { display: none !important; } }
 .esempi-stanze { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .esempi-stanze p { grid-column: 1 / -1; margin: 0 0 2px; font-weight: 700; font-size: 15px; color: var(--testo-tenue); }
 .stanza { position: relative; padding: 0; border: 2px solid transparent; border-radius: 14px; overflow: hidden; background: var(--velo); cursor: pointer; aspect-ratio: 3 / 2; }
@@ -123,15 +132,15 @@ h2 { color: var(--rosso); font-size: clamp(36px, 6.2vw, 72px); text-wrap: balanc
 .stanza[aria-pressed="true"] { border-color: var(--rosso); box-shadow: 0 0 0 2px var(--rosso); }
 .nota-privacy { display: flex; gap: 8px; align-items: flex-start; margin: 12px 0 0; font-size: 14px; color: var(--testo-tenue); }
 .nota-privacy svg { flex: none; width: 18px; height: 18px; margin-top: 2px; }
-.catalogo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0; padding: 0; border: 0; }
+.catalogo { display: grid; grid-template-columns: repeat(8, 1fr); gap: 10px; margin: 0; padding: 0; border: 0; }
 .catalogo legend { padding: 0; }
-.campione { position: relative; display: block; cursor: pointer; border-radius: 16px; background: var(--velo); padding: 8px 8px 10px; border: 2px solid transparent; transition: transform .15s ease; }
+.campione { position: relative; display: block; cursor: pointer; border-radius: 12px; background: var(--velo); padding: 5px 5px 7px; border: 2px solid transparent; transition: transform .15s ease; }
 .campione:hover { transform: translateY(-2px); }
 .campione input { position: absolute; opacity: 0; }
-.campione img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
-.campione span { display: block; margin-top: 8px; font-size: 14px; font-weight: 700; line-height: 1.2; color: var(--blu); }
+.campione img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+.campione span { display: block; margin-top: 6px; font-size: 12px; font-weight: 700; line-height: 1.2; color: var(--blu); }
 .campione:has(input:checked) { border-color: var(--rosso); background: #F6E0CC; }
-.campione:has(input:checked)::after { content: "✓"; position: absolute; top: 14px; right: 14px; width: 26px; height: 26px; border-radius: 50%; background: var(--rosso); color: #fff; display: grid; place-items: center; font-weight: 900; font-size: 14px; }
+.campione:has(input:checked)::after { content: "✓"; position: absolute; top: 9px; right: 9px; width: 20px; height: 20px; border-radius: 50%; background: var(--rosso); color: #fff; display: grid; place-items: center; font-weight: 900; font-size: 11px; }
 .campione:has(input:focus-visible) { outline: 3px solid #FFB800; outline-offset: 2px; }
 .genera-riga { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
 .genera-riga .pillola { min-width: 240px; font-size: 18px; }
@@ -227,16 +236,18 @@ h2 { color: var(--rosso); font-size: clamp(36px, 6.2vw, 72px); text-wrap: balanc
   .passi { grid-template-columns: 1fr; }
   .galleria { grid-template-columns: 1fr; }
   .carica { grid-template-columns: 1fr; }
+  .catalogo { grid-template-columns: repeat(4, 1fr); }
 }
 @media (max-width: 640px) {
   body { font-size: 16px; padding-bottom: 76px; }
   .barra .pillola { display: none; }
-  .catalogo { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .catalogo { grid-template-columns: repeat(4, 1fr); gap: 7px; }
+  .campione span { font-size: 11px; }
   .griglia { grid-template-columns: 1fr; }
   .demo { border-radius: 22px; box-shadow: 6px 6px 0 var(--rosso); }
   .passi li, .scheda { box-shadow: 5px 5px 0 var(--rosso); }
   .genera-riga .pillola { width: 100%; }
-  .carica-zona { min-height: 120px; }
+  .carica-zona { min-height: 190px; }
   .cta-mobile { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(74, 50, 34, .97); border-top: 2px solid var(--blu-scuro); }
   .cta-mobile a { flex: 1; text-align: center; padding: 13px 10px; border-radius: 980px; font-weight: 700; text-decoration: none; color: #fff; }
   .cta-mobile .prova { background: var(--rosso-pieno); } .cta-mobile .wa { background: var(--verde-wa); }
@@ -315,12 +326,18 @@ h2 { color: var(--rosso); font-size: clamp(36px, 6.2vw, 72px); text-wrap: balanc
         <div class="fase">
           <p class="fase-titolo" id="t-foto"><b>1</b>scegli la stanza</p>
           <div class="carica">
-            <label class="carica-zona" id="zona">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
-              <strong>Carica una foto</strong>
-              <small>JPG, PNG o HEIC, fino a 10 MB</small>
-              <input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif" aria-describedby="nota-foto">
-            </label>
+            <div class="carica-zona" id="zona">
+              <img id="zona-foto" alt="La foto della stanza che hai scelto" hidden>
+              <div class="zona-vuota">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8.5 7l1.5-2.5h4L15.5 7"/></svg>
+                <strong>La foto della tua stanza</strong>
+                <small>Con il pavimento in vista · JPG, PNG o HEIC, fino a 10 MB</small>
+              </div>
+              <div class="zona-bottoni">
+                <label class="pillola piccola solo-telefono"><span id="testo-scatta">Scatta una foto</span><input type="file" id="file-camera" accept="image/*" capture="environment" aria-describedby="nota-foto"></label>
+                <label class="pillola piccola bianca"><span id="testo-galleria">Carica una foto</span><input type="file" id="file" accept="image/*" aria-describedby="nota-foto"></label>
+              </div>
+            </div>
             <div class="esempi-stanze" role="group" aria-label="Stanze di esempio">
               <p>Oppure usa una stanza di esempio</p>
               <button type="button" class="stanza" data-stanza="soggiorno" aria-pressed="false"><img src="media/stanze/soggiorno-mini.webp" width="480" height="320" alt="Soggiorno luminoso con divano e poltrona" loading="lazy"><span>Soggiorno</span></button>
@@ -573,7 +590,7 @@ function attivaConfronto(box) {
   var FRASI = ['Stiamo posando il parquet…', 'Misuriamo la stanza…', 'Allineiamo le doghe alla prospettiva…', 'Sistemiamo le ombre sotto i mobili…', 'Ultimi ritocchi…'];
 
   var $ = function (id) { return document.getElementById(id); };
-  var file = $('file'), zona = $('zona'), genera = $('genera'), nota = $('genera-nota'), risultato = $('risultato');
+  var file = $('file'), fileCamera = $('file-camera'), zona = $('zona'), zonaFoto = $('zona-foto'), genera = $('genera'), nota = $('genera-nota'), risultato = $('risultato');
   var fotoBase = $('foto-base'), posa = $('posa'), posaTesto = $('posa-testo'), confronto = $('confronto-risultato');
   var imgPrima = $('img-prima'), imgDopo = $('img-dopo'), azioni = $('azioni-risultato'), messaggio = $('messaggio'), anteprima = $('anteprima');
   var impostaConfronto = attivaConfronto(confronto);
@@ -608,15 +625,13 @@ function attivaConfronto(box) {
   async function daFile(f) {
     var nome = (f.name || '').toLowerCase(), tipo = f.type || '';
     var heic = /heic|heif/.test(tipo) || /\.(heic|heif)$/.test(nome);
-    if (!heic && !/^image\/(jpeg|png|webp)$/.test(tipo)) throw 'formato';
+    // Alcuni telefoni non dicono il tipo della foto appena scattata: in quel caso proviamo comunque ad aprirla
+    if (tipo && !/^image\//.test(tipo) && !heic) throw 'formato';
     if (f.size > PESO_MAX) throw 'peso';
     var blob = f;
-    try {
-      var bmp = await createImageBitmap(blob, { imageOrientation: 'from-image' });
-      return disegna(bmp, bmp.width, bmp.height);
-    } catch (e) {
-      if (!heic) throw 'foto';
-    }
+    var img = await decodifica(f);
+    if (img) return disegna(img, img.naturalWidth || img.width, img.naturalHeight || img.height);
+    if (!heic && tipo) throw 'foto';
     try {
       if (!window.heic2any) await caricaScript('heic2any.min.js');
       blob = await window.heic2any({ blob: f, toType: 'image/jpeg', quality: 0.9 });
@@ -624,6 +639,14 @@ function attivaConfronto(box) {
       var b2 = await createImageBitmap(blob);
       return disegna(b2, b2.width, b2.height);
     } catch (e) { throw 'heic'; }
+  }
+  // Apre la foto nel modo che il browser supporta: rotazione dalla foto, poi senza opzioni, poi come immagine normale
+  async function decodifica(blob) {
+    try { return await createImageBitmap(blob, { imageOrientation: 'from-image' }); } catch (e) {}
+    try { return await createImageBitmap(blob); } catch (e) {}
+    var url = URL.createObjectURL(blob);
+    try { var im = new Image(); im.src = url; await im.decode(); return im; } catch (e) { return null; }
+    finally { setTimeout(function () { URL.revokeObjectURL(url); }, 2000); }
   }
   async function daEsempio(nome) {
     var img = new Image(); img.decoding = 'async'; img.src = 'media/stanze/' + nome + '.webp';
@@ -634,19 +657,23 @@ function attivaConfronto(box) {
   function impostaFoto(f) {
     foto = f;
     fotoBase.src = f.dataUrl; fotoBase.width = f.w; fotoBase.height = f.h;
+    zonaFoto.src = f.dataUrl; zonaFoto.hidden = false; zona.classList.add('piena');
+    $('testo-scatta').textContent = 'Rifai la foto'; $('testo-galleria').textContent = 'Cambia foto';
     anteprima.hidden = false; confronto.hidden = true; azioni.hidden = true; messaggio.innerHTML = ''; posa.hidden = true;
-    risultato.hidden = false;
+    risultato.hidden = true;
     aggiornaPulsante();
   }
 
-  file.addEventListener('change', async function () {
-    var f = file.files && file.files[0]; if (!f) return;
+  async function daInput(input) {
+    var f = input.files && input.files[0]; if (!f) return;
     [].forEach.call(document.querySelectorAll('.stanza'), function (b) { b.setAttribute('aria-pressed', 'false'); });
     nota.textContent = 'Preparo la foto…';
     try { impostaFoto(await daFile(f)); traccia('demo_parquet_foto', { origine: 'caricata' }); }
-    catch (codice) { foto = null; aggiornaPulsante(); mostraMessaggio('errore', typeof codice === 'string' ? codice : 'foto'); anteprima.hidden = true; }
-    file.value = '';
-  });
+    catch (codice) { aggiornaPulsante(); mostraMessaggio('errore', typeof codice === 'string' ? codice : 'foto'); anteprima.hidden = true; confronto.hidden = true; azioni.hidden = true; messaggio.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    input.value = '';
+  }
+  file.addEventListener('change', function () { daInput(file); });
+  fileCamera.addEventListener('change', function () { daInput(fileCamera); });
   ['dragenter', 'dragover'].forEach(function (t) { zona.addEventListener(t, function (e) { e.preventDefault(); zona.classList.add('sopra'); }); });
   ['dragleave', 'drop'].forEach(function (t) { zona.addEventListener(t, function () { zona.classList.remove('sopra'); }); });
   zona.addEventListener('drop', function (e) { e.preventDefault(); if (e.dataTransfer.files[0]) { var dt = new DataTransfer(); dt.items.add(e.dataTransfer.files[0]); file.files = dt.files; file.dispatchEvent(new Event('change')); } });
@@ -701,7 +728,21 @@ function attivaConfronto(box) {
     $('catalogo').scrollIntoView({ block: 'start', behavior: 'smooth' });
     var r = document.querySelector('input[name="parquet"]:checked'); if (r) r.focus({ preventScroll: true });
   });
-  $('scarica').addEventListener('click', function () { traccia('demo_parquet_download'); });
+  $('scarica').addEventListener('click', function (e) {
+    traccia('demo_parquet_download');
+    var a = e.currentTarget;
+    // Sul telefono apriamo "Condividi / Salva immagine", come fanno le app; sul computer scarica il file
+    if (!navigator.canShare || !matchMedia('(pointer: coarse)').matches) return;
+    e.preventDefault();
+    fetch(a.href).then(function (r) { return r.blob(); }).then(function (blob) {
+      var f = new File([blob], a.download, { type: 'image/jpeg' });
+      if (!navigator.canShare({ files: [f] })) throw 0;
+      return navigator.share({ files: [f], title: 'Il tuo parquet' });
+    }).catch(function (err) {
+      if (err && err.name === 'AbortError') return;
+      var t = document.createElement('a'); t.href = a.href; t.download = a.download; document.body.appendChild(t); t.click(); t.remove();
+    });
+  });
   $('cambia-foto').addEventListener('click', function () { $('t-foto').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
 
   // Se il limite di oggi è già raggiunto, lo diciamo subito invece di far caricare la foto
