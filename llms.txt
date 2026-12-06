@@ -2,7 +2,7 @@
 
 > Agenzia web di Napoli: siti vetrina, e-commerce, prenotazioni online, gestionali su misura, app, automazioni e centralino con intelligenza artificiale per negozi, studi e piccole imprese. Prezzi fissi IVA inclusa, consulenza e bozza gratuite. Lavoriamo di persona a Napoli e provincia, a distanza nel resto d'Italia.
 
-Ultimo aggiornamento: 6 dicembre 2026.
+Ultimo aggiornamento: 6 dicembre 2026. Versione completa con il testo di tutte le pagine: https://www.21labs.it/llms-full.txt
 
 ## Prezzi (IVA inclusa)
 
@@ -55,6 +55,7 @@ Ultimo aggiornamento: 6 dicembre 2026.
 ## Pagine
 
 - [Home](https://www.21labs.it/): le quattro aree di servizio, settori, lavori, strumenti gratuiti, listino, preventivo online, domande frequenti
+- [Chi siamo](https://www.21labs.it/chi-siamo/): chi è 21Labs, titolare Matteo Tripodi, metodo, clienti, zone, contatti
 - [Tutti i servizi con i prezzi](https://www.21labs.it/servizi/): catalogo completo di 29 servizi in quattro aree (farti trovare, vendere online, lavorare meno, far tornare i clienti)
 - [Listino prezzi](https://www.21labs.it/#prezzi)
 - [Preventivo online](https://www.21labs.it/#preventivo)
@@ -66,6 +67,13 @@ Ultimo aggiornamento: 6 dicembre 2026.
 - [Ordini online senza commissioni per pizzerie e ristoranti](https://www.21labs.it/ordini-online-ristoranti-senza-commissioni/): sistema di ordini sul proprio sito da 990 €, confronto con le commissioni delle app di consegna
 - [Quanto costa un e-commerce su Shopify](https://www.21labs.it/quanto-costa-un-ecommerce-shopify/): tutti i costi, da realizzazione e manutenzione a canone Shopify e commissioni
 - [Gestionale su misura per piccole imprese](https://www.21labs.it/gestionale-su-misura-piccole-imprese/): moduli, prezzi, confronto con i software pronti in abbonamento
+- [Quanto costa un menu digitale con QR](https://www.21labs.it/quanto-costa-un-menu-digitale-qr/): da 290 €, senza canone, confronto con il menu in PDF
+- [Prenotazioni online per parrucchieri ed estetiste](https://www.21labs.it/prenotazioni-online-parrucchieri-estetisti/): da 699 €, Google Calendar, promemoria, acconto, confronto con le piattaforme
+- [Centralino con intelligenza artificiale per piccole imprese](https://www.21labs.it/centralino-intelligenza-artificiale-piccole-imprese/): da 120 € al mese più 600 € di attivazione, cosa fa, costo delle chiamate perse
+- [Da WooCommerce a Shopify senza perdere Google](https://www.21labs.it/passare-da-woocommerce-a-shopify/): cosa si trasferisce, redirect 301, passaggi, da 1.690 €
+- [Come farsi trovare su ChatGPT e sulle IA](https://www.21labs.it/come-farsi-trovare-su-chatgpt/): OAI-SearchBot, PerplexityBot, funzioni IA di Google, passi pratici
+- [Carta fedeltà digitale per negozi](https://www.21labs.it/carta-fedelta-digitale-negozi/): Apple Wallet e Google Wallet, gift card, da 590 €
+- [Tutte le guide](https://www.21labs.it/guide/)
 
 ## Contatti
 
