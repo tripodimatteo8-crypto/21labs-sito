@@ -1088,6 +1088,65 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 .incluso .pillola { background: #1A2BD8 !important; }
 .pillola { box-shadow: 4px 4px 0 #0B1270; } .pillola:hover { box-shadow: 6px 6px 0 #0B1270; }
 </style>
+<style>
+/* ---- Fatto per il tuo mestiere: settori + servizi IA ---- */
+.settori-scelta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: clamp(30px, 4vw, 48px) auto 0; max-width: 980px; padding: 0; list-style: none; }
+.settori-scelta button { font: 700 16px/1 var(--font); letter-spacing: -0.01em; padding: 13px 20px; border-radius: 980px; border: 2px solid #fff; background: transparent; color: #fff; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+.settori-scelta button:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #000080; }
+.settori-scelta button[aria-selected="true"] { background: #fff; color: var(--blu); box-shadow: 4px 4px 0 var(--rosso); border-color: #fff; }
+.settori-scelta button:focus-visible { outline: 3px solid #FFB800; outline-offset: 3px; }
+.settore { margin-top: 26px; background: var(--carta); color: #1A2BD8; border: 2px solid #000080; border-radius: 30px; box-shadow: 10px 10px 0 var(--rosso); padding: clamp(22px, 3.6vw, 44px); }
+.settore[hidden] { display: none; }
+.settore-testa { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px 40px; align-items: end; }
+.settore-testa h3 { color: var(--rosso); font-size: clamp(30px, 4.4vw, 54px); line-height: .92; margin: 0; }
+.settore-testa .problema { margin: 0; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; color: #3D3DC8; }
+.settore-testa .problema b { color: #1A2BD8; }
+.soluzioni { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: sol; }
+.soluzioni li { counter-increment: sol; position: relative; background: #fff; border: 2px solid #D6D9FF; border-radius: 22px; padding: 22px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
+.soluzioni li::before { content: "0" counter(sol); font-weight: 900; font-size: 15px; letter-spacing: .02em; color: var(--rosso); }
+.soluzioni b { font-size: 19px; line-height: 1.15; letter-spacing: -0.02em; }
+.soluzioni span { color: #3D3DC8; font-size: 15.5px; line-height: 1.4; flex: 1; }
+.soluzioni em { font-style: normal; font-weight: 800; font-size: 15px; color: #1A2BD8; background: #EEF0FF; border-radius: 980px; padding: 6px 12px; align-self: flex-start; font-variant-numeric: tabular-nums; }
+.settore-piede { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 26px; }
+.settore-piede p { margin: 0; font-size: 15px; color: #3D3DC8; max-width: 36em; }
+/* calcolatore commissioni (ristoranti) */
+.risparmio { margin-top: 22px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px 28px; align-items: center; background: #1A2BD8; color: #fff; border-radius: 22px; padding: 20px 22px; }
+.risparmio label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 8px; }
+.risparmio output { font-variant-numeric: tabular-nums; }
+.risparmio input[type="range"] { width: 100%; accent-color: var(--rosso); }
+.risparmio .riga-r { display: flex; justify-content: space-between; font-size: 13px; color: #C9CBFF; margin-top: 4px; }
+.risparmio .esito-r { text-align: right; }
+.risparmio .esito-r small { display: block; font-size: 14px; color: #C9CBFF; }
+.risparmio .esito-r strong { display: block; font-weight: 900; letter-spacing: -0.04em; font-size: clamp(36px, 5vw, 54px); line-height: 1; color: #fff; }
+.risparmio .esito-r strong span { color: #FFB3AB; }
+/* servizi IA nuovi */
+.nuovi { margin-top: clamp(72px, 9vw, 112px); }
+.nuovi-griglia { list-style: none; margin: clamp(30px, 4vw, 48px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.nuovo { position: relative; background: var(--carta); color: #1A2BD8; border: 2px solid #000080; border-radius: 24px; box-shadow: 6px 6px 0 var(--rosso); padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 8px; transition: transform .2s ease, box-shadow .2s ease; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .nuovo:hover { transform: translate(-3px, -3px) rotate(-.4deg); box-shadow: 9px 9px 0 var(--rosso); } }
+.nuovo .icona { width: 46px; height: 46px; border-radius: 14px; background: #1A2BD8; color: #fff; display: grid; place-items: center; }
+.nuovo .icona svg { width: 26px; height: 26px; }
+.nuovo h3 { color: var(--rosso) !important; font-size: clamp(22px, 2.3vw, 27px) !important; line-height: .98 !important; margin: 6px 0 0; }
+.nuovo p { margin: 0; color: #3D3DC8; font-size: 15.5px; line-height: 1.4; flex: 1; }
+.nuovo .prezzo { font-weight: 800; font-size: 15px; color: #1A2BD8; font-variant-numeric: tabular-nums; }
+.nuovo .badge { position: absolute; top: -12px; right: 16px; background: var(--rosso); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 5px 10px; border-radius: 980px; border: 2px solid #000080; transform: rotate(3deg); }
+.nuovo a { color: var(--rosso); font-weight: 700; font-size: 15px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.nuovi-invito { text-align: center; margin-top: 36px; }
+.nuovi-invito p { color: #fff; font-size: clamp(17px, 1.8vw, 20px); font-weight: 500; margin: 0 0 16px; }
+@media (max-width: 900px) {
+  .settore-testa, .risparmio { grid-template-columns: 1fr; }
+  .risparmio .esito-r { text-align: left; }
+  .soluzioni, .nuovi-griglia { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .settori-scelta { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding: 4px 16px 10px; scroll-snap-type: x mandatory; }
+  .settori-scelta::-webkit-scrollbar { display: none; }
+  .settori-scelta li { flex: none; scroll-snap-align: start; }
+  .settori-scelta button { padding: 11px 16px; font-size: 15px; }
+  .soluzioni, .nuovi-griglia { grid-template-columns: 1fr; }
+  .settore { box-shadow: 6px 6px 0 var(--rosso); border-radius: 24px; }
+}
+</style>
 </head>
 
 <body>
@@ -1097,6 +1156,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
     <a class="logo" href="#inizio" aria-label="21Labs, torna all'inizio"><span>21</span>Labs</a>
     <nav class="menu" aria-label="Menu principale">
       <a href="#servizi">Servizi</a>
+      <a href="#settori">Settori</a>
       <a href="#lavori">Lavori</a>
       <a href="#strumenti">Strumenti</a>
       <a href="#prezzi">Prezzi</a>
@@ -1412,6 +1472,158 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   </section>
 
   <!-- ===== Metodo ===== -->
+  <section class="sezione" id="settori" aria-labelledby="t-settori">
+    <div class="wrap">
+      <div class="testa">
+        <h2 id="t-settori">Fatto per il tuo mestiere.</h2>
+        <p>Scegli il tuo settore: ti mostriamo cosa farebbe guadagnare tempo e clienti proprio a te.</p>
+      </div>
+
+      <ul class="settori-scelta" role="tablist" aria-label="Scegli il tuo settore">
+        <li><button type="button" role="tab" id="tab-ristoranti" aria-controls="set-ristoranti" aria-selected="true">Ristoranti e bar</button></li>
+        <li><button type="button" role="tab" id="tab-studi" aria-controls="set-studi" aria-selected="false" tabindex="-1">Studi medici</button></li>
+        <li><button type="button" role="tab" id="tab-officine" aria-controls="set-officine" aria-selected="false" tabindex="-1">Officine</button></li>
+        <li><button type="button" role="tab" id="tab-artigiani" aria-controls="set-artigiani" aria-selected="false" tabindex="-1">Artigiani e impiantisti</button></li>
+        <li><button type="button" role="tab" id="tab-palestre" aria-controls="set-palestre" aria-selected="false" tabindex="-1">Palestre e corsi</button></li>
+        <li><button type="button" role="tab" id="tab-professionisti" aria-controls="set-professionisti" aria-selected="false" tabindex="-1">Studi professionali</button></li>
+        <li><button type="button" role="tab" id="tab-negozi" aria-controls="set-negozi" aria-selected="false" tabindex="-1">Negozi</button></li>
+        <li><button type="button" role="tab" id="tab-aziende" aria-controls="set-aziende" aria-selected="false" tabindex="-1">Aziende e grossisti</button></li>
+      </ul>
+
+      <div class="settore" role="tabpanel" id="set-ristoranti" aria-labelledby="tab-ristoranti">
+        <div class="settore-testa">
+          <h3>Ordini online, senza commissioni alle app.</h3>
+          <p class="problema">Ogni pizza venduta su un'app di consegne ti costa una fetta di guadagno. <b>Con gli ordini dal tuo sito, l'incasso resta tuo.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Ordini a domicilio e asporto dal tuo sito</b><span>Menu online, pagamento con carta o alla consegna, l'ordine ti arriva su WhatsApp o sulla stampante della cucina.</span><em>da 690 €</em></li>
+          <li><b>Menu con QR che aggiorni dal telefono</b><span>Cambi un prezzo o togli un piatto finito in 10 secondi. In italiano e in inglese per i turisti.</span><em>da 190 €</em></li>
+          <li><b>Clienti che tornano</b><span>Dopo il primo ordine il cliente entra nella tua lista: offerta del martedì e auguri di compleanno partono da soli.</span><em>da 29 €/mese</em></li>
+        </ul>
+        <div class="risparmio" aria-label="Calcola quanto paghi di commissioni">
+          <div>
+            <label for="r-incasso">Quanto incassi al mese dalle app di consegna? <output id="r-incasso-val">3.000 €</output></label>
+            <input type="range" id="r-incasso" min="500" max="20000" step="250" value="3000">
+            <label for="r-perc" style="margin-top:12px">Commissione che ti trattengono: <output id="r-perc-val">25%</output></label>
+            <input type="range" id="r-perc" min="10" max="35" step="1" value="25">
+          </div>
+          <p class="esito-r" aria-live="polite"><small>Ogni anno lasci alle app circa</small><strong><span id="r-anno">9.000</span> €</strong><small>Con gli ordini dal tuo sito, la commissione la togli dagli ordini che passano da lì.</small></p>
+        </div>
+        <div class="settore-piede"><p>Ordini, menu e lista clienti si collegano tra loro: parti da uno e aggiungi il resto quando vuoi.</p><a class="pillola" href="#preventivo" data-servizio="ecommerce">Voglio gli ordini online</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-studi" aria-labelledby="tab-studi" hidden>
+        <div class="settore-testa">
+          <h3>Meno telefonate, zero sedie vuote.</h3>
+          <p class="problema">La segretaria passa la mattina al telefono e qualche paziente si dimentica l'appuntamento. <b>Prenotazioni e promemoria li fa il sistema.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Prenotazione online 24 ore su 24</b><span>Il paziente sceglie visita e orario dal telefono, tu decidi quali fasce aprire. Collegato al tuo calendario.</span><em>da 699 €</em></li>
+          <li><b>Promemoria automatico su WhatsApp</b><span>Il giorno prima parte il messaggio con conferma o disdetta: il posto liberato torna subito prenotabile.</span><em>da 29 €/mese</em></li>
+          <li><b>Recensioni dopo la visita</b><span>Dopo la visita al paziente arriva il link per lasciare una recensione su Google. Più stelle, più pazienti nuovi.</span><em>da 190 €</em></li>
+        </ul>
+        <div class="settore-piede"><p>Adatto a dentisti, fisioterapisti, nutrizionisti, psicologi, veterinari e poliambulatori.</p><a class="pillola" href="#preventivo" data-servizio="prenotazioni">Voglio le prenotazioni online</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-officine" aria-labelledby="tab-officine" hidden>
+        <div class="settore-testa">
+          <h3>Il cliente torna da te, non da quello sotto casa.</h3>
+          <p class="problema">Tagliandi e revisioni scadono e il cliente va dove capita. <b>Glielo ricordi tu, al momento giusto, in automatico.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Promemoria tagliando, revisione e gomme</b><span>Inserisci targa e scadenza una volta: il messaggio su WhatsApp parte da solo, con il link per prenotare.</span><em>da 390 €</em></li>
+          <li><b>Preventivo carrozzeria con le foto</b><span>Il cliente fotografa il danno dal sito e ti manda la richiesta già completa. Rispondi senza farlo venire due volte.</span><em>da 490 €</em></li>
+          <li><b>«La tua auto è pronta»</b><span>Un tocco e al cliente arriva il messaggio con stato dei lavori e importo da pagare.</span><em>da 19 €/mese</em></li>
+        </ul>
+        <div class="settore-piede"><p>Per officine, carrozzerie, gommisti, elettrauto e centri revisione.</p><a class="pillola" href="#preventivo" data-servizio="automazione">Voglio i promemoria automatici</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-artigiani" aria-labelledby="tab-artigiani" hidden>
+        <div class="settore-testa">
+          <h3>Preventivi veloci, e solo a chi compra davvero.</h3>
+          <p class="problema">Sopralluoghi e preventivi a chi poi sparisce sono ore buttate. <b>Fai fare i primi conti al sito.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Calcolatore di preventivo sul sito</b><span>Il cliente sceglie lavoro, misure e materiali e vede una forbice di prezzo. Ti arriva la richiesta con foto e dettagli.</span><em>da 490 €</em></li>
+          <li><b>Agenda interventi per la squadra</b><span>Chi va dove e a che ora, con indirizzo, foto e firma del cliente a fine lavoro, dal telefono.</span><em>da 1.500 €</em></li>
+          <li><b>Promemoria manutenzioni</b><span>Caldaie e climatizzatori da controllare ogni anno: il messaggio parte da solo e il lavoro torna da te.</span><em>da 390 €</em></li>
+        </ul>
+        <div class="settore-piede"><p>Idraulici, elettricisti, climatizzatori, infissi, imprese edili e di pulizie.</p><a class="pillola" href="#preventivo" data-servizio="automazione">Voglio il preventivo automatico</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-palestre" aria-labelledby="tab-palestre" hidden>
+        <div class="settore-testa">
+          <h3>Iscrizioni e rinnovi, senza inseguire nessuno.</h3>
+          <p class="problema">Quote da ricordare, certificati scaduti, corsi pieni gestiti a voce. <b>Mettiamo tutto in un posto solo.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Iscrizione e pagamento online</b><span>Il nuovo iscritto compila, firma e paga dal telefono. Tu trovi tutto già in ordine.</span><em>da 890 €</em></li>
+          <li><b>Abbonamenti con rinnovo automatico</b><span>Addebito mensile sulla carta e avviso a chi è in ritardo. Basta inseguire le quote.</span><em>da 29 €/mese</em></li>
+          <li><b>Prenota il posto al corso</b><span>Posti limitati, lista d'attesa e avviso quando si libera un posto. Con la tua app sul telefono dei clienti.</span><em>da 1.490 €</em></li>
+        </ul>
+        <div class="settore-piede"><p>Palestre, scuole di danza, arti marziali, piscine, academy e scuole di formazione.</p><a class="pillola" href="#preventivo" data-servizio="webapp">Voglio iscrizioni online</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-professionisti" aria-labelledby="tab-professionisti" hidden>
+        <div class="settore-testa">
+          <h3>Documenti in ordine, senza WhatsApp alle 23.</h3>
+          <p class="problema">Fatture, ricevute e buste paga arrivano da cinque canali diversi. <b>Un portale solo, e i documenti si leggono da soli.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Portale clienti</b><span>Ogni cliente carica i documenti nella sua area e vede cosa manca. Tu ricevi tutto ordinato per mese.</span><em>da 1.500 €</em></li>
+          <li><b>Lettura automatica dei documenti con IA</b><span>Fatture e ricevute vengono lette e i dati finiscono in un foglio: importi, date, partita IVA.</span><em>da 390 €</em></li>
+          <li><b>Scadenze che si ricordano da sole</b><span>F24, rate e rinnovi: al cliente arriva il promemoria con l'elenco dei documenti da mandarti.</span><em>da 29 €/mese</em></li>
+        </ul>
+        <div class="settore-piede"><p>Commercialisti, consulenti del lavoro, CAF, avvocati, studi tecnici e assicurazioni.</p><a class="pillola" href="#preventivo" data-servizio="gestionale">Voglio il portale clienti</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-negozi" aria-labelledby="tab-negozi" hidden>
+        <div class="settore-testa">
+          <h3>Il negozio continua a vendere anche da chiuso.</h3>
+          <p class="problema">Il cliente guarda online prima di uscire di casa. <b>Fatti trovare, fatti scegliere e fallo tornare.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Prova a casa tua con l'IA</b><span>Il cliente fotografa la stanza e vede il tuo prodotto posato: pavimenti, piastrelle, pitture, tende, cucine.</span><em>da 890 €</em></li>
+          <li><b>Ordina online e ritira in negozio</b><span>Catalogo con disponibilità, pagamento online e ritiro in negozio.</span><em>da 999 €</em></li>
+          <li><b>Carta fedeltà nel portafoglio del telefono</b><span>Niente tessere di cartone: i punti stanno in Apple Wallet o Google Wallet e le offerte arrivano come notifica.</span><em>da 390 €</em></li>
+        </ul>
+        <div class="settore-piede"><p>Abbigliamento, arredamento, ferramenta, ottici, profumerie, alimentari e negozi specializzati.</p><a class="pillola" href="#preventivo" data-servizio="ecommerce">Voglio vendere anche online</a></div>
+      </div>
+
+      <div class="settore" role="tabpanel" id="set-aziende" aria-labelledby="tab-aziende" hidden>
+        <div class="settore-testa">
+          <h3>Ordini dei rivenditori senza fax, telefonate ed Excel.</h3>
+          <p class="problema">Agenti e clienti ordinano al telefono e qualcuno ricopia tutto a mano. <b>Il catalogo B2B lo fa al posto vostro.</b></p>
+        </div>
+        <ul class="soluzioni">
+          <li><b>Catalogo B2B con listini riservati</b><span>Ogni rivenditore entra con il suo listino e ordina quando vuole. L'ordine arriva già pronto per il magazzino.</span><em>da 2.500 €</em></li>
+          <li><b>App per gli agenti</b><span>Catalogo, giacenze e ordini dal tablet, anche dal cliente senza rete. Si sincronizza appena torna online.</span><em>da 2.900 €</em></li>
+          <li><b>Assistente interno con IA</b><span>Schede tecniche, procedure e listini: il personale chiede in chat e trova la risposta in un secondo.</span><em>da 990 €</em></li>
+        </ul>
+        <div class="settore-piede"><p>Grossisti, distributori, produttori alimentari e aziende con una rete di vendita.</p><a class="pillola" href="#preventivo" data-servizio="gestionale">Voglio il catalogo B2B</a></div>
+      </div>
+
+      <div class="nuovi" aria-labelledby="t-nuovi">
+        <div class="testa">
+          <h2 id="t-nuovi">Novità dal laboratorio.</h2>
+          <p>Piccoli servizi che si attivano in pochi giorni e si ripagano in fretta. Vanno bene per qualsiasi attività.</p>
+        </div>
+        <ul class="nuovi-griglia">
+          <li class="nuovo"><span class="badge">Si parte da qui</span><span class="icona"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><h3>Più stelle su Google.</h3><p>Dopo ogni acquisto o visita il cliente riceve il link per la recensione. Un messaggio gentile, al momento giusto, con un tocco per lasciare le stelle.</p><span class="prezzo">190 € + 19 €/mese</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7"/><path d="M4 4v4h4"/></svg></span><h3>Riattiva i clienti persi.</h3><p>Chi non compra da 6 mesi riceve un messaggio con un'offerta pensata per lui. Recuperi clienti che hai già pagato per trovare.</p><span class="prezzo">da 290 €</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg></span><h3>Assistente WhatsApp con IA.</h3><p>Risponde su orari, prezzi e disponibilità a qualsiasi ora e ti passa solo chi vuole comprare o prenotare.</p><span class="prezzo">490 € + 49 €/mese</span><a href="#preventivo" data-servizio="centralino">Lo voglio</a></li>
+          <li class="nuovo"><span class="badge">Nuovo</span><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M3 15h18M8 15v5M14 15v5"/></svg></span><h3>Prova a casa tua con l'IA.</h3><p>Il cliente fotografa la stanza e vede il tuo pavimento, la tua piastrella o la tua pittura già al suo posto, in pochi secondi.</p><span class="prezzo">da 890 €</span><a href="#preventivo" data-servizio="webapp">Chiedi una demo</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></span><h3>Foto prodotto con IA.</h3><p>Dalla foto fatta col telefono a immagini da catalogo e ambientazioni per i social. Il prodotto resta quello vero.</p><span class="prezzo">20 foto a 149 €</span><a href="#preventivo" data-servizio="contenuti">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Gift card e fedeltà sul telefono.</h3><p>Buoni regalo da vendere online e tessera punti in Apple Wallet e Google Wallet. Perfetti per Natale, compleanni e San Valentino.</p><span class="prezzo">da 390 €</span><a href="#preventivo" data-servizio="ecommerce">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 16l4-5 3 3 5-7"/></svg></span><h3>Il tuo cruscotto del mese.</h3><p>Incassi, contatti, recensioni e da dove arrivano i clienti, in una pagina che ti arriva ogni lunedì sul telefono.</p><span class="prezzo">290 € + 29 €/mese</span><a href="#preventivo" data-servizio="gestionale">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 17c1.5-2 2.5-2 3.5 0s2 2 3.5 0"/></svg></span><h3>Preventivo firmato e pagato.</h3><p>Mandi il preventivo con un link: il cliente lo firma dal telefono e paga l'acconto. Niente stampe, niente rincorse.</p><span class="prezzo">da 390 €</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>Il sito parla le lingue.</h3><p>Inglese, tedesco, francese e spagnolo tradotti bene, non a macchina, per turisti e clienti esteri. Anche la scheda Google.</p><span class="prezzo">da 190 € a lingua</span><a href="#preventivo" data-servizio="vetrina">Lo voglio</a></li>
+        </ul>
+        <div class="nuovi-invito"><p>Hai un'idea che non vedi qui? Probabilmente si può fare.</p><a class="pillola" href="#contatti">Raccontacela</a></div>
+      </div>
+    </div>
+  </section>
+
   <section class="sezione" id="metodo" aria-labelledby="t-metodo">
     <div class="wrap">
       <div class="testa">
@@ -1912,6 +2124,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <li><a href="#app">App dedicata</a></li>
           <li><a href="#automazioni">Automazioni per aziende</a></li>
           <li><a href="#centralino">Centralino IA</a></li>
+          <li><a href="#settori">Soluzioni per settore</a></li>
         </ul>
       </nav>
       <nav aria-label="Farti conoscere">
@@ -2338,6 +2551,39 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   [].forEach.call(document.querySelectorAll('a[href^="tel:"]'), function (a) {
     a.addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'generate_lead', { canale: 'telefono' }); });
   });
+})();
+</script>
+<script>
+// Settori: schede selezionabili con mouse, dito e frecce da tastiera
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('#settori [role="tab"]'));
+  if (!tabs.length) return;
+  function apri(t, focus) {
+    tabs.forEach(function (x) {
+      var on = x === t; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+    if (t.scrollIntoView && t.parentNode.parentNode.scrollWidth > t.parentNode.parentNode.clientWidth) t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    if (typeof gtag === 'function') gtag('event', 'settore_scelto', { settore: t.id.replace('tab-', '') });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { apri(t); });
+    t.addEventListener('keydown', function (e) {
+      var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+      if (j === null) return; e.preventDefault(); apri(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
+  // Calcolatore commissioni delle app di consegna
+  var inc = document.getElementById('r-incasso'), perc = document.getElementById('r-perc');
+  if (!inc) return;
+  var f = new Intl.NumberFormat('it-IT');
+  function calcola() {
+    document.getElementById('r-incasso-val').textContent = f.format(inc.value) + ' €';
+    document.getElementById('r-perc-val').textContent = perc.value + '%';
+    document.getElementById('r-anno').textContent = f.format(Math.round(inc.value * perc.value / 100 * 12));
+  }
+  inc.addEventListener('input', calcola); perc.addEventListener('input', calcola); calcola();
 })();
 </script>
 </body>

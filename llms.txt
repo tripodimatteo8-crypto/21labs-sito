@@ -15,9 +15,32 @@
 - Campagne Google e Meta: 199 € al mese più 290 € di avvio
 - Tutto incluso (sito o e-commerce, gestionale e due automazioni): 2.490 €
 
+## Soluzioni per settore
+
+- Ristoranti, pizzerie e bar: ordini a domicilio e asporto dal proprio sito senza commissioni (da 690 €), menu con QR (da 190 €)
+- Studi medici, dentisti, fisioterapisti: prenotazione online (da 699 €), promemoria WhatsApp (da 29 €/mese)
+- Officine e carrozzerie: promemoria tagliando e revisione (da 390 €), preventivo con foto del danno (da 490 €)
+- Artigiani e impiantisti: calcolatore di preventivo sul sito (da 490 €), agenda interventi (da 1.500 €)
+- Palestre e scuole: iscrizione e pagamento online (da 890 €), abbonamenti con rinnovo automatico
+- Commercialisti e studi professionali: portale documenti clienti (da 1.500 €), lettura automatica fatture con IA (da 390 €)
+- Negozi: "prova a casa tua" con IA (da 890 €), ordina online e ritira in negozio (da 999 €), carta fedeltà in Apple/Google Wallet (da 390 €)
+- Grossisti e produttori: catalogo B2B con listini riservati (da 2.500 €), app per agenti (da 2.900 €)
+
+## Servizi rapidi
+
+- Recensioni Google automatiche: 190 € + 19 €/mese
+- Riattivazione clienti persi: da 290 €
+- Assistente WhatsApp con IA: 490 € + 49 €/mese
+- Foto prodotto con IA: 20 foto a 149 €
+- Gift card e tessera fedeltà digitale: da 390 €
+- Cruscotto mensile dei numeri: 290 € + 29 €/mese
+- Preventivo firmato e pagato online: da 390 €
+- Sito multilingua: da 190 € a lingua
+
 ## Pagine
 
 - [Home e servizi](https://www.21labs.it/): servizi, lavori, strumenti gratuiti, listino, preventivo online, domande frequenti
+- [Soluzioni per settore](https://www.21labs.it/#settori)
 - [Listino prezzi](https://www.21labs.it/#prezzi)
 - [Preventivo online](https://www.21labs.it/#preventivo)
 - [Domande frequenti](https://www.21labs.it/#domande)
