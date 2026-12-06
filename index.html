@@ -21,15 +21,18 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="21Labs, digital studio a Napoli">
 <meta name="twitter:image" content="https://www.21labs.it/media/og.jpg">
-<meta name="theme-color" content="#1A2BD8">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0B0A0B">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 
 <!-- Google tag (gtag.js): incolla qui lo snippet di Google Ads / Analytics.
      I clic sui link WhatsApp inviano già l'evento "generate_lead" se gtag è presente. -->
 
 <script>document.documentElement.className = 'js';</script>
-<link rel="preload" href="media/font/InterTight-900.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="media/font/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="media/font/InterTight-500.woff" as="font" type="font/woff" crossorigin>
 
 <script type="application/ld+json">
@@ -70,7 +73,12 @@
     "Automazioni aziendali",
     "Centralino con intelligenza artificiale",
     "Google Business Profile",
-    "Google Ads"
+    "Google Ads",
+    "Ordini online per ristoranti senza commissioni",
+    "Assistente WhatsApp con intelligenza artificiale",
+    "Recensioni Google",
+    "Tessera fedeltà digitale e gift card",
+    "Siti multilingua"
    ],
    "contactPoint": {
     "@type": "ContactPoint",
@@ -336,7 +344,10 @@
       }
      }
     ]
-   }
+   },
+   "logo": "https://www.21labs.it/icona-512.png",
+   "image": "https://www.21labs.it/media/og.jpg",
+   "slogan": "Il digitale che lavora per te."
   },
   {
    "@type": "WebSite",
@@ -346,7 +357,8 @@
    "inLanguage": "it-IT",
    "publisher": {
     "@id": "https://www.21labs.it/#agenzia"
-   }
+   },
+   "description": "Siti, e-commerce, gestionali, app e automazioni per piccole imprese di Napoli, a prezzi fissi IVA inclusa."
   },
   {
    "@type": "FAQPage",
@@ -455,6 +467,30 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Lavoriamo soprattutto con attività di Napoli e provincia, dove possiamo vederci di persona. Con il resto d'Italia lavoriamo a distanza."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come ricevo ordini online senza pagare commissioni alle app di consegna?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con un sistema di ordini sul tuo sito, da 690 € una tantum. Il cliente ordina e paga con carta o alla consegna, e l'ordine ti arriva su WhatsApp o sulla stampante della cucina. Non paghi una percentuale su ogni ordine: restano solo le normali commissioni del pagamento con carta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lavorate con ristoranti, studi medici, officine e negozi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì. Lavoriamo con ristoranti e bar, studi medici, officine, artigiani e impiantisti, palestre e scuole, studi professionali, negozi, grossisti e produttori. Per ogni settore, in questa pagina trovi le soluzioni più richieste con i prezzi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Usate l'intelligenza artificiale?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, dove fa risparmiare tempo. Il centralino IA risponde alle chiamate (da 120 € al mese più 600 € di attivazione), l'assistente WhatsApp con IA risponde su orari, prezzi e disponibilità (490 € più 49 € al mese) e la prova a casa tua con IA mostra al cliente il prodotto nella sua stanza (da 890 €)."
      }
     }
    ]
@@ -598,7 +634,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; margin-top: clamp(36px, 5vw, 64px); }
 .tessera { background: var(--tessera); border-radius: 28px; padding: clamp(24px, 3.4vw, 40px); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .t7 { grid-column: span 7; } .t5 { grid-column: span 5; } .t6 { grid-column: span 6; } .t4 { grid-column: span 4; }
-.tessera .novita { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #10201F; background: linear-gradient(90deg, #8CC6D0, #3E8796); border-radius: 980px; padding: 4px 10px; }
+.tessera .novita { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: #10201F; background: linear-gradient(90deg, #8CC6D0, #3E8796); border-radius: 980px; padding: 4px 10px; }
 .tessera .oggetto { width: 160px; height: 160px; object-fit: contain; mix-blend-mode: screen; margin: -12px 0 0 -14px; filter: brightness(1.2); -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
 .tessera h3 { font-size: clamp(25px, 3.1vw, 34px); }
 .tessera h3 span { color: var(--grigio); }
@@ -853,7 +889,7 @@ legend + .campo { margin-top: 0; }
 .pannello { margin-top: 18px; background: var(--tessera); border-radius: 28px; padding: clamp(20px, 3.4vw, 40px); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 28px 44px; box-shadow: inset 0 0 0 1px rgba(242, 237, 233, 0.06); }
 .pannello[hidden] { display: none; }
 .strumento { min-width: 0; border: 0; }
-.strumento h3 { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.08; text-transform: uppercase; }
+.strumento h3 { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.08; }
 .strumento .intro { margin-top: 10px; color: var(--grigio); font-size: 15px; }
 .campo-s { display: grid; gap: 6px; margin-top: 16px; border: 0; padding: 0; min-width: 0; }
 .campo-s > label, .campo-s legend { font-size: 14px; color: var(--grigio); }
@@ -877,7 +913,7 @@ legend + .campo { margin-top: 0; }
 .ipotesi-griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
 .ipotesi-griglia label { display: grid; gap: 4px; color: var(--grigio); font-size: 13px; }
 .esito { background: var(--rilievo); border-radius: 22px; padding: clamp(18px, 2.6vw, 28px); display: grid; gap: 14px; align-content: start; min-width: 0; }
-.esito .etichetta { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grigio); }
+.esito .etichetta { font-size: 12px; letter-spacing: 0.08em; color: var(--grigio); }
 .esito .stato { font-size: 15px; color: var(--grigio); }
 .esito .grande { font-family: var(--titoli); font-size: clamp(44px, 6vw, 68px); line-height: 1; color: #8CC6D0; letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
 .righe { display: grid; }
@@ -893,9 +929,9 @@ legend + .campo { margin-top: 0; }
 .bz-telefono { width: min(270px, 100%); border-radius: 38px; padding: 9px; background: #0D0C0C; box-shadow: 0 40px 70px -30px rgba(0, 0, 0, 0.9), inset 0 0 0 1.5px rgba(255, 255, 255, 0.14); --bz: #275B66; }
 .bz-schermo { border-radius: 30px; overflow: hidden; background: #F7F4F1; color: #1D1B1A; text-align: left; min-height: 420px; display: flex; flex-direction: column; }
 .bz-testa { display: flex; justify-content: space-between; align-items: center; padding: 16px 16px 12px; font-size: 15px; }
-.bz-testa b { font-family: var(--titoli); font-weight: 400; font-size: 19px; letter-spacing: 0.01em; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--bz); }
+.bz-testa b { font-family: var(--titoli); font-weight: 400; font-size: 19px; letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--bz); }
 .bz-copertina { margin: 0 10px; border-radius: 20px; padding: 26px 16px 18px; color: #fff; background: linear-gradient(150deg, color-mix(in srgb, var(--bz) 55%, #000) 0%, var(--bz) 70%, color-mix(in srgb, var(--bz) 70%, #fff) 100%); }
-.bz-copertina p { font-family: var(--titoli); font-size: 27px; line-height: 1.05; text-transform: uppercase; letter-spacing: 0.01em; }
+.bz-copertina p { font-family: var(--titoli); font-size: 27px; line-height: 1.05; letter-spacing: 0.01em; }
 .bz-bottone { display: inline-block; margin-top: 16px; background: #fff; color: var(--bz); font-weight: 600; font-size: 13px; padding: 9px 14px; border-radius: 980px; }
 .bz-voci { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 12px 10px; list-style: none; }
 .bz-voci li { background: #fff; border-radius: 14px; padding: 12px 8px; font-size: 12px; font-weight: 600; text-align: center; box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05); }
@@ -922,13 +958,13 @@ legend + .campo { margin-top: 0; }
 
 /* ---------- Palette «Your Mom»: titoli Anton, dettagli più tecnici ---------- */
 h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .gruppo th, .logo { font-family: var(--titoli); font-weight: 400 !important; font-synthesis: none; letter-spacing: 0.01em; }
-.motto, .testa h2 { text-transform: uppercase; }
+.motto, .testa h2 { }
 .motto { line-height: 1.02; }
 .testa h2 { line-height: 1.05; }
 .tessera h3 { line-height: 1.12; }
 .piede .titoletto-vecchio { font-family: var(--font); font-weight: 600; letter-spacing: 0; text-transform: none; }
 .hero { background-image: radial-gradient(rgba(242, 237, 233, 0.07) 1px, transparent 1.2px); background-size: 22px 22px; background-position: center top; }
-.galleria .settore, .tessera .novita, .listino thead th { letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; }
+.galleria .settore, .tessera .novita, .listino thead th { letter-spacing: 0.08em; font-size: 12px; }
 .tessera, .galleria li, .conti { box-shadow: inset 0 0 0 1px rgba(242, 237, 233, 0.06); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .tessera, .galleria li { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease; }
@@ -941,8 +977,8 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 @font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-700.woff) format("woff"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-900.woff) format("woff"); font-weight: 900; font-display: swap; }
 :root {
-  --blu: #1A2BD8; --rosso: #E53225; --bianco: #FFFFFF; --carta: #FFFAF2;
-  --nero: var(--blu); --tessera: var(--carta); --rilievo: #EEF0FF; --testo: #FFFFFF; --grigio: #C9CBFF; --linea: rgba(255,255,255,.28);
+  --blu: #0B0A0B; --rosso: #A9B37F; --bianco: #FFFFFF; --carta: #434A31;
+  --nero: var(--blu); --tessera: var(--carta); --rilievo: #4E5639; --testo: #FFFFFF; --grigio: #B9B5A3; --linea: rgba(255,255,255,.28);
   --azzurro: #FFFFFF; --pillola: var(--rosso); --verde-wa: #0E7A43;
   --font: "Inter Tight", -apple-system, BlinkMacSystemFont, sans-serif; --titoli: "Inter Tight", sans-serif;
   --ombra: 7px 7px 0 var(--rosso);
@@ -953,7 +989,7 @@ body { font-family: var(--font); }
 ::selection { background: var(--rosso); color: #fff; }
 /* titoli: rossi, nerissimi, minuscoli, stretti come nel riferimento */
 h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .gruppo th, .strumento h3, .esito .grande, .invito-titolo, .passi li::before {
-  font-family: var(--titoli) !important; font-weight: 900 !important; letter-spacing: -0.04em !important; word-spacing: .06em; -webkit-text-stroke: 0 !important; text-transform: lowercase !important; }
+  font-family: var(--titoli) !important; font-weight: 900 !important; letter-spacing: -0.04em !important; word-spacing: .06em; -webkit-text-stroke: 0 !important; }
 .motto { color: var(--rosso) !important; -webkit-text-fill-color: var(--rosso) !important; background: none !important;
   font-size: clamp(54px, 11.5vw, 138px) !important; line-height: .9 !important; letter-spacing: -0.05em !important; word-spacing: .08em; margin-top: 18px !important; text-wrap: balance; }
 .hero h1 { color: #fff !important; font-weight: 600 !important; letter-spacing: -0.01em !important; text-transform: none !important; font-size: clamp(14px, 1.6vw, 17px) !important; }
@@ -963,108 +999,108 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 .manifesto p { color: #fff !important; font-weight: 700 !important; letter-spacing: -0.04em !important; }
 .manifesto strong { color: var(--rosso) !important; }
 /* logo e barra */
-.barra { background: rgba(26, 43, 216, .92) !important; border-bottom: 1px solid rgba(255,255,255,.18) !important; }
-.logo { font-family: var(--titoli) !important; font-weight: 900 !important; text-transform: lowercase !important; letter-spacing: -0.05em !important; font-size: 24px !important; color: #fff !important; }
+.barra { background: rgba(11, 10, 11, .9) !important; border-bottom: 1px solid rgba(255,255,255,.18) !important; }
+.logo { font-family: var(--titoli) !important; font-weight: 900 !important; letter-spacing: -0.05em !important; font-size: 24px !important; color: #fff !important; }
 .logo span { color: var(--rosso) !important; }
 .logo::before { content: none !important; }
 .menu a:not(.pillola) { color: #fff !important; font-weight: 500; }
 /* pulsanti: rossi pieni con ombra netta, stile stampa */
-.pillola { background: var(--rosso) !important; color: #fff !important; font-weight: 700 !important; box-shadow: 4px 4px 0 #000080; transition: transform .15s ease, box-shadow .15s ease; }
-.pillola:hover { background: var(--rosso) !important; transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #000080; text-decoration: none; }
-.pillola.piccola { box-shadow: 3px 3px 0 #000080; }
+.pillola { background: var(--rosso) !important; color: #fff !important; font-weight: 700 !important; box-shadow: 4px 4px 0 #2A2F1E; transition: transform .15s ease, box-shadow .15s ease; }
+.pillola:hover { background: var(--rosso) !important; transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #2A2F1E; text-decoration: none; }
+.pillola.piccola { box-shadow: 3px 3px 0 #2A2F1E; }
 .freccia { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 /* nastro che scorre al posto delle tre card */
-.nastro { margin-top: 30px; background: var(--rosso); color: #fff; overflow: hidden; transform: rotate(-1.2deg); box-shadow: 0 6px 0 #000080; }
+.nastro { margin-top: 30px; background: var(--rosso); color: #fff; overflow: hidden; transform: rotate(-1.2deg); box-shadow: 0 6px 0 #2A2F1E; }
 .nastro-corsa { display: flex; width: max-content; animation: nastro 38s linear infinite; }
 .nastro ul { display: flex; flex: none; list-style: none; margin: 0; padding: 0; }
-.nastro li { white-space: nowrap; padding: 13px 0; font-weight: 800; font-size: clamp(15px, 1.7vw, 19px); letter-spacing: -0.02em; text-transform: lowercase; }
+.nastro li { white-space: nowrap; padding: 13px 0; font-weight: 800; font-size: clamp(15px, 1.7vw, 19px); letter-spacing: -0.02em; }
 .nastro li::after { content: "✶"; margin: 0 22px; }
 @keyframes nastro { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .nastro-corsa { animation: none; flex-wrap: wrap; justify-content: center; width: auto; } .nastro ul[aria-hidden] { display: none; } .nastro ul { flex-wrap: wrap; justify-content: center; } }
 /* apertura: retino pop rosso dietro al telefono */
 .scena { background-color: var(--rosso) !important; background-image: radial-gradient(circle, rgba(0,0,128,.38) 32%, transparent 34%) !important; background-size: 16px 16px !important; background-position: 0 0 !important;
-  border-radius: 28px !important; box-shadow: 10px 10px 0 #000080 !important; }
+  border-radius: 28px !important; box-shadow: 10px 10px 0 #2A2F1E !important; }
 .scena::before { background: radial-gradient(70% 60% at 50% 40%, rgba(229,50,37,.95) 30%, rgba(229,50,37,0) 75%) !important; inset: 0 !important; height: auto !important; }
-.schermo { background: linear-gradient(180deg, #1A2BD8 0%, #0000B8 60%, #00007A 100%) !important; }
-.telefono-corpo { background: #000050 !important; }
+.schermo { background: linear-gradient(180deg, #EFEBDD 0%, #2E3322 60%, #1A1D12 100%) !important; }
+.telefono-corpo { background: #121410 !important; }
 /* carte bianche: testo blu, titoli rossi, ombra netta rossa */
 .tessera, .galleria li, .conti, .pannello, .invito, .passi li, .recapiti > div, .incluso {
-  --testo: #1A2BD8; --grigio: #3D3DC8; --rilievo: #EEF0FF; --linea: #D6D9FF; --azzurro: #E53225; --tessera: #FFFAF2;
-  background: var(--carta) !important; color: var(--testo) !important; border: 2px solid #000080; box-shadow: var(--ombra) !important; }
+  --testo: #EFEBDD; --grigio: #D2CEBB; --rilievo: #4E5639; --linea: #5C6446; --azzurro: #A9B37F; --tessera: #434A31;
+  background: var(--carta) !important; color: var(--testo) !important; border: 2px solid #2A2F1E; box-shadow: var(--ombra) !important; }
 .tessera h3, .galleria strong, .passi h3, .strumento h3, .incluso h3, .invito-titolo, .passo legend { color: var(--rosso) !important; }
 .tessera h3 { font-size: clamp(26px, 3.2vw, 38px) !important; line-height: .95 !important; }
-.tessera h3 span { color: #1A2BD8 !important; display: block; margin-top: 4px; }
-.tessera .costo, .tessera .costo strong { color: #1A2BD8 !important; }
+.tessera h3 span { color: #EFEBDD !important; display: block; margin-top: 4px; }
+.tessera .costo, .tessera .costo strong { color: #EFEBDD !important; }
 .tessera .freccia, .tessera summary, .pannello .freccia, .invito .freccia, .galleria .visita { color: var(--rosso) !important; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .tessera, .galleria li { transition: transform .2s ease, box-shadow .2s ease; }
   .tessera:hover, .galleria li:hover { transform: translate(-3px, -3px); box-shadow: 10px 10px 0 var(--rosso) !important; }
 }
 .tessera .oggetto, .strumenti-oggetto { mix-blend-mode: multiply !important; filter: none !important; -webkit-mask-image: none !important; mask-image: none !important; }
-.strumenti-oggetto { background: var(--carta); border-radius: 50%; border: 2px solid #000080; box-shadow: 5px 5px 0 var(--rosso); mix-blend-mode: normal !important; }
+.strumenti-oggetto { background: var(--carta); border-radius: 50%; border: 2px solid #2A2F1E; box-shadow: 5px 5px 0 var(--rosso); mix-blend-mode: normal !important; }
 .tessera .novita { background: var(--rosso) !important; color: #fff !important; }
-.figura > * { box-shadow: 5px 5px 0 #1A2BD8 !important; border: 2px solid #000080; }
-.m-copertina, .m-tessera, .m-reel { background: linear-gradient(135deg, #1A2BD8, #0000B8 55%, #E53225) !important; }
+.figura > * { box-shadow: 5px 5px 0 #EFEBDD !important; border: 2px solid #2A2F1E; }
+.m-copertina, .m-tessera, .m-reel { background: linear-gradient(135deg, #EFEBDD, #2E3322 55%, #A9B37F) !important; }
 .m-bollini i.pieno, .m-grafico i:last-child, .m-lato i:first-child { background: var(--rosso) !important; }
-:root { --ui-azzurro: #1A2BD8; }
+:root { --ui-azzurro: #EFEBDD; }
 .m-chips em { background: #E6E8FF !important; color: #0000C0 !important; }
 .passi li::before { color: var(--rosso) !important; font-size: 64px !important; }
-.passi p { color: #3D3DC8 !important; }
-.recapiti dt { color: #3D3DC8 !important; } .recapiti dd, .recapiti dd a { color: #1A2BD8 !important; }
+.passi p { color: #D2CEBB !important; }
+.recapiti dt { color: #D2CEBB !important; } .recapiti dd, .recapiti dd a { color: #EFEBDD !important; }
 .zone li { background: transparent !important; border: 2px solid #fff; color: #fff; font-weight: 600; }
 /* tutto incluso: carta rossa */
-.incluso { --testo: #fff; background: var(--rosso) !important; color: #fff !important; box-shadow: 10px 10px 0 #000080 !important; }
+.incluso { --testo: #fff; background: var(--rosso) !important; color: #fff !important; box-shadow: 10px 10px 0 #2A2F1E !important; }
 .incluso h3, .incluso .cifra { color: #fff !important; }
 .incluso p, .incluso .cifra-nota { color: #fff !important; }
 .incluso .cifra .eur { font-family: var(--font) !important; font-weight: 800 !important; }
-.incluso .pillola { background: #1A2BD8 !important; }
+.incluso .pillola { background: #EFEBDD !important; }
 /* listino e domande sul blu */
 .listino .gruppo th { color: var(--rosso) !important; font-size: clamp(26px, 3vw, 34px) !important; }
-.listino thead th, .listino td.poi, .listino caption { color: #C9CBFF !important; }
+.listino thead th, .listino td.poi, .listino caption { color: #B9B5A3 !important; }
 .listino td, .listino tbody th[scope="row"] { color: #fff; border-top-color: rgba(255,255,255,.3) !important; }
 .domande summary h3 { color: #fff !important; text-transform: none !important; letter-spacing: -0.02em !important; font-weight: 700 !important; }
 .domande summary::after { color: var(--rosso) !important; font-weight: 900; }
 .domande details p { color: #E3E4FF !important; }
 .domande, .domande details { border-color: rgba(255,255,255,.3) !important; }
 /* preventivo e strumenti */
-.scelta { background: #EEF0FF !important; color: #1A2BD8 !important; }
+.scelta { background: #4E5639 !important; color: #EFEBDD !important; }
 .scelta:has(input:checked) { background: #FFE3DF !important; box-shadow: inset 0 0 0 2px var(--rosso) !important; }
 .scelta input, .campo-s input[type="range"] { accent-color: var(--rosso) !important; }
-.esito { background: #1A2BD8 !important; color: #fff !important; --testo: #fff; --grigio: #C9CBFF; --linea: rgba(255,255,255,.3); }
+.esito { background: #EFEBDD !important; color: #fff !important; --testo: #fff; --grigio: #B9B5A3; --linea: rgba(255,255,255,.3); }
 .esito .grande { color: #fff !important; font-size: clamp(44px, 6vw, 72px) !important; }
-.esito .etichetta, .esito .nota, .righe dt { color: #C9CBFF !important; }
-.esito-bozza { background: #EEF0FF !important; color: #1A2BD8 !important; }
-.esito-bozza .nota { color: #3D3DC8 !important; }
-.schede { background: #fff !important; border: 2px solid #000080; box-shadow: 4px 4px 0 var(--rosso); }
-.scheda { color: #1A2BD8 !important; font-weight: 600 !important; }
+.esito .etichetta, .esito .nota, .righe dt { color: #B9B5A3 !important; }
+.esito-bozza { background: #4E5639 !important; color: #EFEBDD !important; }
+.esito-bozza .nota { color: #D2CEBB !important; }
+.schede { background: #fff !important; border: 2px solid #2A2F1E; box-shadow: 4px 4px 0 var(--rosso); }
+.scheda { color: #EFEBDD !important; font-weight: 600 !important; }
 .scheda[aria-selected="true"] { background: var(--rosso) !important; color: #fff !important; }
-.campo-s input[type="text"], .campo-s input[type="number"], .campo-s select, .ipotesi input { background: #EEF0FF !important; color: #1A2BD8 !important; }
-.colori label { background: #EEF0FF !important; color: #1A2BD8; }
+.campo-s input[type="text"], .campo-s input[type="number"], .campo-s select, .ipotesi input { background: #4E5639 !important; color: #EFEBDD !important; }
+.colori label { background: #4E5639 !important; color: #EFEBDD; }
 .colori label:has(input:checked) { box-shadow: inset 0 0 0 2px var(--rosso) !important; }
-.galleria .settore { color: #1A2BD8 !important; }
-.galleria .fatto { color: #3D3DC8 !important; }
-.galleria .anteprima { border-bottom: 2px solid #000080; }
+.galleria .settore { color: #EFEBDD !important; }
+.galleria .fatto { color: #D2CEBB !important; }
+.galleria .anteprima { border-bottom: 2px solid #2A2F1E; }
 /* piede */
-.piede { background: #1420B8 !important; color: #C9CBFF !important; border-top: 0 !important; }
+.piede { background: #434A31 !important; color: #B9B5A3 !important; border-top: 0 !important; }
 .piede a { color: #fff !important; }
-.piede .titoletto { font-size: 12px; font-weight: 700; color: var(--rosso); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; }
+.piede .titoletto { font-size: 12px; font-weight: 700; color: var(--rosso); letter-spacing: .06em; margin-bottom: 10px; }
 /* invito dopo i lavori */
 .invito { margin-top: clamp(28px, 4vw, 48px); border-radius: 28px; padding: clamp(24px, 4vw, 44px); text-align: center; }
 .invito-titolo { font-size: clamp(36px, 6vw, 72px) !important; line-height: .9 !important; }
-.invito p + p { margin: 14px auto 0; max-width: 34em; color: #3D3DC8; }
+.invito p + p { margin: 14px auto 0; max-width: 34em; color: #D2CEBB; }
 .invito .azioni { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 28px; margin-top: 22px; }
 /* barra contatto rapido su telefono */
 .cta-mobile { display: none; }
 .piede-legale .legali { margin-top: 6px; }
 /* banner consenso: compare solo quando sono attive le statistiche */
-.consenso { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 560px; margin: 0 auto; background: #FFFAF2; color: #1A2BD8; border: 2px solid #0B1270; border-radius: 20px; box-shadow: 7px 7px 0 #E53225; padding: 18px 20px; font-size: 15px; }
+.consenso { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 560px; margin: 0 auto; background: #434A31; color: #EFEBDD; border: 2px solid #2A2F1E; border-radius: 20px; box-shadow: 7px 7px 0 #A9B37F; padding: 18px 20px; font-size: 15px; }
 .consenso p { margin: 0 0 12px; }
-.consenso a { color: #E53225; }
+.consenso a { color: #A9B37F; }
 .consenso-azioni { display: flex; gap: 10px; flex-wrap: wrap; }
-.consenso button { flex: 1; min-width: 130px; border: 2px solid #0B1270; border-radius: 980px; padding: 11px 16px; font: 700 15px var(--font); cursor: pointer; background: #fff; color: #1A2BD8; }
-.consenso button.si { background: #E53225; color: #fff; }
+.consenso button { flex: 1; min-width: 130px; border: 2px solid #2A2F1E; border-radius: 980px; padding: 11px 16px; font: 700 15px var(--font); cursor: pointer; background: #fff; color: #EFEBDD; }
+.consenso button.si { background: #A9B37F; color: #fff; }
 @media (max-width: 640px) {
-  .cta-mobile { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(26, 43, 216, .95); border-top: 2px solid #000080; }
+  .cta-mobile { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(11, 10, 11, .95); border-top: 2px solid #2A2F1E; }
   .cta-mobile .pillola, .cta-mobile .cta-wa { flex: 1; text-align: center; padding: 12px 14px; border-radius: 980px; font-weight: 700; }
   .cta-mobile .cta-wa { background: var(--verde-wa); color: #fff; }
   .wa-fisso { display: none; }
@@ -1073,63 +1109,63 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 }
 /* ---------- Versione calma: le sezioni da leggere su carta ---------- */
 #prezzi, #preventivo, #zone, #domande, #contatti {
-  --testo: #1A2BD8; --grigio: #4A55C9; --linea: #D9DCF5; --azzurro: #E53225;
+  --testo: #EFEBDD; --grigio: #B9B5A3; --linea: #3A4029; --azzurro: #A9B37F;
   background: var(--carta); color: var(--testo); }
-#prezzi .testa p, #preventivo .testa p, #zone .testa p, #domande .testa p, #contatti .testa p, #contatti p { color: #1A2BD8 !important; }
-#prezzi .listino td, #prezzi .listino tbody th[scope="row"] { color: #1A2BD8 !important; border-top-color: #D9DCF5 !important; }
-#prezzi .listino thead th, #prezzi .listino td.poi, #prezzi .listino caption { color: #4A55C9 !important; }
-#domande .domande summary h3 { color: #1A2BD8 !important; }
-#domande .domande details p { color: #4A55C9 !important; }
-#domande .domande, #domande .domande details { border-color: #D9DCF5 !important; }
-#zone .zone li { border-color: #1A2BD8 !important; color: #1A2BD8 !important; }
-#prezzi .freccia, #preventivo .freccia, #contatti .freccia, #domande .freccia { color: #E53225 !important; }
+#prezzi .testa p, #preventivo .testa p, #zone .testa p, #domande .testa p, #contatti .testa p, #contatti p { color: #EFEBDD !important; }
+#prezzi .listino td, #prezzi .listino tbody th[scope="row"] { color: #EFEBDD !important; border-top-color: #3A4029 !important; }
+#prezzi .listino thead th, #prezzi .listino td.poi, #prezzi .listino caption { color: #B9B5A3 !important; }
+#domande .domande summary h3 { color: #EFEBDD !important; }
+#domande .domande details p { color: #B9B5A3 !important; }
+#domande .domande, #domande .domande details { border-color: #3A4029 !important; }
+#zone .zone li { border-color: #EFEBDD !important; color: #EFEBDD !important; }
+#prezzi .freccia, #preventivo .freccia, #contatti .freccia, #domande .freccia { color: #A9B37F !important; }
 .conti, .recapiti > div { background: #fff !important; }
-.incluso { box-shadow: 10px 10px 0 #1A2BD8 !important; }
-.incluso .pillola { background: #1A2BD8 !important; }
-.pillola { box-shadow: 4px 4px 0 #0B1270; } .pillola:hover { box-shadow: 6px 6px 0 #0B1270; }
+.incluso { box-shadow: 10px 10px 0 #EFEBDD !important; }
+.incluso .pillola { background: #EFEBDD !important; }
+.pillola { box-shadow: 4px 4px 0 #2A2F1E; } .pillola:hover { box-shadow: 6px 6px 0 #2A2F1E; }
 </style>
 <style>
 /* ---- Fatto per il tuo mestiere: settori + servizi IA ---- */
 .settori-scelta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: clamp(30px, 4vw, 48px) auto 0; max-width: 980px; padding: 0; list-style: none; }
 .settori-scelta button { font: 700 16px/1 var(--font); letter-spacing: -0.01em; padding: 13px 20px; border-radius: 980px; border: 2px solid #fff; background: transparent; color: #fff; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
-.settori-scelta button:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #000080; }
+.settori-scelta button:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #2A2F1E; }
 .settori-scelta button[aria-selected="true"] { background: #fff; color: var(--blu); box-shadow: 4px 4px 0 var(--rosso); border-color: #fff; }
 .settori-scelta button:focus-visible { outline: 3px solid #FFB800; outline-offset: 3px; }
-.settore { margin-top: 26px; background: var(--carta); color: #1A2BD8; border: 2px solid #000080; border-radius: 30px; box-shadow: 10px 10px 0 var(--rosso); padding: clamp(22px, 3.6vw, 44px); }
+.settore { margin-top: 26px; background: var(--carta); color: #EFEBDD; border: 2px solid #2A2F1E; border-radius: 30px; box-shadow: 10px 10px 0 var(--rosso); padding: clamp(22px, 3.6vw, 44px); }
 .settore[hidden] { display: none; }
 .settore-testa { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px 40px; align-items: end; }
 .settore-testa h3 { color: var(--rosso); font-size: clamp(30px, 4.4vw, 54px); line-height: .92; margin: 0; }
-.settore-testa .problema { margin: 0; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; color: #3D3DC8; }
-.settore-testa .problema b { color: #1A2BD8; }
+.settore-testa .problema { margin: 0; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; color: #D2CEBB; }
+.settore-testa .problema b { color: #EFEBDD; }
 .soluzioni { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: sol; }
-.soluzioni li { counter-increment: sol; position: relative; background: #fff; border: 2px solid #D6D9FF; border-radius: 22px; padding: 22px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
+.soluzioni li { counter-increment: sol; position: relative; background: #fff; border: 2px solid #5C6446; border-radius: 22px; padding: 22px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
 .soluzioni li::before { content: "0" counter(sol); font-weight: 900; font-size: 15px; letter-spacing: .02em; color: var(--rosso); }
 .soluzioni b { font-size: 19px; line-height: 1.15; letter-spacing: -0.02em; }
-.soluzioni span { color: #3D3DC8; font-size: 15.5px; line-height: 1.4; flex: 1; }
-.soluzioni em { font-style: normal; font-weight: 800; font-size: 15px; color: #1A2BD8; background: #EEF0FF; border-radius: 980px; padding: 6px 12px; align-self: flex-start; font-variant-numeric: tabular-nums; }
+.soluzioni span { color: #D2CEBB; font-size: 15.5px; line-height: 1.4; flex: 1; }
+.soluzioni em { font-style: normal; font-weight: 800; font-size: 15px; color: #EFEBDD; background: #4E5639; border-radius: 980px; padding: 6px 12px; align-self: flex-start; font-variant-numeric: tabular-nums; }
 .settore-piede { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 26px; }
-.settore-piede p { margin: 0; font-size: 15px; color: #3D3DC8; max-width: 36em; }
+.settore-piede p { margin: 0; font-size: 15px; color: #D2CEBB; max-width: 36em; }
 /* calcolatore commissioni (ristoranti) */
-.risparmio { margin-top: 22px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px 28px; align-items: center; background: #1A2BD8; color: #fff; border-radius: 22px; padding: 20px 22px; }
+.risparmio { margin-top: 22px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px 28px; align-items: center; background: #EFEBDD; color: #fff; border-radius: 22px; padding: 20px 22px; }
 .risparmio label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 8px; }
 .risparmio output { font-variant-numeric: tabular-nums; }
 .risparmio input[type="range"] { width: 100%; accent-color: var(--rosso); }
-.risparmio .riga-r { display: flex; justify-content: space-between; font-size: 13px; color: #C9CBFF; margin-top: 4px; }
+.risparmio .riga-r { display: flex; justify-content: space-between; font-size: 13px; color: #B9B5A3; margin-top: 4px; }
 .risparmio .esito-r { text-align: right; }
-.risparmio .esito-r small { display: block; font-size: 14px; color: #C9CBFF; }
+.risparmio .esito-r small { display: block; font-size: 14px; color: #B9B5A3; }
 .risparmio .esito-r strong { display: block; font-weight: 900; letter-spacing: -0.04em; font-size: clamp(36px, 5vw, 54px); line-height: 1; color: #fff; }
 .risparmio .esito-r strong span { color: #FFB3AB; }
 /* servizi IA nuovi */
 .nuovi { margin-top: clamp(72px, 9vw, 112px); }
 .nuovi-griglia { list-style: none; margin: clamp(30px, 4vw, 48px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.nuovo { position: relative; background: var(--carta); color: #1A2BD8; border: 2px solid #000080; border-radius: 24px; box-shadow: 6px 6px 0 var(--rosso); padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 8px; transition: transform .2s ease, box-shadow .2s ease; }
+.nuovo { position: relative; background: var(--carta); color: #EFEBDD; border: 2px solid #2A2F1E; border-radius: 24px; box-shadow: 6px 6px 0 var(--rosso); padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 8px; transition: transform .2s ease, box-shadow .2s ease; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .nuovo:hover { transform: translate(-3px, -3px) rotate(-.4deg); box-shadow: 9px 9px 0 var(--rosso); } }
-.nuovo .icona { width: 46px; height: 46px; border-radius: 14px; background: #1A2BD8; color: #fff; display: grid; place-items: center; }
+.nuovo .icona { width: 46px; height: 46px; border-radius: 14px; background: #EFEBDD; color: #fff; display: grid; place-items: center; }
 .nuovo .icona svg { width: 26px; height: 26px; }
 .nuovo h3 { color: var(--rosso) !important; font-size: clamp(22px, 2.3vw, 27px) !important; line-height: .98 !important; margin: 6px 0 0; }
-.nuovo p { margin: 0; color: #3D3DC8; font-size: 15.5px; line-height: 1.4; flex: 1; }
-.nuovo .prezzo { font-weight: 800; font-size: 15px; color: #1A2BD8; font-variant-numeric: tabular-nums; }
-.nuovo .badge { position: absolute; top: -12px; right: 16px; background: var(--rosso); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 5px 10px; border-radius: 980px; border: 2px solid #000080; transform: rotate(3deg); }
+.nuovo p { margin: 0; color: #D2CEBB; font-size: 15.5px; line-height: 1.4; flex: 1; }
+.nuovo .prezzo { font-weight: 800; font-size: 15px; color: #EFEBDD; font-variant-numeric: tabular-nums; }
+.nuovo .badge { position: absolute; top: -12px; right: 16px; background: var(--rosso); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .05em; padding: 5px 10px; border-radius: 980px; border: 2px solid #2A2F1E; transform: rotate(3deg); }
 .nuovo a { color: var(--rosso); font-weight: 700; font-size: 15px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .nuovi-invito { text-align: center; margin-top: 36px; }
 .nuovi-invito p { color: #fff; font-size: clamp(17px, 1.8vw, 20px); font-weight: 500; margin: 0 0 16px; }
@@ -1146,6 +1182,64 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   .soluzioni, .nuovi-griglia { grid-template-columns: 1fr; }
   .settore { box-shadow: 6px 6px 0 var(--rosso); border-radius: 24px; }
 }
+</style>
+<style id="tema-rifle">
+/* Tema 21Labs: nero + Rifle Green (Pantone 19-0419), titoli Poppins ExtraBold con bordo "spray", maiuscole solo dove le vuole l'italiano */
+@font-face { font-family: "Poppins"; src: url(media/font/poppins-latin-800-normal.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Poppins"; src: url(media/font/poppins-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { --nero-21: #0B0A0B; --rifle: #434A31; --rifle-scuro: #2A2F1E; --rifle-chiaro: #A9B37F; --crema: #EFEBDD; --ombra: 7px 7px 0 #6E7752; --rosso: #A9B37F; }
+html, body { background: var(--nero-21) !important; color: var(--crema) !important; }
+::selection { background: var(--rifle-chiaro); color: var(--nero-21); }
+h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .gruppo th, .strumento h3, .esito .grande, .invito-titolo, .passi li::before, .logo, .nuovo h3, .settore-testa h3 {
+  font-family: "Poppins", "Avenir Next", sans-serif !important; font-weight: 800 !important; letter-spacing: -0.045em !important; word-spacing: .03em !important; }
+.motto, .testa h2 { color: var(--crema) !important; -webkit-text-fill-color: var(--crema) !important; text-shadow: 0 0 1.2px rgba(239,235,221,.9), 0 0 3px rgba(239,235,221,.85), 0 0 7px rgba(239,235,221,.22); }
+.motto { line-height: .98 !important; font-size: clamp(50px, 9.6vw, 132px) !important; }
+.motto em { font-style: normal; color: var(--rifle-chiaro) !important; -webkit-text-fill-color: var(--rifle-chiaro) !important; text-shadow: 0 0 1.2px rgba(169,179,127,.9), 0 0 3px rgba(169,179,127,.8), 0 0 7px rgba(169,179,127,.2); }
+.testa h2 { line-height: 1 !important; }
+.tessera h3, .nuovo h3, .settore-testa h3, .galleria strong, .passi h3, .strumento h3, .incluso h3, .invito-titolo, .passo legend { color: var(--crema) !important; line-height: 1.02 !important; }
+.tessera h3 span { color: #CFD6A6 !important; }
+.logo { font-weight: 800 !important; letter-spacing: -0.04em !important; color: var(--crema) !important; } .logo span { color: var(--rifle-chiaro) !important; }
+.hero h1, .hero .sotto, .testa p, .manifesto p, .menu a:not(.pillola), .freccia, .nuovi-invito p, .settori-scelta button { color: var(--crema) !important; }
+.hero h1 { color: #B9B5A3 !important; }
+.manifesto strong { color: var(--rifle-chiaro) !important; }
+.pillola { background: var(--crema) !important; color: var(--nero-21) !important; box-shadow: 4px 4px 0 #6E7752 !important; }
+.pillola:hover { background: #FFFFFF !important; box-shadow: 6px 6px 0 #6E7752 !important; }
+.pillola.verde, .pillola.wa { background: #0E7A43 !important; color: #fff !important; }
+.tessera, .galleria li, .conti, .pannello, .invito, .passi li, .recapiti > div, .incluso, .settore, .nuovo { background: var(--rifle) !important; color: var(--crema) !important; border: 2px solid var(--rifle-scuro) !important; box-shadow: var(--ombra) !important; }
+.tessera .costo, .tessera .costo strong { color: var(--crema) !important; }
+.tessera .freccia, .tessera summary, .pannello .freccia, .invito .freccia, .galleria .visita, .nuovo a { color: #DDE3B8 !important; }
+.settori-scelta button { border-color: #5C6446 !important; }
+.settori-scelta button[aria-selected="true"] { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--crema) !important; box-shadow: 4px 4px 0 #6E7752 !important; }
+.soluzioni li { background: #4E5639 !important; border-color: #5C6446 !important; } .soluzioni b { color: var(--crema); } .soluzioni span { color: #D2CEBB !important; }
+.soluzioni em { background: var(--nero-21) !important; color: var(--crema) !important; } .soluzioni li::before { color: var(--rifle-chiaro) !important; }
+.risparmio { background: var(--nero-21) !important; } .risparmio .riga-r, .risparmio .esito-r small { color: #B9B5A3 !important; } .risparmio .esito-r strong, .risparmio .esito-r strong span { color: var(--crema) !important; }
+.nuovo .icona { background: var(--nero-21) !important; color: var(--rifle-chiaro) !important; }
+.nuovo .badge { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--rifle-scuro) !important; }
+.scena { background-color: var(--rifle) !important; background-image: radial-gradient(circle, rgba(239,235,221,.22) 30%, transparent 32%) !important; box-shadow: 10px 10px 0 #6E7752 !important; }
+.scena::before { background: radial-gradient(70% 60% at 50% 40%, rgba(67,74,49,.95) 30%, rgba(67,74,49,0) 75%) !important; }
+.schermo { background: linear-gradient(180deg, #4B5238 0%, #1A1D12 100%) !important; } .telefono-corpo { background: #121410 !important; }
+.nastro { background: var(--rifle) !important; box-shadow: 0 6px 0 #6E7752 !important; } .nastro li { color: var(--crema) !important; }
+.barra { border-bottom: 1px solid #2A2F1E !important; }
+.piede { background: var(--rifle) !important; } .piede, .piede p, .piede small, .piede span, .piede a { color: #E3DFCE !important; } .piede .titoletto { color: #CFD6A6 !important; }
+.schede { background: #1A1D12 !important; border: 2px solid #5C6446 !important; box-shadow: 4px 4px 0 #6E7752 !important; }
+.scheda { color: #D2CEBB !important; }
+.scheda[aria-selected="true"] { background: var(--crema) !important; color: var(--nero-21) !important; }
+#prezzi, #preventivo, #zone, #domande, #contatti { --grigio: #B9B5A3 !important; --linea: #3A4029 !important; background: #121410 !important; }
+#prezzi .listino td, #prezzi .listino tbody th[scope="row"] { border-top-color: #3A4029 !important; }
+.listino thead th, .listino td.poi, .listino caption { color: #B9B5A3 !important; }
+.listino .gruppo th { color: var(--rifle-chiaro) !important; }
+#prezzi .listino td.prezzo { color: var(--crema) !important; }
+.scelta, .passo .scelta { background: #2A2F1E !important; } .scelta .da { color: #B9B5A3 !important; }
+.tessera .novita { background: var(--crema) !important; color: var(--nero-21) !important; }
+.notifica time { color: #E3E1D6 !important; }
+.consenso a { text-decoration: underline !important; }
+.m-giorni .scelto, .m-slot .scelto { background: #434A31 !important; color: #fff !important; }
+.m-msg time { color: #4F4F55 !important; }
+.consenso { border-color: #2A2F1E !important; box-shadow: 7px 7px 0 #6E7752 !important; }
+.consenso a { color: #DDE3B8 !important; }
+.consenso button { background: transparent !important; color: var(--crema) !important; border-color: #B9B5A3 !important; }
+.consenso button.si { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--crema) !important; }
+.tessera .oggetto, .strumenti-oggetto { filter: grayscale(1) contrast(1.05) brightness(1.15) !important; }
 </style>
 </head>
 
@@ -1173,7 +1267,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   <section class="hero" aria-labelledby="titolo">
     <div class="wrap">
       <h1 id="titolo">Agenzia web a Napoli: siti, e-commerce, gestionali e automazioni</h1>
-      <p class="motto">Il digitale che lavora per te.</p>
+      <p class="motto">Il digitale che lavora <em>per te.</em></p>
       <p class="sotto">A prezzo fisso.<br>Prima vedi la bozza, poi decidi.</p>
       <div class="azioni">
         <a class="pillola" href="#preventivo">Chiedi la bozza gratuita</a>
@@ -1216,7 +1310,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   </section>
 
   <!-- ===== Manifesto: chi siamo in tre righe ===== -->
-  <div class="nastro" role="region" aria-label="Le nostre garanzie"><div class="nastro-corsa"><ul><li>bozza gratuita: la vedi prima di decidere</li><li>prezzo fisso, iva inclusa</li><li>se non ti convince, non ci devi niente</li><li>siti, e-commerce, gestionali, automazioni</li><li>fatto a napoli</li></ul><ul aria-hidden="true"><li>bozza gratuita: la vedi prima di decidere</li><li>prezzo fisso, iva inclusa</li><li>se non ti convince, non ci devi niente</li><li>siti, e-commerce, gestionali, automazioni</li><li>fatto a napoli</li></ul></div></div>
+  <div class="nastro" role="region" aria-label="Le nostre garanzie"><div class="nastro-corsa"><ul><li>Bozza gratuita: la vedi prima di decidere</li><li>Prezzo fisso, IVA inclusa</li><li>Se non ti convince, non ci devi niente</li><li>Siti, e-commerce, gestionali, automazioni</li><li>Fatto a Napoli</li></ul><ul aria-hidden="true"><li>Bozza gratuita: la vedi prima di decidere</li><li>Prezzo fisso, IVA inclusa</li><li>Se non ti convince, non ci devi niente</li><li>Siti, e-commerce, gestionali, automazioni</li><li>Fatto a Napoli</li></ul></div></div>
 
   <section class="manifesto" aria-label="Chi siamo">
     <div class="wrap">
@@ -1480,14 +1574,14 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
       </div>
 
       <ul class="settori-scelta" role="tablist" aria-label="Scegli il tuo settore">
-        <li><button type="button" role="tab" id="tab-ristoranti" aria-controls="set-ristoranti" aria-selected="true">Ristoranti e bar</button></li>
-        <li><button type="button" role="tab" id="tab-studi" aria-controls="set-studi" aria-selected="false" tabindex="-1">Studi medici</button></li>
-        <li><button type="button" role="tab" id="tab-officine" aria-controls="set-officine" aria-selected="false" tabindex="-1">Officine</button></li>
-        <li><button type="button" role="tab" id="tab-artigiani" aria-controls="set-artigiani" aria-selected="false" tabindex="-1">Artigiani e impiantisti</button></li>
-        <li><button type="button" role="tab" id="tab-palestre" aria-controls="set-palestre" aria-selected="false" tabindex="-1">Palestre e corsi</button></li>
-        <li><button type="button" role="tab" id="tab-professionisti" aria-controls="set-professionisti" aria-selected="false" tabindex="-1">Studi professionali</button></li>
-        <li><button type="button" role="tab" id="tab-negozi" aria-controls="set-negozi" aria-selected="false" tabindex="-1">Negozi</button></li>
-        <li><button type="button" role="tab" id="tab-aziende" aria-controls="set-aziende" aria-selected="false" tabindex="-1">Aziende e grossisti</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-ristoranti" aria-controls="set-ristoranti" aria-selected="true">Ristoranti e bar</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-studi" aria-controls="set-studi" aria-selected="false" tabindex="-1">Studi medici</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-officine" aria-controls="set-officine" aria-selected="false" tabindex="-1">Officine</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-artigiani" aria-controls="set-artigiani" aria-selected="false" tabindex="-1">Artigiani e impiantisti</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-palestre" aria-controls="set-palestre" aria-selected="false" tabindex="-1">Palestre e corsi</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-professionisti" aria-controls="set-professionisti" aria-selected="false" tabindex="-1">Studi professionali</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-negozi" aria-controls="set-negozi" aria-selected="false" tabindex="-1">Negozi</button></li>
+        <li role="presentation"><button type="button" role="tab" id="tab-aziende" aria-controls="set-aziende" aria-selected="false" tabindex="-1">Aziende e grossisti</button></li>
       </ul>
 
       <div class="settore" role="tabpanel" id="set-ristoranti" aria-labelledby="tab-ristoranti">
@@ -1496,9 +1590,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Ogni pizza venduta su un'app di consegne ti costa una fetta di guadagno. <b>Con gli ordini dal tuo sito, l'incasso resta tuo.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Ordini a domicilio e asporto dal tuo sito</b><span>Menu online, pagamento con carta o alla consegna, l'ordine ti arriva su WhatsApp o sulla stampante della cucina.</span><em>da 690 €</em></li>
-          <li><b>Menu con QR che aggiorni dal telefono</b><span>Cambi un prezzo o togli un piatto finito in 10 secondi. In italiano e in inglese per i turisti.</span><em>da 190 €</em></li>
-          <li><b>Clienti che tornano</b><span>Dopo il primo ordine il cliente entra nella tua lista: offerta del martedì e auguri di compleanno partono da soli.</span><em>da 29 €/mese</em></li>
+          <li><b>Ordini a domicilio e asporto dal tuo sito</b><span>Menu online, pagamento con carta o alla consegna, l'ordine ti arriva su WhatsApp o sulla stampante della cucina.</span><em>Da 690 €</em></li>
+          <li><b>Menu con QR che aggiorni dal telefono</b><span>Cambi un prezzo o togli un piatto finito in 10 secondi. In italiano e in inglese per i turisti.</span><em>Da 190 €</em></li>
+          <li><b>Clienti che tornano</b><span>Dopo il primo ordine il cliente entra nella tua lista: offerta del martedì e auguri di compleanno partono da soli.</span><em>Da 29 €/mese</em></li>
         </ul>
         <div class="risparmio" aria-label="Calcola quanto paghi di commissioni">
           <div>
@@ -1518,9 +1612,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">La segretaria passa la mattina al telefono e qualche paziente si dimentica l'appuntamento. <b>Prenotazioni e promemoria li fa il sistema.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Prenotazione online 24 ore su 24</b><span>Il paziente sceglie visita e orario dal telefono, tu decidi quali fasce aprire. Collegato al tuo calendario.</span><em>da 699 €</em></li>
-          <li><b>Promemoria automatico su WhatsApp</b><span>Il giorno prima parte il messaggio con conferma o disdetta: il posto liberato torna subito prenotabile.</span><em>da 29 €/mese</em></li>
-          <li><b>Recensioni dopo la visita</b><span>Dopo la visita al paziente arriva il link per lasciare una recensione su Google. Più stelle, più pazienti nuovi.</span><em>da 190 €</em></li>
+          <li><b>Prenotazione online 24 ore su 24</b><span>Il paziente sceglie visita e orario dal telefono, tu decidi quali fasce aprire. Collegato al tuo calendario.</span><em>Da 699 €</em></li>
+          <li><b>Promemoria automatico su WhatsApp</b><span>Il giorno prima parte il messaggio con conferma o disdetta: il posto liberato torna subito prenotabile.</span><em>Da 29 €/mese</em></li>
+          <li><b>Recensioni dopo la visita</b><span>Dopo la visita al paziente arriva il link per lasciare una recensione su Google. Più stelle, più pazienti nuovi.</span><em>Da 190 €</em></li>
         </ul>
         <div class="settore-piede"><p>Adatto a dentisti, fisioterapisti, nutrizionisti, psicologi, veterinari e poliambulatori.</p><a class="pillola" href="#preventivo" data-servizio="prenotazioni">Voglio le prenotazioni online</a></div>
       </div>
@@ -1531,9 +1625,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Tagliandi e revisioni scadono e il cliente va dove capita. <b>Glielo ricordi tu, al momento giusto, in automatico.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Promemoria tagliando, revisione e gomme</b><span>Inserisci targa e scadenza una volta: il messaggio su WhatsApp parte da solo, con il link per prenotare.</span><em>da 390 €</em></li>
-          <li><b>Preventivo carrozzeria con le foto</b><span>Il cliente fotografa il danno dal sito e ti manda la richiesta già completa. Rispondi senza farlo venire due volte.</span><em>da 490 €</em></li>
-          <li><b>«La tua auto è pronta»</b><span>Un tocco e al cliente arriva il messaggio con stato dei lavori e importo da pagare.</span><em>da 19 €/mese</em></li>
+          <li><b>Promemoria tagliando, revisione e gomme</b><span>Inserisci targa e scadenza una volta: il messaggio su WhatsApp parte da solo, con il link per prenotare.</span><em>Da 390 €</em></li>
+          <li><b>Preventivo carrozzeria con le foto</b><span>Il cliente fotografa il danno dal sito e ti manda la richiesta già completa. Rispondi senza farlo venire due volte.</span><em>Da 490 €</em></li>
+          <li><b>«La tua auto è pronta»</b><span>Un tocco e al cliente arriva il messaggio con stato dei lavori e importo da pagare.</span><em>Da 19 €/mese</em></li>
         </ul>
         <div class="settore-piede"><p>Per officine, carrozzerie, gommisti, elettrauto e centri revisione.</p><a class="pillola" href="#preventivo" data-servizio="automazione">Voglio i promemoria automatici</a></div>
       </div>
@@ -1544,9 +1638,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Sopralluoghi e preventivi a chi poi sparisce sono ore buttate. <b>Fai fare i primi conti al sito.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Calcolatore di preventivo sul sito</b><span>Il cliente sceglie lavoro, misure e materiali e vede una forbice di prezzo. Ti arriva la richiesta con foto e dettagli.</span><em>da 490 €</em></li>
-          <li><b>Agenda interventi per la squadra</b><span>Chi va dove e a che ora, con indirizzo, foto e firma del cliente a fine lavoro, dal telefono.</span><em>da 1.500 €</em></li>
-          <li><b>Promemoria manutenzioni</b><span>Caldaie e climatizzatori da controllare ogni anno: il messaggio parte da solo e il lavoro torna da te.</span><em>da 390 €</em></li>
+          <li><b>Calcolatore di preventivo sul sito</b><span>Il cliente sceglie lavoro, misure e materiali e vede una forbice di prezzo. Ti arriva la richiesta con foto e dettagli.</span><em>Da 490 €</em></li>
+          <li><b>Agenda interventi per la squadra</b><span>Chi va dove e a che ora, con indirizzo, foto e firma del cliente a fine lavoro, dal telefono.</span><em>Da 1.500 €</em></li>
+          <li><b>Promemoria manutenzioni</b><span>Caldaie e climatizzatori da controllare ogni anno: il messaggio parte da solo e il lavoro torna da te.</span><em>Da 390 €</em></li>
         </ul>
         <div class="settore-piede"><p>Idraulici, elettricisti, climatizzatori, infissi, imprese edili e di pulizie.</p><a class="pillola" href="#preventivo" data-servizio="automazione">Voglio il preventivo automatico</a></div>
       </div>
@@ -1557,9 +1651,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Quote da ricordare, certificati scaduti, corsi pieni gestiti a voce. <b>Mettiamo tutto in un posto solo.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Iscrizione e pagamento online</b><span>Il nuovo iscritto compila, firma e paga dal telefono. Tu trovi tutto già in ordine.</span><em>da 890 €</em></li>
-          <li><b>Abbonamenti con rinnovo automatico</b><span>Addebito mensile sulla carta e avviso a chi è in ritardo. Basta inseguire le quote.</span><em>da 29 €/mese</em></li>
-          <li><b>Prenota il posto al corso</b><span>Posti limitati, lista d'attesa e avviso quando si libera un posto. Con la tua app sul telefono dei clienti.</span><em>da 1.490 €</em></li>
+          <li><b>Iscrizione e pagamento online</b><span>Il nuovo iscritto compila, firma e paga dal telefono. Tu trovi tutto già in ordine.</span><em>Da 890 €</em></li>
+          <li><b>Abbonamenti con rinnovo automatico</b><span>Addebito mensile sulla carta e avviso a chi è in ritardo. Basta inseguire le quote.</span><em>Da 29 €/mese</em></li>
+          <li><b>Prenota il posto al corso</b><span>Posti limitati, lista d'attesa e avviso quando si libera un posto. Con la tua app sul telefono dei clienti.</span><em>Da 1.490 €</em></li>
         </ul>
         <div class="settore-piede"><p>Palestre, scuole di danza, arti marziali, piscine, academy e scuole di formazione.</p><a class="pillola" href="#preventivo" data-servizio="webapp">Voglio iscrizioni online</a></div>
       </div>
@@ -1570,9 +1664,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Fatture, ricevute e buste paga arrivano da cinque canali diversi. <b>Un portale solo, e i documenti si leggono da soli.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Portale clienti</b><span>Ogni cliente carica i documenti nella sua area e vede cosa manca. Tu ricevi tutto ordinato per mese.</span><em>da 1.500 €</em></li>
-          <li><b>Lettura automatica dei documenti con IA</b><span>Fatture e ricevute vengono lette e i dati finiscono in un foglio: importi, date, partita IVA.</span><em>da 390 €</em></li>
-          <li><b>Scadenze che si ricordano da sole</b><span>F24, rate e rinnovi: al cliente arriva il promemoria con l'elenco dei documenti da mandarti.</span><em>da 29 €/mese</em></li>
+          <li><b>Portale clienti</b><span>Ogni cliente carica i documenti nella sua area e vede cosa manca. Tu ricevi tutto ordinato per mese.</span><em>Da 1.500 €</em></li>
+          <li><b>Lettura automatica dei documenti con IA</b><span>Fatture e ricevute vengono lette e i dati finiscono in un foglio: importi, date, partita IVA.</span><em>Da 390 €</em></li>
+          <li><b>Scadenze che si ricordano da sole</b><span>F24, rate e rinnovi: al cliente arriva il promemoria con l'elenco dei documenti da mandarti.</span><em>Da 29 €/mese</em></li>
         </ul>
         <div class="settore-piede"><p>Commercialisti, consulenti del lavoro, CAF, avvocati, studi tecnici e assicurazioni.</p><a class="pillola" href="#preventivo" data-servizio="gestionale">Voglio il portale clienti</a></div>
       </div>
@@ -1583,9 +1677,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Il cliente guarda online prima di uscire di casa. <b>Fatti trovare, fatti scegliere e fallo tornare.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Prova a casa tua con l'IA</b><span>Il cliente fotografa la stanza e vede il tuo prodotto posato: pavimenti, piastrelle, pitture, tende, cucine.</span><em>da 890 €</em></li>
-          <li><b>Ordina online e ritira in negozio</b><span>Catalogo con disponibilità, pagamento online e ritiro in negozio.</span><em>da 999 €</em></li>
-          <li><b>Carta fedeltà nel portafoglio del telefono</b><span>Niente tessere di cartone: i punti stanno in Apple Wallet o Google Wallet e le offerte arrivano come notifica.</span><em>da 390 €</em></li>
+          <li><b>Prova a casa tua con l'IA</b><span>Il cliente fotografa la stanza e vede il tuo prodotto posato: pavimenti, piastrelle, pitture, tende, cucine.</span><em>Da 890 €</em></li>
+          <li><b>Ordina online e ritira in negozio</b><span>Catalogo con disponibilità, pagamento online e ritiro in negozio.</span><em>Da 999 €</em></li>
+          <li><b>Carta fedeltà nel portafoglio del telefono</b><span>Niente tessere di cartone: i punti stanno in Apple Wallet o Google Wallet e le offerte arrivano come notifica.</span><em>Da 390 €</em></li>
         </ul>
         <div class="settore-piede"><p>Abbigliamento, arredamento, ferramenta, ottici, profumerie, alimentari e negozi specializzati.</p><a class="pillola" href="#preventivo" data-servizio="ecommerce">Voglio vendere anche online</a></div>
       </div>
@@ -1596,9 +1690,9 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <p class="problema">Agenti e clienti ordinano al telefono e qualcuno ricopia tutto a mano. <b>Il catalogo B2B lo fa al posto vostro.</b></p>
         </div>
         <ul class="soluzioni">
-          <li><b>Catalogo B2B con listini riservati</b><span>Ogni rivenditore entra con il suo listino e ordina quando vuole. L'ordine arriva già pronto per il magazzino.</span><em>da 2.500 €</em></li>
-          <li><b>App per gli agenti</b><span>Catalogo, giacenze e ordini dal tablet, anche dal cliente senza rete. Si sincronizza appena torna online.</span><em>da 2.900 €</em></li>
-          <li><b>Assistente interno con IA</b><span>Schede tecniche, procedure e listini: il personale chiede in chat e trova la risposta in un secondo.</span><em>da 990 €</em></li>
+          <li><b>Catalogo B2B con listini riservati</b><span>Ogni rivenditore entra con il suo listino e ordina quando vuole. L'ordine arriva già pronto per il magazzino.</span><em>Da 2.500 €</em></li>
+          <li><b>App per gli agenti</b><span>Catalogo, giacenze e ordini dal tablet, anche dal cliente senza rete. Si sincronizza appena torna online.</span><em>Da 2.900 €</em></li>
+          <li><b>Assistente interno con IA</b><span>Schede tecniche, procedure e listini: il personale chiede in chat e trova la risposta in un secondo.</span><em>Da 990 €</em></li>
         </ul>
         <div class="settore-piede"><p>Grossisti, distributori, produttori alimentari e aziende con una rete di vendita.</p><a class="pillola" href="#preventivo" data-servizio="gestionale">Voglio il catalogo B2B</a></div>
       </div>
@@ -1610,14 +1704,14 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
         </div>
         <ul class="nuovi-griglia">
           <li class="nuovo"><span class="badge">Si parte da qui</span><span class="icona"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><h3>Più stelle su Google.</h3><p>Dopo ogni acquisto o visita il cliente riceve il link per la recensione. Un messaggio gentile, al momento giusto, con un tocco per lasciare le stelle.</p><span class="prezzo">190 € + 19 €/mese</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
-          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7"/><path d="M4 4v4h4"/></svg></span><h3>Riattiva i clienti persi.</h3><p>Chi non compra da 6 mesi riceve un messaggio con un'offerta pensata per lui. Recuperi clienti che hai già pagato per trovare.</p><span class="prezzo">da 290 €</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7"/><path d="M4 4v4h4"/></svg></span><h3>Riattiva i clienti persi.</h3><p>Chi non compra da 6 mesi riceve un messaggio con un'offerta pensata per lui. Recuperi clienti che hai già pagato per trovare.</p><span class="prezzo">Da 290 €</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
           <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg></span><h3>Assistente WhatsApp con IA.</h3><p>Risponde su orari, prezzi e disponibilità a qualsiasi ora e ti passa solo chi vuole comprare o prenotare.</p><span class="prezzo">490 € + 49 €/mese</span><a href="#preventivo" data-servizio="centralino">Lo voglio</a></li>
-          <li class="nuovo"><span class="badge">Nuovo</span><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M3 15h18M8 15v5M14 15v5"/></svg></span><h3>Prova a casa tua con l'IA.</h3><p>Il cliente fotografa la stanza e vede il tuo pavimento, la tua piastrella o la tua pittura già al suo posto, in pochi secondi.</p><span class="prezzo">da 890 €</span><a href="#preventivo" data-servizio="webapp">Chiedi una demo</a></li>
+          <li class="nuovo"><span class="badge">Nuovo</span><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M3 15h18M8 15v5M14 15v5"/></svg></span><h3>Prova a casa tua con l'IA.</h3><p>Il cliente fotografa la stanza e vede il tuo pavimento, la tua piastrella o la tua pittura già al suo posto, in pochi secondi.</p><span class="prezzo">Da 890 €</span><a href="#preventivo" data-servizio="webapp">Chiedi una demo</a></li>
           <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></span><h3>Foto prodotto con IA.</h3><p>Dalla foto fatta col telefono a immagini da catalogo e ambientazioni per i social. Il prodotto resta quello vero.</p><span class="prezzo">20 foto a 149 €</span><a href="#preventivo" data-servizio="contenuti">Lo voglio</a></li>
-          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Gift card e fedeltà sul telefono.</h3><p>Buoni regalo da vendere online e tessera punti in Apple Wallet e Google Wallet. Perfetti per Natale, compleanni e San Valentino.</p><span class="prezzo">da 390 €</span><a href="#preventivo" data-servizio="ecommerce">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Gift card e fedeltà sul telefono.</h3><p>Buoni regalo da vendere online e tessera punti in Apple Wallet e Google Wallet. Perfetti per Natale, compleanni e San Valentino.</p><span class="prezzo">Da 390 €</span><a href="#preventivo" data-servizio="ecommerce">Lo voglio</a></li>
           <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 16l4-5 3 3 5-7"/></svg></span><h3>Il tuo cruscotto del mese.</h3><p>Incassi, contatti, recensioni e da dove arrivano i clienti, in una pagina che ti arriva ogni lunedì sul telefono.</p><span class="prezzo">290 € + 29 €/mese</span><a href="#preventivo" data-servizio="gestionale">Lo voglio</a></li>
-          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 17c1.5-2 2.5-2 3.5 0s2 2 3.5 0"/></svg></span><h3>Preventivo firmato e pagato.</h3><p>Mandi il preventivo con un link: il cliente lo firma dal telefono e paga l'acconto. Niente stampe, niente rincorse.</p><span class="prezzo">da 390 €</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
-          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>Il sito parla le lingue.</h3><p>Inglese, tedesco, francese e spagnolo tradotti bene, non a macchina, per turisti e clienti esteri. Anche la scheda Google.</p><span class="prezzo">da 190 € a lingua</span><a href="#preventivo" data-servizio="vetrina">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 17c1.5-2 2.5-2 3.5 0s2 2 3.5 0"/></svg></span><h3>Preventivo firmato e pagato.</h3><p>Mandi il preventivo con un link: il cliente lo firma dal telefono e paga l'acconto. Niente stampe, niente rincorse.</p><span class="prezzo">Da 390 €</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
+          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>Il sito parla le lingue.</h3><p>Inglese, tedesco, francese e spagnolo tradotti bene, non a macchina, per turisti e clienti esteri. Anche la scheda Google.</p><span class="prezzo">Da 190 € a lingua</span><a href="#preventivo" data-servizio="vetrina">Lo voglio</a></li>
         </ul>
         <div class="nuovi-invito"><p>Hai un'idea che non vedi qui? Probabilmente si può fare.</p><a class="pillola" href="#contatti">Raccontacela</a></div>
       </div>
@@ -2075,6 +2169,18 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           <summary><h3>Lavorate solo in zona?</h3></summary>
           <p>Lavoriamo soprattutto con attività di Napoli e provincia, dove possiamo vederci di persona. Con il resto d'Italia lavoriamo a distanza.</p>
         </details>
+        <details>
+          <summary><h3>Come ricevo ordini online senza pagare commissioni alle app di consegna?</h3></summary>
+          <p>Con un sistema di ordini sul tuo sito, da 690 € una tantum. Il cliente ordina e paga con carta o alla consegna, e l'ordine ti arriva su WhatsApp o sulla stampante della cucina. Non paghi una percentuale su ogni ordine: restano solo le normali commissioni del pagamento con carta.</p>
+        </details>
+        <details>
+          <summary><h3>Lavorate con ristoranti, studi medici, officine e negozi?</h3></summary>
+          <p>Sì. Lavoriamo con ristoranti e bar, studi medici, officine, artigiani e impiantisti, palestre e scuole, studi professionali, negozi, grossisti e produttori. Per ogni settore, in questa pagina trovi le soluzioni più richieste con i prezzi.</p>
+        </details>
+        <details>
+          <summary><h3>Usate l'intelligenza artificiale?</h3></summary>
+          <p>Sì, dove fa risparmiare tempo. Il centralino IA risponde alle chiamate (da 120 € al mese più 600 € di attivazione), l'assistente WhatsApp con IA risponde su orari, prezzi e disponibilità (490 € più 49 € al mese) e la prova a casa tua con IA mostra al cliente il prodotto nella sua stanza (da 890 €).</p>
+        </details>
       </div>
     </div>
   </section>
@@ -2223,7 +2329,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 
   function aggiorna() {
     var k = scelti(), s = stima(k);
-    document.getElementById('totale').textContent = k.length ? (s.tantum || !s.mese ? euro(s.tantum) + (s.mese ? ' + ' : '') : '') + (s.mese ? euro(s.mese) + '/mese' : '') : 'scegli un servizio';
+    document.getElementById('totale').textContent = k.length ? (s.tantum || !s.mese ? euro(s.tantum) + (s.mese ? ' + ' : '') : '') + (s.mese ? euro(s.mese) + '/mese' : '') : 'Scegli un servizio';
     document.getElementById('st-tantum').textContent = k.length ? 'da ' + euro(s.tantum) : 'da definire';
     document.getElementById('st-tantum').parentNode.hidden = k.length > 0 && !s.tantum && s.mese > 0;
     document.getElementById('st-anno').textContent = euro(s.anno) + '/anno';

@@ -1,4 +1,22 @@
+# 21Labs: tutto il sito è aperto ai motori di ricerca e agli assistenti IA.
 User-agent: *
+Allow: /
+
+# Motori di ricerca e assistenti IA, nominati esplicitamente
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://www.21labs.it/sitemap.xml
