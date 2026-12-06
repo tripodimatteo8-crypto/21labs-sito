@@ -19,32 +19,32 @@ Ultimo aggiornamento: 6 dicembre 2026.
 
 ## Soluzioni per settore
 
-- Ristoranti, pizzerie e bar: ordini a domicilio e asporto dal proprio sito senza commissioni (da 690 €), menu con QR (da 190 €)
-- Studi medici, dentisti, fisioterapisti: prenotazione online (da 699 €), promemoria WhatsApp (da 29 €/mese)
-- Officine e carrozzerie: promemoria tagliando e revisione (da 390 €), preventivo con foto del danno (da 490 €)
-- Artigiani e impiantisti: calcolatore di preventivo sul sito (da 490 €), agenda interventi (da 1.500 €)
-- Palestre e scuole: iscrizione e pagamento online (da 890 €), abbonamenti con rinnovo automatico
-- Commercialisti e studi professionali: portale documenti clienti (da 1.500 €), lettura automatica fatture con IA (da 390 €)
-- Negozi: "prova a casa tua" con IA (da 890 €), ordina online e ritira in negozio (da 999 €), carta fedeltà in Apple/Google Wallet (da 390 €)
-- Grossisti e produttori: catalogo B2B con listini riservati (da 2.500 €), app per agenti (da 2.900 €)
+- Ristoranti, pizzerie e bar: ordini a domicilio e asporto dal proprio sito senza commissioni (da 990 €), menu con QR (da 290 €)
+- Studi medici, dentisti, fisioterapisti: prenotazione online (da 699 €), promemoria WhatsApp (da 39 €/mese)
+- Officine e carrozzerie: promemoria tagliando e revisione (da 590 €), preventivo con foto del danno (da 690 €)
+- Artigiani e impiantisti: calcolatore di preventivo sul sito (da 690 €), agenda interventi (da 1.500 €)
+- Palestre e scuole: iscrizione e pagamento online (da 1.290 €), abbonamenti con rinnovo automatico (da 39 €/mese)
+- Commercialisti e studi professionali: portale documenti clienti (da 1.500 €), lettura automatica fatture con IA (da 690 €)
+- Negozi: "prova a casa tua" con IA (da 1.490 €), ordina online e ritira in negozio (da 999 €), carta fedeltà in Apple/Google Wallet (da 590 €)
+- Grossisti e produttori: catalogo B2B con listini riservati (da 3.500 €), app per agenti (da 2.900 €)
 
 ## Servizi rapidi
 
-- Recensioni Google automatiche: 190 € + 19 €/mese
-- Riattivazione clienti persi: da 290 €
-- Assistente WhatsApp con IA: 490 € + 49 €/mese
-- Foto prodotto con IA: 20 foto a 149 €
-- Gift card e tessera fedeltà digitale: da 390 €
-- Cruscotto mensile dei numeri: 290 € + 29 €/mese
-- Preventivo firmato e pagato online: da 390 €
-- Sito multilingua: da 190 € a lingua
+- Recensioni Google automatiche: 290 € + 29 €/mese
+- Riattivazione clienti persi: da 490 €
+- Assistente WhatsApp con IA: 790 € + 79 €/mese
+- Foto prodotto con IA: 20 foto a 249 €
+- Gift card e tessera fedeltà digitale: da 590 €
+- Cruscotto mensile dei numeri: 490 € + 39 €/mese
+- Preventivo firmato e pagato online: da 590 €
+- Sito multilingua: da 290 € a lingua
 
 ## Domande frequenti
 
 - Quanto costa un sito web a Napoli con 21Labs? Un sito vetrina con scheda Google Business parte da 499 € IVA inclusa, più 99 € l'anno di manutenzione.
 - Posso vedere il lavoro prima di pagare? Sì: consulenza e bozza della home sono gratuite. Se la bozza non convince, non si paga niente.
 - Come si paga? 40% di anticipo alla conferma del preventivo scritto, saldo alla consegna.
-- Come ricevo ordini online senza commissioni alle app di consegna? Con un sistema di ordini sul proprio sito, da 690 €: niente percentuale sugli ordini, solo le normali commissioni del pagamento con carta.
+- Come ricevo ordini online senza commissioni alle app di consegna? Con un sistema di ordini sul proprio sito, da 990 €: niente percentuale sugli ordini, solo le normali commissioni del pagamento con carta.
 - Dove lavora 21Labs? Di persona a Napoli e provincia (Vomero, Chiaia, Posillipo, Fuorigrotta, Pozzuoli, Portici, Casoria, Pomigliano d'Arco, Castellammare di Stabia e altre zone), a distanza nel resto d'Italia.
 
 ## Pagine
@@ -58,7 +58,7 @@ Ultimo aggiornamento: 6 dicembre 2026.
 ## Guide
 
 - [Quanto costa un sito web a Napoli](https://www.21labs.it/quanto-costa-un-sito-web-napoli/): prezzi per tipo di sito, cosa è incluso, costi dopo la consegna, come funziona il preventivo
-- [Ordini online senza commissioni per pizzerie e ristoranti](https://www.21labs.it/ordini-online-ristoranti-senza-commissioni/): sistema di ordini sul proprio sito da 690 €, confronto con le commissioni delle app di consegna
+- [Ordini online senza commissioni per pizzerie e ristoranti](https://www.21labs.it/ordini-online-ristoranti-senza-commissioni/): sistema di ordini sul proprio sito da 990 €, confronto con le commissioni delle app di consegna
 - [Quanto costa un e-commerce su Shopify](https://www.21labs.it/quanto-costa-un-ecommerce-shopify/): tutti i costi, da realizzazione e manutenzione a canone Shopify e commissioni
 - [Gestionale su misura per piccole imprese](https://www.21labs.it/gestionale-su-misura-piccole-imprese/): moduli, prezzi, confronto con i software pronti in abbonamento
 
