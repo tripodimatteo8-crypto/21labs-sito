@@ -15,18 +15,22 @@ Ultimo aggiornamento: 6 dicembre 2026.
 - Centralino IA che risponde alle chiamate: da 120 € al mese più 600 € di attivazione
 - Pacchetto contenuti social (6 video e 6 grafiche): 390 €
 - Campagne Google e Meta: 199 € al mese più 290 € di avvio
+- Visibilità su Google e sulle IA (ChatGPT, Perplexity): 390 € di avvio più 190 € al mese; controllo tecnico, una pagina nuova al mese, controllo mensile delle risposte delle IA, report
+- Gestione della scheda Google Business: 89 € al mese; post e foto, risposte alle recensioni, orari aggiornati, report
+- Contatti dalle pubblicità subito sul telefono (moduli Facebook, Instagram, Google o sito → WhatsApp o Telegram): da 490 €
+- Passaggio a Shopify da WooCommerce, PrestaShop o Wix con redirect 301: da 1.690 €, manutenzione 150 € l'anno
 - Tutto incluso (sito o e-commerce, gestionale e due automazioni): 2.490 €
 
-## Soluzioni per settore
+## Soluzioni per settore (una pagina per settore)
 
-- Ristoranti, pizzerie e bar: ordini a domicilio e asporto dal proprio sito senza commissioni (da 990 €), menu con QR (da 290 €)
-- Studi medici, dentisti, fisioterapisti: prenotazione online (da 699 €), promemoria WhatsApp (da 39 €/mese)
-- Officine e carrozzerie: promemoria tagliando e revisione (da 590 €), preventivo con foto del danno (da 690 €)
-- Artigiani e impiantisti: calcolatore di preventivo sul sito (da 690 €), agenda interventi (da 1.500 €)
-- Palestre e scuole: iscrizione e pagamento online (da 1.290 €), abbonamenti con rinnovo automatico (da 39 €/mese)
-- Commercialisti e studi professionali: portale documenti clienti (da 1.500 €), lettura automatica fatture con IA (da 690 €)
-- Negozi: "prova a casa tua" con IA (da 1.490 €), ordina online e ritira in negozio (da 999 €), carta fedeltà in Apple/Google Wallet (da 590 €)
-- Grossisti e produttori: catalogo B2B con listini riservati (da 3.500 €), app per agenti (da 2.900 €)
+- [Ristoranti, pizzerie e bar](https://www.21labs.it/settori/ristoranti/): ordini a domicilio e asporto dal proprio sito senza commissioni (da 990 €), menu con QR (da 290 €)
+- [Studi medici, dentisti, fisioterapisti](https://www.21labs.it/settori/studi-medici/): prenotazione online (da 699 €), promemoria WhatsApp (da 39 €/mese)
+- [Officine e carrozzerie](https://www.21labs.it/settori/officine/): promemoria tagliando e revisione (da 590 €), preventivo con foto del danno (da 690 €)
+- [Artigiani e impiantisti](https://www.21labs.it/settori/artigiani/): calcolatore di preventivo sul sito (da 690 €), agenda interventi (da 1.500 €)
+- [Palestre e scuole](https://www.21labs.it/settori/palestre/): iscrizione e pagamento online (da 1.290 €), abbonamenti con rinnovo automatico (da 39 €/mese)
+- [Commercialisti e studi professionali](https://www.21labs.it/settori/studi-professionali/): portale documenti clienti (da 1.500 €), lettura automatica fatture con IA (da 690 €)
+- [Negozi](https://www.21labs.it/settori/negozi/): "prova a casa tua" con IA (da 1.490 €), ordina online e ritira in negozio (da 999 €), carta fedeltà in Apple/Google Wallet (da 590 €)
+- [Grossisti e produttori](https://www.21labs.it/settori/aziende/): catalogo B2B con listini riservati (da 3.500 €), app per agenti (da 2.900 €)
 
 ## Servizi rapidi
 
@@ -45,12 +49,13 @@ Ultimo aggiornamento: 6 dicembre 2026.
 - Posso vedere il lavoro prima di pagare? Sì: consulenza e bozza della home sono gratuite. Se la bozza non convince, non si paga niente.
 - Come si paga? 40% di anticipo alla conferma del preventivo scritto, saldo alla consegna.
 - Come ricevo ordini online senza commissioni alle app di consegna? Con un sistema di ordini sul proprio sito, da 990 €: niente percentuale sugli ordini, solo le normali commissioni del pagamento con carta.
+- Potete far comparire la mia attività su ChatGPT? Nessuno può garantirlo. Con il servizio di visibilità su Google e sulle IA (390 € + 190 €/mese) si sistema il sito, si pubblica ogni mese una pagina che risponde alle domande dei clienti e si controlla cosa rispondono Google, ChatGPT e Perplexity.
 - Dove lavora 21Labs? Di persona a Napoli e provincia (Vomero, Chiaia, Posillipo, Fuorigrotta, Pozzuoli, Portici, Casoria, Pomigliano d'Arco, Castellammare di Stabia e altre zone), a distanza nel resto d'Italia.
 
 ## Pagine
 
-- [Home e servizi](https://www.21labs.it/): servizi, lavori, strumenti gratuiti, listino, preventivo online, domande frequenti
-- [Soluzioni per settore](https://www.21labs.it/#settori)
+- [Home](https://www.21labs.it/): le quattro aree di servizio, settori, lavori, strumenti gratuiti, listino, preventivo online, domande frequenti
+- [Tutti i servizi con i prezzi](https://www.21labs.it/servizi/): catalogo completo di 29 servizi in quattro aree (farti trovare, vendere online, lavorare meno, far tornare i clienti)
 - [Listino prezzi](https://www.21labs.it/#prezzi)
 - [Preventivo online](https://www.21labs.it/#preventivo)
 - [Domande frequenti](https://www.21labs.it/#domande)
