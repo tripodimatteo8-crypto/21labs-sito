@@ -117,3 +117,7 @@ main.largo > h1, main.largo > .agg, main.largo > .risposta, main.largo > .invito
 .altri-titolo + .altre { margin-top: 18px; }
 @media (max-width: 760px) { .barra-menu { display: none; } }
 @media (max-width: 640px) { .calcolo { grid-template-columns: 1fr; } .catalogo { grid-template-columns: 1fr; } }
+
+/* Blog */
+.messaggio { margin-top: 10px; padding: 16px 18px; background: var(--scuro); border: 2px solid var(--rifle-scuro); border-left: 6px solid var(--chiaro); border-radius: 14px; white-space: pre-line; }
+.elenco-blog time { display: block; margin-top: 6px; font-size: 14px; color: var(--grigio); }
