@@ -1360,6 +1360,14 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 .settori-griglia .vai::after { content: " ›"; }
 @media (max-width: 980px) { .settori-griglia { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .settori-griglia { grid-template-columns: 1fr; gap: 12px; } .settori-griglia a { flex-direction: row; align-items: center; justify-content: space-between; padding: 15px 18px; box-shadow: 4px 4px 0 var(--rosso); border-radius: 18px; } .settori-griglia .nome { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 18px; letter-spacing: -0.03em; color: #EFEBDD; } .settori-griglia b { display: none; } .settori-griglia .vai { margin: 0; padding: 0; font-size: 0; text-decoration: none; } .settori-griglia .vai::after { content: "›"; font-size: 26px; line-height: 1; } .tessera.area .figura { display: none; } }
+/* 08-12: leggibilità del risultato sponsor e della voce scelta nel preventivo */
+.esito:not(.esito-bozza) { background: #2A2F1E !important; color: var(--crema) !important; --testo: #EFEBDD; --grigio: #B9B5A3; --linea: #434A31; }
+.esito:not(.esito-bozza) .grande { color: var(--rifle-chiaro) !important; }
+.esito:not(.esito-bozza) .righe dd { color: var(--crema) !important; }
+.scelta:has(input:checked) { background: var(--crema) !important; color: var(--nero-21) !important; box-shadow: inset 0 0 0 2px var(--rifle-chiaro) !important; }
+.scelta:has(input:checked) .nome { color: var(--nero-21) !important; font-weight: 700; }
+.scelta:has(input:checked) .da { color: #434A31 !important; }
+.scelta:has(input:checked) input { accent-color: #434A31 !important; }
 </style>
 </head>
 
