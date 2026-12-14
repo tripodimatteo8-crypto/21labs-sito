@@ -760,7 +760,7 @@ Qui trovi le risposte alle domande che ci fanno più spesso negozi, ristoranti, 
 
 ## Dal blog
 
-[Come chiedere recensioni su GoogleIl link, il momento giusto e 6 messaggi da copiare7 dicembre 2026](https://www.21labs.it/blog/come-chiedere-recensioni-google-clienti/)
+[Orari di Natale sulla scheda GoogleDove si cambiano, giorni chiusi, doppie fasce e ferie14 dicembre 2026](https://www.21labs.it/blog/orari-natale-festivi-scheda-google/)[Come chiedere recensioni su GoogleIl link, il momento giusto e 6 messaggi da copiare7 dicembre 2026](https://www.21labs.it/blog/come-chiedere-recensioni-google-clienti/)
 
 ## Hai una domanda che non trovi qui?
 
@@ -2538,11 +2538,11 @@ Titolo: Blog: consigli pratici per negozi e imprese | 21Labs
 
 # Il blog di 21Labs, un consiglio a settimana.
 
-Ultimo articolo il 7 dicembre 2026
+Ultimo articolo il 14 dicembre 2026
 
 Articoli brevi e pratici per negozi, ristoranti, studi e piccole imprese: cosa fare per farsi trovare, vendere online e lavorare meno, con esempi da copiare e fonti per i dati che non sono nostri.
 
-[Come chiedere recensioni su GoogleIl link, il momento giusto e 6 messaggi da copiare7 dicembre 2026](https://www.21labs.it/blog/come-chiedere-recensioni-google-clienti/)
+[Orari di Natale sulla scheda GoogleDove si cambiano, giorni chiusi, doppie fasce e ferie14 dicembre 2026](https://www.21labs.it/blog/orari-natale-festivi-scheda-google/)[Come chiedere recensioni su GoogleIl link, il momento giusto e 6 messaggi da copiare7 dicembre 2026](https://www.21labs.it/blog/come-chiedere-recensioni-google-clienti/)
 
 ## Vuoi parlarne per la tua attività?
 
@@ -2702,3 +2702,128 @@ Non puoi cancellarla tu. Puoi rispondere, e se la recensione viola le norme di G
 Ti consigliamo al massimo un promemoria, qualche giorno dopo la prima richiesta. Di più diventa insistente.
 
 [Prenotazioni online per parrucchieriAgenda online, promemoria e acconto: costi](https://www.21labs.it/prenotazioni-online-parrucchieri-estetisti/)[Carta fedeltà digitale per negoziPunti in Apple Wallet e Google Wallet, gift card online](https://www.21labs.it/carta-fedelta-digitale-negozi/)[Come farsi trovare su ChatGPTCrawler, pagine e dati per essere citati dalle IA](https://www.21labs.it/come-farsi-trovare-su-chatgpt/)[Tutti gli articoliUn consiglio pratico a settimana](https://www.21labs.it/blog/)
+
+---
+
+URL: https://www.21labs.it/blog/orari-natale-festivi-scheda-google/
+Titolo: Orari di Natale su Google: come impostarli | 21Labs
+
+# Orari di Natale sulla scheda Google: come aggiornarli prima delle feste
+
+Pubblicato il 14 dicembre 2026 · di Matteo Tripodi, 21Labs
+
+Per impostare gli orari di Natale apri la scheda della tua attività su Google: Modifica, poi Orario, poi Orari speciali. Per ogni giorno di festa indica se sei chiuso o gli orari di apertura e salva. Fallo qualche giorno prima: Google controlla le modifiche prima di pubblicarle.
+
+## Come imposto gli orari di Natale sulla scheda Google?
+
+Si usano gli orari speciali: valgono solo per i giorni che scegli, mentre l'orario di tutti i giorni resta com'è. Da computer:
+
+- Cerca su Google il nome della tua attività, oppure vai su google.com/search?q=my+business, ed entra nel tuo profilo.
+
+- Clicca su Modifica (l'icona della matita), poi Informazioni sull'attività e Orario.
+
+- Accanto a Orari speciali clicca Modifica.
+
+- Clicca Rivedi per confermare una data che Google ti suggerisce, oppure Aggiungi una data per sceglierne una tu.
+
+- Indica se quel giorno sei chiuso o con quali orari apri, poi clicca Salva.
+
+Sono i passaggi della [guida ufficiale di Google sugli orari speciali](https://support.google.com/business/answer/6303076?hl=it). Google controlla le modifiche prima di mostrarle nel profilo e non dice quanto tempo serve: per questo conviene farlo con qualche giorno di anticipo, non la mattina di Natale.
+
+## Quali giorni conviene controllare tra dicembre e gennaio?
+
+Questi sono i giorni in cui i clienti cercano più spesso se sei aperto. Il 24 e il 31 dicembre non sono festivi, ma molti negozi chiudono prima: anche quelli vanno indicati.
+
+| Giorno | Festivo? | Cosa impostare |
+
+| Giovedì 24 dicembre, Vigilia | No | L'orario ridotto, se chiudi prima |
+
+| Venerdì 25 dicembre, Natale | Sì | Chiuso, oppure gli orari se apri |
+
+| Sabato 26 dicembre, Santo Stefano | Sì | Chiuso, oppure gli orari se apri |
+
+| Domeniche di dicembre | Dipende | Gli orari, se apri anche se di solito sei chiuso |
+
+| Giovedì 31 dicembre | No | L'orario ridotto, oppure due fasce se riapri la sera |
+
+| Venerdì 1 gennaio 2027, Capodanno | Sì | Chiuso, oppure gli orari se apri |
+
+| Mercoledì 6 gennaio 2027, Epifania | Sì | Chiuso, oppure gli orari se apri |
+
+Date del calendario 2026-2027. Conta l'orario che fai davvero, non quello del calendario.
+
+## Come segno un giorno chiuso o con orari diversi?
+
+Dentro gli orari speciali, per ogni data:
+
+- Giorno chiuso: lascia selezionata la casella Chiuso.
+
+- Aperto con orari diversi: togli la spunta da Chiuso e scrivi l'orario di apertura e di chiusura.
+
+- Due fasce nello stesso giorno, per esempio mattina e sera: clicca Altro, poi Aggiungi orario +.
+
+- Aperto dopo mezzanotte: una fascia non può superare le 24 ore, quindi dividi l'orario in due fasce, una per giorno.
+
+- Data sbagliata: clicca Elimina accanto alla data se era un giorno chiuso, oppure Altro e poi Rimuovi giorno se era un giorno aperto.
+
+## Devo confermare anche i giorni in cui faccio l'orario normale?
+
+Sì. Google consiglia di confermare gli orari delle festività ufficiali anche quando sono uguali a quelli di sempre: così chi ti cerca sa che l'orario mostrato è giusto. Basta aprire la data suggerita con Rivedi e salvarla con l'orario normale.
+
+C'è una condizione: gli orari speciali compaiono solo se nella scheda è impostato un orario standard, cioè se l'attività risulta Aperta (orario standard specificato). Se la tua scheda non ha ancora un orario settimanale, inseriscilo prima.
+
+## Chiudo per ferie dopo le feste: uso gli orari speciali?
+
+Dipende da quanti giorni stai chiuso:
+
+- fino a 6 giorni di fila: usa gli orari speciali e segna ogni giorno come chiuso;
+
+- 7 giorni di fila o più, oppure se non sai quando riapri: Google chiede di segnare l'attività come Chiusa temporaneamente.
+
+Se invece cambiano solo alcuni servizi, per esempio le consegne o il ritiro in negozio, Google prevede la voce Altri orari, separata dall'orario del negozio.
+
+## Cosa devo aggiornare oltre alla scheda Google?
+
+Il cliente che trova un orario su Google e uno diverso altrove non sa a quale credere. Quando cambi gli orari delle feste, aggiorna nello stesso giorno:
+
+- la pagina dei contatti del tuo sito;
+
+- il messaggio automatico di WhatsApp Business, se lo usi;
+
+- la bio o un post fissato su Instagram e Facebook;
+
+- il cartello in vetrina.
+
+Dopo le feste controlla che la scheda sia tornata all'orario normale, e rispondi alle recensioni arrivate a dicembre: se ti servono messaggi pronti per chiederne altre, leggi [come chiedere una recensione su Google](https://www.21labs.it/blog/come-chiedere-recensioni-google-clienti/).
+
+Se preferisci non pensarci, la [Gestione della scheda Google](https://www.21labs.it/servizi/#scheda) di 21Labs costa 89 € al mese. Comprende gli orari delle festività e delle chiusure, post e foto nuove ogni mese e le risposte alle recensioni.
+
+## Vuoi che ci pensiamo noi?
+
+Raccontaci cosa ti serve: la consulenza è gratuita e ricevi un preventivo scritto con prezzo e tempi.
+
+[Scrivici su WhatsApp](https://wa.me/393471903026?text=Ciao%2021Labs%21%20Ho%20letto%20l%27articolo%20sugli%20orari%20di%20Natale%20su%20Google%20e%20vorrei%20una%20mano%20con%20la%20scheda%20della%20mia%20attivit%C3%A0.)[Fai il preventivo online](https://www.21labs.it/#preventivo)
+
+## Domande frequenti
+
+### Gli orari speciali cambiano per sempre l'orario della mia attività?
+
+No. Gli orari speciali valgono solo per le date che indichi. Negli altri giorni Google continua a mostrare l'orario settimanale normale.
+
+### Quanto ci mettono gli orari nuovi ad apparire su Google?
+
+Google controlla le modifiche prima di pubblicarle e non indica un tempo preciso. Imposta gli orari delle feste con qualche giorno di anticipo.
+
+### Il 31 dicembre apro anche dopo mezzanotte: come lo segno?
+
+Una fascia di orari speciali non può superare le 24 ore. Dividi l'orario in due fasce: una il 31 dicembre fino a mezzanotte e una il 1 gennaio da mezzanotte all'ora di chiusura.
+
+### Chiudo per due settimane a gennaio: cosa devo fare?
+
+Per una chiusura di 7 giorni di fila o più Google chiede di usare l'opzione Chiusa temporaneamente, non gli orari speciali.
+
+### Devo impostare gli orari speciali se a Natale faccio l'orario normale?
+
+Google consiglia di confermare comunque le festività ufficiali, anche con l'orario normale, così i clienti sanno che l'orario mostrato è corretto.
+
+[Come farsi trovare su ChatGPTCrawler, pagine e dati per essere citati dalle IA](https://www.21labs.it/come-farsi-trovare-su-chatgpt/)[Carta fedeltà digitale per negoziPunti in Apple Wallet e Google Wallet, gift card online](https://www.21labs.it/carta-fedelta-digitale-negozi/)[Prenotazioni online per parrucchieriAgenda online, promemoria e acconto: costi](https://www.21labs.it/prenotazioni-online-parrucchieri-estetisti/)[Tutti gli articoliUn consiglio pratico a settimana](https://www.21labs.it/blog/)
