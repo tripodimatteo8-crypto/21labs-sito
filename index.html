@@ -27,14 +27,10 @@
 <link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-
-<!-- Google tag (gtag.js): incolla qui lo snippet di Google Ads / Analytics.
-     I clic sui link WhatsApp inviano già l'evento "generate_lead" se gtag è presente. -->
-
 <script>document.documentElement.className = 'js';</script>
-<link rel="preload" href="media/font/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="media/font/InterTight-500.woff" as="font" type="font/woff" crossorigin>
-
+<link rel="preload" href="media/hero-leak.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="media/studio.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -599,1033 +595,173 @@
  ]
 }
 </script>
-
-<style>
-:root {
-  /* Layout: pagina nera alla Apple. Titoli grandi al centro, tessere grigio scuro con testo a sinistra.
-     L'azzurro e l'alba sul Vesuvio portano la città senza nominarla a ogni riga. */
-  --nero: #121114;
-  --tessera: #1B191C;
-  --rilievo: #262326;
-  --testo: #EDE8E3;
-  --grigio: #9A9497;
-  --linea: #332F32;
-  --azzurro: #F0583E;
-  --pillola: #E8402A;
-  --alba: linear-gradient(100deg, #E02A1C 0%, #EE4A2A 55%, #F2843F 100%);
-  --verde-wa: #0E7A43;
-  /* le schermate disegnate dentro le tessere restano chiare, come schermate vere */
-  --ui-carta: #FFFFFF;
-  --ui-testo: #1D1D1F;
-  --ui-grigio: #6E6E73;
-  --ui-velo: #F5F5F7;
-  --ui-azzurro: #006BB6;
-  --font: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --titoli: "Michroma", "Space Grotesk", sans-serif;
-  --petrolio: #275B66;
-  color-scheme: dark;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--nero); }
-body {
-  margin: 0; background: var(--nero); color: var(--testo);
-  font-family: var(--font); font-size: 17px; line-height: 1.47; letter-spacing: -0.011em;
-  -webkit-font-smoothing: antialiased;
-}
-h1, h2, h3, h4, p, ul, ol, dl, dd, figure, fieldset, table { margin: 0; }
-ul, ol { padding: 0; list-style: none; }
-fieldset { border: 0; padding: 0; min-width: 0; }
-h2, h3 { font-weight: 700; letter-spacing: -0.03em; line-height: 1.08; text-wrap: balance; }
-a { color: var(--azzurro); text-decoration: none; }
-a:hover { text-decoration: underline; text-underline-offset: 3px; }
-:focus-visible { outline: 3px solid var(--azzurro); outline-offset: 3px; border-radius: 8px; }
-[id] { scroll-margin-top: 72px; }
-.wrap { max-width: 1080px; margin-inline: auto; padding-inline: clamp(16px, 4vw, 32px); }
-
-.pillola {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  background: var(--pillola); color: #fff; border: 0; border-radius: 980px; cursor: pointer;
-  padding: 12px 22px; font: 500 17px/1.2 var(--font); letter-spacing: -0.011em; text-align: center;
-}
-.pillola:hover { background: #2F6E7B; text-decoration: none; }
-.pillola.piccola { padding: 7px 15px; font-size: 14px; }
-.pillola.bianca { background: #F5F5F7; color: #1D1D1F; }
-.pillola.bianca:hover { background: #FFFFFF; }
-.pillola.verde { background: var(--verde-wa); }
-.pillola.verde:hover { background: #109552; }
-.freccia::after { content: " ›"; }
-
-/* ---------- Barra ---------- */
-.barra {
-  position: sticky; top: 0; z-index: 20; background: rgba(32, 29, 28, 0.78);
-  -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-}
-.barra .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; }
-.logo { font-weight: 700; font-size: 21px; letter-spacing: -0.04em; color: var(--testo); }
-.logo:hover { text-decoration: none; }
-.logo span { color: var(--azzurro); }
-.menu { display: flex; align-items: center; gap: 28px; font-size: 14px; }
-.menu a:not(.pillola) { color: var(--testo); }
-
-/* ---------- Apertura ---------- */
-.hero { padding-top: clamp(44px, 7vw, 84px); text-align: center; }
-.hero h1 { font-size: clamp(15px, 1.9vw, 21px); font-weight: 600; letter-spacing: -0.012em; line-height: 1.3; color: var(--azzurro); }
-.hero .motto {
-  font-size: clamp(40px, 8.4vw, 88px); font-weight: 700; letter-spacing: -0.04em; line-height: 1.05; margin-top: 12px; padding-bottom: 0.08em; text-wrap: balance;
-  color: #FF9A62; background: var(--alba); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-}
-.hero .sotto { font-size: clamp(19px, 2.4vw, 26px); letter-spacing: -0.02em; line-height: 1.25; margin: 14px auto 0; max-width: 26em; text-wrap: balance; color: var(--testo); }
-.hero .azioni { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 28px; margin-top: 26px; }
-
-.scena {
-  position: relative; overflow: hidden; border-radius: 28px; margin-top: clamp(36px, 5vw, 56px);
-  padding: clamp(36px, 5vw, 60px) 16px 0; display: grid; justify-items: center; color: #fff; text-align: left;
-  background: linear-gradient(180deg, #0B0A0A 0%, #121515 35%, #16292C 62%, #1F4750 84%, #3E8796 100%);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
-  perspective: 1400px;
-}
-.scena::before {
-  content: ""; position: absolute; inset: 0 0 45% 0; z-index: 1; pointer-events: none;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0) 100%);
-}
-.scena-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none; }
-.telefono { position: relative; z-index: 2; width: min(300px, 100%); margin-bottom: -44px; }
-.telefono-corpo {
-  position: relative; border-radius: 44px; padding: 10px; background: #090C22;
-  box-shadow: 0 60px 90px -30px rgba(0, 0, 0, 0.9), inset 0 0 0 1.5px rgba(255, 255, 255, 0.18);
-  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-origin: 50% 60%;
-  transition: transform 0.25s ease-out; will-change: transform;
-  animation: entra3d 1.5s cubic-bezier(0.16, 0.84, 0.24, 1) backwards;
-}
-.telefono-corpo::after {
-  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
-  background: linear-gradient(115deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 26%, rgba(255, 255, 255, 0) 74%, rgba(255, 255, 255, 0.07) 100%);
-}
-@keyframes entra3d { from { transform: rotateX(34deg) rotateY(-28deg) translateY(60px) scale(0.9); opacity: 0; } }
-.schermo { border-radius: 35px; padding: 28px 12px 64px; background: linear-gradient(180deg, #151818 0%, #1A3238 55%, #2D6A77 100%); }
-.ora { font-size: 58px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; text-align: center; font-variant-numeric: tabular-nums; }
-.giorno { text-align: center; font-size: 14px; color: #DAD8F5; margin-top: 8px; }
-.notifiche { display: grid; gap: 9px; margin-top: 22px; }
-.notifica {
-  display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 10px; align-items: start;
-  background: rgba(255, 255, 255, 0.16); border-radius: 17px; padding: 11px 12px;
-  animation: arriva 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i) * 0.4s + 0.9s);
-}
-.notifica .icona { width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: var(--c); }
-.notifica .icona svg { width: 18px; height: 18px; }
-.notifica b { display: block; font-size: 13px; font-weight: 600; line-height: 1.3; }
-.notifica p { font-size: 13px; line-height: 1.35; color: #F1F0FF; }
-.notifica time { font-size: 12px; color: #D5D3F0; font-variant-numeric: tabular-nums; }
-@keyframes arriva { from { opacity: 0; transform: translateY(16px) scale(0.97); } to { opacity: 1; transform: none; } }
-
-/* ---------- Manifesto ---------- */
-.manifesto { padding-block: clamp(56px, 9vw, 120px); }
-.manifesto p { font-size: clamp(24px, 3.7vw, 44px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; color: var(--grigio); max-width: 21em; margin-inline: auto; }
-.manifesto strong { color: var(--testo); font-weight: 600; }
-
-/* ---------- Sezioni ---------- */
-.sezione { padding-block: clamp(64px, 10vw, 128px); }
-.testa { text-align: center; max-width: 780px; margin-inline: auto; }
-.testa h2 { font-size: clamp(32px, 5.8vw, 56px); }
-.testa p { font-size: clamp(19px, 2.2vw, 24px); letter-spacing: -0.02em; line-height: 1.3; color: var(--grigio); margin-top: 14px; text-wrap: balance; }
-
-/* ---------- Tessere dei servizi ---------- */
-.bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; margin-top: clamp(36px, 5vw, 64px); }
-.tessera { background: var(--tessera); border-radius: 28px; padding: clamp(24px, 3.4vw, 40px); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.t7 { grid-column: span 7; } .t5 { grid-column: span 5; } .t6 { grid-column: span 6; } .t4 { grid-column: span 4; }
-.tessera .novita { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: #10201F; background: linear-gradient(90deg, #8CC6D0, #3E8796); border-radius: 980px; padding: 4px 10px; }
-.tessera .oggetto { width: 160px; height: 160px; object-fit: contain; mix-blend-mode: screen; margin: -12px 0 0 -14px; filter: brightness(1.2); -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
-.tessera h3 { font-size: clamp(25px, 3.1vw, 34px); }
-.tessera h3 span { color: var(--grigio); }
-.tessera .costo { font-size: 17px; color: var(--grigio); }
-.tessera .costo strong { color: var(--testo); font-weight: 600; font-variant-numeric: tabular-nums; }
-.tessera .descr { font-size: 15px; color: var(--grigio); }
-.tessera details { font-size: 15px; }
-.tessera summary { cursor: pointer; color: var(--azzurro); list-style: none; display: inline-block; }
-.tessera summary::-webkit-details-marker { display: none; }
-.tessera summary::after { content: " +"; }
-.tessera details[open] summary::after { content: " −"; }
-.tessera details ul { list-style: disc; padding-left: 1.2em; margin-top: 10px; display: grid; gap: 5px; color: var(--testo); }
-.tessera details li::marker { color: var(--azzurro); }
-.tessera .nota { margin-top: 10px; font-size: 13px; color: var(--grigio); }
-.tessera .figura { margin-top: auto; padding-top: 18px; display: grid; place-items: center; }
-
-/* Figure disegnate in CSS: schermate chiare su tessere scure */
-.m-finestra { width: min(430px, 100%); background: var(--ui-carta); color: var(--ui-testo); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.9); font-size: 12px; line-height: 1.3; letter-spacing: 0; }
-.m-barra { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: #ECECF0; }
-.m-barra i { width: 9px; height: 9px; border-radius: 50%; background: #C7C7CC; }
-.m-barra span { margin-left: 8px; flex: 1; background: #fff; border-radius: 999px; padding: 4px 12px; color: var(--ui-grigio); font-size: 11.5px; }
-.m-copertina { padding: 20px 16px; color: #fff; background: linear-gradient(120deg, #1A3238, #275B66 65%, #5FA3B2); display: grid; gap: 4px; justify-items: start; }
-.m-copertina b { font-size: 18px; font-weight: 700; letter-spacing: -0.03em; }
-.m-copertina em { font-style: normal; font-weight: 600; margin-top: 8px; background: #fff; color: var(--ui-testo); border-radius: 999px; padding: 6px 12px; }
-.m-prodotti { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 14px 16px 16px; }
-.m-prod i { display: block; aspect-ratio: 1; border-radius: 10px; background: var(--c); }
-.m-prod b { display: block; margin-top: 6px; font-weight: 600; }
-.m-prod span { color: var(--ui-grigio); }
-
-.m-mappa { width: min(320px, 100%); display: grid; gap: 10px; font-size: 13px; line-height: 1.35; letter-spacing: 0; color: var(--ui-testo); }
-.m-cerca { background: #fff; border-radius: 999px; padding: 11px 16px 11px 40px; color: var(--ui-grigio); position: relative; }
-.m-cerca::before { content: ""; position: absolute; left: 15px; top: 50%; width: 11px; height: 11px; border: 2px solid var(--ui-grigio); border-radius: 50%; transform: translateY(-60%); }
-.m-scheda { background: #fff; border-radius: 18px; padding: 16px; display: grid; gap: 4px; box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.9); }
-.m-scheda b { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
-.m-scheda span { color: #1E7A3C; }
-.m-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.m-chips em { font-style: normal; font-weight: 600; font-size: 12px; padding: 6px 12px; border-radius: 999px; background: #E6F3FB; color: var(--ui-azzurro); }
-
-.m-agenda { width: min(320px, 100%); background: #fff; color: var(--ui-testo); border-radius: 18px; padding: 16px; box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.9); font-size: 13px; line-height: 1.3; letter-spacing: 0; }
-.m-agenda b { font-weight: 700; }
-.m-giorni, .m-slot { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.m-giorni span, .m-slot span { padding: 7px 12px; border-radius: 12px; background: var(--ui-velo); font-variant-numeric: tabular-nums; }
-.m-giorni .scelto, .m-slot .scelto { background: var(--ui-azzurro); color: #fff; font-weight: 600; }
-
-.m-gest { display: grid; grid-template-columns: 44px minmax(0, 1fr); }
-.m-lato { background: #1D1D1F; padding: 12px 0; display: grid; gap: 10px; justify-items: center; align-content: start; }
-.m-lato i { width: 20px; height: 20px; border-radius: 6px; background: rgba(255, 255, 255, 0.22); }
-.m-lato i:first-child { background: #12A0D7; }
-.m-centro { padding: 14px; display: grid; gap: 12px; }
-.m-kpi { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.m-kpi div { background: var(--ui-velo); border-radius: 10px; padding: 8px; min-width: 0; }
-.m-kpi span { display: block; color: var(--ui-grigio); font-size: 11px; }
-.m-kpi b { white-space: nowrap; font-size: 15px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.m-righe li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid #E8E8ED; }
-.m-righe span { color: var(--ui-grigio); font-variant-numeric: tabular-nums; }
-.m-righe em { font-style: normal; font-weight: 600; font-size: 11px; padding: 3px 8px; border-radius: 999px; background: #DDF3E6; color: #0B6034; }
-.m-righe em.attesa { background: #FFE9D6; color: #8A4208; }
-.m-grafico { display: flex; align-items: flex-end; gap: 7px; height: 56px; }
-.m-grafico i { flex: 1; border-radius: 5px 5px 0 0; background: #D2D2D7; height: var(--h); }
-.m-grafico i:last-child { background: #12A0D7; }
-
-.m-chat { width: min(380px, 100%); background: #fff; color: var(--ui-testo); border-radius: 22px; overflow: hidden; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.9); font-size: 13.5px; line-height: 1.4; letter-spacing: 0; }
-.m-chat-testa { display: grid; grid-template-columns: 36px minmax(0, 1fr); column-gap: 10px; align-items: center; padding: 12px 14px; background: var(--verde-wa); color: #fff; }
-.m-chat-testa i { grid-row: span 2; width: 36px; height: 36px; border-radius: 50%; background: rgba(255, 255, 255, 0.3); }
-.m-chat-testa b { font-weight: 600; }
-.m-chat-testa span { font-size: 12px; color: #D9F2E3; }
-.m-chat-corpo { padding: 14px; display: grid; gap: 10px; background: #F3EFE8; }
-.m-msg { max-width: 86%; padding: 9px 12px; border-radius: 14px; background: #fff; }
-.m-msg.esce { justify-self: end; background: #D7F5DF; }
-.m-msg time { display: block; text-align: right; font-size: 11px; color: var(--ui-grigio); margin-top: 2px; font-variant-numeric: tabular-nums; }
-.m-fatto { padding: 12px 14px 14px; display: grid; gap: 7px; }
-.m-fatto li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 8px; align-items: center; }
-.m-fatto li::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--verde-wa) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.4l2.6 2.6L13 6.6' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
-
-.m-tessera { width: min(300px, 100%); border-radius: 20px; padding: 18px; color: #fff; background: linear-gradient(135deg, #151818, #1A3238 55%, #275B66); box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.9), inset 0 0 0 1px rgba(255, 255, 255, 0.12); font-size: 13px; line-height: 1.35; letter-spacing: 0; }
-.m-tessera b { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
-.m-bollini { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 14px 0 12px; }
-.m-bollini i { aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.45); }
-.m-bollini i.pieno { background: #8CC6D0; box-shadow: none; }
-
-.m-reel { width: min(190px, 60%); aspect-ratio: 9 / 16; border-radius: 22px; position: relative; overflow: hidden; background: linear-gradient(160deg, #1A3238, #275B66 55%, #8CC6D0); box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.9), inset 0 0 0 1px rgba(255, 255, 255, 0.12); color: #fff; font-size: 12px; letter-spacing: 0; }
-.m-play { position: absolute; top: 42%; left: 50%; transform: translate(-50%, -50%); width: 52px; height: 52px; border-radius: 50%; background: rgba(255, 255, 255, 0.92); }
-.m-play::after { content: ""; position: absolute; top: 50%; left: 54%; transform: translate(-50%, -50%); border-left: 16px solid #1D1D1F; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
-.m-reel-testo { position: absolute; left: 12px; right: 12px; bottom: 12px; display: grid; gap: 6px; }
-.m-reel-testo b { font-weight: 600; }
-.m-reel-testo i { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.6); }
-.m-reel-testo i:last-child { width: 60%; }
-.m-richieste { width: min(300px, 100%); background: #fff; color: var(--ui-testo); border-radius: 18px; padding: 16px; box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.9); font-size: 13px; line-height: 1.35; letter-spacing: 0; }
-.m-richieste b { font-weight: 700; }
-.m-richieste span { color: var(--ui-grigio); font-size: 12px; }
-.m-richieste .m-grafico { margin: 14px 0 8px; height: 84px; }
-
-/* ---------- Metodo ---------- */
-.passi { margin-top: clamp(36px, 5vw, 64px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; counter-reset: passo; }
-.passi li { counter-increment: passo; background: var(--tessera); border-radius: 28px; padding: 28px 24px; }
-.passi li::before { content: counter(passo); display: block; font-size: 44px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; color: var(--azzurro); }
-.passi h3 { font-size: 21px; letter-spacing: -0.02em; line-height: 1.2; margin-top: 14px; }
-.passi p { margin-top: 8px; color: var(--grigio); font-size: 15px; }
-
-/* ---------- Lavori: galleria che scorre ---------- */
-.galleria { margin-top: clamp(36px, 5vw, 64px); display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px clamp(16px, 4vw, 32px) 20px; scroll-padding-inline: clamp(16px, 4vw, 32px); -webkit-overflow-scrolling: touch; }
-.galleria li { flex: 0 0 min(300px, 78vw); scroll-snap-align: start; background: var(--tessera); border-radius: 28px; padding: 28px 24px; min-height: 220px; display: flex; flex-direction: column; }
-.galleria .settore { font-size: 14px; font-weight: 600; color: var(--azzurro); }
-.galleria strong { display: block; font-size: 26px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; margin-top: 8px; }
-.galleria .fatto { margin-top: auto; padding-top: 20px; color: var(--grigio); font-size: 15px; }
-.galleria .anteprima { display: block; width: calc(100% + 48px); max-width: none; height: auto; aspect-ratio: 6 / 5; object-fit: cover; object-position: top; margin: -28px -24px 20px; border-radius: 28px 28px 0 0; background: #222; }
-.galleria .visita { margin-top: 10px; font-size: 15px; }
-@media (min-width: 1144px) { .galleria { padding-inline: calc((100vw - 1080px) / 2 + 32px); scroll-padding-inline: calc((100vw - 1080px) / 2 + 32px); } }
-
-/* ---------- Prezzi ---------- */
-.tabella { margin-top: clamp(36px, 5vw, 56px); overflow-x: auto; }
-.listino { width: 100%; max-width: 860px; margin-inline: auto; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-.listino caption { caption-side: bottom; padding-top: 18px; font-size: 14px; color: var(--grigio); text-align: left; }
-.listino thead th { font-size: 12px; font-weight: 600; color: var(--grigio); text-align: right; padding: 0 0 10px 12px; }
-.listino thead th:first-child { text-align: left; padding-left: 0; }
-.listino .gruppo th { text-align: left; font-size: 21px; font-weight: 700; letter-spacing: -0.02em; padding: 34px 0 10px; }
-.listino tbody:first-of-type .gruppo th { padding-top: 6px; }
-.listino td, .listino tbody th[scope="row"] { padding: 14px 0 14px 12px; border-top: 1px solid var(--linea); text-align: right; vertical-align: baseline; }
-.listino tbody th[scope="row"] { text-align: left; font-weight: 400; padding-left: 0; }
-.listino td.prezzo { font-weight: 600; white-space: nowrap; }
-.listino td.poi { color: var(--grigio); font-size: 15px; white-space: nowrap; }
-.incluso {
-  margin-top: clamp(40px, 6vw, 72px); border-radius: 28px; color: #F5F5F7; padding: clamp(28px, 4.4vw, 56px);
-  background: radial-gradient(120% 140% at 100% 100%, #3E8796 0%, #275B66 35%, #1A3238 70%, #201D1C 100%);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
-  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 24px 48px; align-items: end;
-}
-.incluso h3 { font-size: clamp(28px, 4.2vw, 44px); }
-.incluso p { margin-top: 12px; color: #D6D6E4; max-width: 30em; }
-.incluso .cifra { font-size: clamp(52px, 9vw, 88px); font-weight: 700; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; color: #fff; margin: 0; }
-.incluso .cifra .eur { font-family: "Space Grotesk", sans-serif; font-weight: 500; }
-.incluso .cifra-nota { font-size: 14px; color: #F1E9F3; margin-top: 8px; }
-.incluso .pillola { margin-top: 20px; }
-.incluso :focus-visible { outline-color: #fff; }
-
-/* ---------- Preventivo guidato ---------- */
-.conti { max-width: 760px; margin: clamp(36px, 5vw, 56px) auto 0; background: var(--tessera); border-radius: 28px; padding: clamp(20px, 3.4vw, 40px); }
-.avanzamento { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--grigio); }
-.avanzamento .binario { flex: 1; height: 4px; border-radius: 2px; background: var(--linea); overflow: hidden; }
-.avanzamento .binario i { display: block; height: 100%; width: 33.3%; background: var(--azzurro); border-radius: 2px; transition: width 0.3s ease; }
-.passo { margin-top: 22px; }
-.passo + .passo { margin-top: 40px; }
-.js .passo { display: none; margin-top: 22px; }
-.js .passo.attivo { display: block; }
-.passo legend { font-size: clamp(24px, 3vw, 30px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; padding: 0; margin-bottom: 18px; }
-.scelte { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.scelta { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 16px; background: var(--rilievo); cursor: pointer; box-shadow: inset 0 0 0 1.5px transparent; }
-.scelta:has(input:checked) { background: rgba(111, 179, 194, 0.16); box-shadow: inset 0 0 0 2px var(--azzurro); }
-.scelta input { width: 20px; height: 20px; accent-color: var(--azzurro); flex: none; margin: 0; }
-.scelta .nome { flex: 1; min-width: 0; font-weight: 500; line-height: 1.25; }
-.scelta .da { font-size: 14px; color: var(--grigio); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.campo { display: grid; gap: 6px; margin-top: 18px; }
-legend + .campo { margin-top: 0; }
-.campo label, .campo .etichetta { font-weight: 600; font-size: 15px; }
-.campo input[type="text"] { width: 100%; font: inherit; color: var(--testo); background: var(--rilievo); border: 1.5px solid var(--linea); border-radius: 14px; padding: 13px 16px; }
-.campo input[type="text"]::placeholder { color: var(--grigio); }
-.campo input[type="text"]:focus-visible { outline-offset: 0; border-color: var(--azzurro); }
-.quando { display: flex; flex-wrap: wrap; gap: 8px; }
-.quando label { padding: 10px 16px; border-radius: 980px; background: var(--rilievo); cursor: pointer; font-weight: 500; font-size: 15px; display: inline-flex; align-items: center; gap: 8px; }
-.quando label:has(input:checked) { background: var(--pillola); color: #fff; }
-.quando input { accent-color: #fff; margin: 0; }
-.stima { background: var(--rilievo); border-radius: 20px; padding: 20px; display: grid; gap: 12px; }
-.stima div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-.stima dt { color: var(--grigio); }
-.stima dd { font-weight: 700; font-size: 21px; letter-spacing: -0.02em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.stima-nota { margin-top: 12px; font-size: 14px; color: var(--grigio); }
-.stima-pacchetto { margin-top: 12px; padding: 14px 16px; border-radius: 16px; background: rgba(111, 179, 194, 0.16); font-size: 15px; }
-.conti-piede { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 26px; }
-.conti-totale { font-size: 15px; color: var(--grigio); }
-.conti-totale strong { color: var(--testo); font-size: 19px; font-variant-numeric: tabular-nums; }
-.conti-nav { display: flex; align-items: center; gap: 18px; margin-left: auto; }
-.testuale { background: none; border: 0; padding: 8px 4px; font: inherit; color: var(--azzurro); cursor: pointer; }
-.passo .pillola.verde { width: 100%; margin-top: 18px; }
-[hidden] { display: none !important; }
-
-/* ---------- Zone ---------- */
-.zone { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 32px; max-width: 820px; margin-inline: auto; }
-.zone li { padding: 9px 18px; border-radius: 980px; background: var(--tessera); font-size: 15px; }
-
-/* ---------- Domande ---------- */
-.domande { max-width: 820px; margin: clamp(36px, 5vw, 56px) auto 0; border-top: 1px solid var(--linea); }
-.domande details { border-bottom: 1px solid var(--linea); }
-.domande summary { list-style: none; cursor: pointer; padding: 20px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-.domande summary::-webkit-details-marker { display: none; }
-.domande summary h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }
-.domande summary::after { content: "+"; font-size: 26px; font-weight: 400; line-height: 0.8; color: var(--grigio); flex: none; }
-.domande details[open] summary::after { content: "−"; }
-.domande details p { padding-bottom: 22px; max-width: 42em; color: var(--grigio); }
-
-/* ---------- Contatti ---------- */
-.recapiti { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; text-align: left; }
-.recapiti > div { background: var(--tessera); border-radius: 28px; padding: 26px 24px; }
-.recapiti dt { font-size: 14px; color: var(--grigio); }
-.recapiti dd { font-size: 21px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-top: 6px; overflow-wrap: anywhere; }
-.recapiti address { font-style: normal; }
-.recapiti .mappa { display: inline-block; margin-top: 8px; font-size: 15px; font-weight: 400; letter-spacing: -0.011em; }
-
-/* ---------- Piede ---------- */
-.piede { background: var(--nero); border-top: 1px solid var(--linea); font-size: 12px; color: var(--grigio); padding-block: 36px 96px; }
-.piede a { color: var(--testo); }
-.piede-colonne { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--linea); }
-.piede .titoletto-vecchio { font-size: 12px; font-weight: 600; letter-spacing: -0.01em; color: var(--testo); margin-bottom: 10px; }
-.piede li + li { margin-top: 8px; }
-.piede-legale { padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
-.fatto-a { display: inline-flex; align-items: center; gap: 8px; color: var(--testo); }
-.fatto-a svg { width: 30px; height: 12px; }
-
-/* ---------- WhatsApp fisso ---------- */
-.wa-fisso {
-  position: fixed; right: 16px; bottom: 16px; z-index: 30; display: inline-flex; align-items: center; gap: 10px;
-  background: var(--verde-wa); color: #fff; font: 600 16px/1 var(--font); padding: 14px 20px 14px 16px; border-radius: 980px;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 14px 30px -8px rgba(0, 0, 0, 0.9);
-}
-.wa-fisso:hover { background: #109552; text-decoration: none; }
-.wa-fisso { transition: opacity 0.3s ease, transform 0.3s ease; }
-.wa-fisso svg { width: 24px; height: 24px; flex: none; }
-
-/* ---------- Schermi stretti ---------- */
-@media (max-width: 860px) {
-  .t7, .t5, .t6, .t4 { grid-column: span 12; }
-  .passi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .incluso { grid-template-columns: minmax(0, 1fr); }
-  .recapiti { grid-template-columns: minmax(0, 1fr); }
-  .piede-colonne { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 640px) {
-  .menu a:not(.pillola) { display: none; }
-  .scena { padding-top: 230px; }
-  .scena-video { height: 330px; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%); mask-image: linear-gradient(180deg, #000 72%, transparent 100%); }
-  .scena::before { inset: 0 0 auto 0; height: 110px; }
-  .telefono { width: min(270px, 100%); }
-  .tessera .oggetto { width: 136px; height: 136px; }
-  .wa-fisso.in-apertura { opacity: 0; transform: translateY(24px); pointer-events: none; }
-  .passi { grid-template-columns: minmax(0, 1fr); }
-  .scelte { grid-template-columns: minmax(0, 1fr); }
-  .listino td.poi { font-size: 13px; }
-  .listino td, .listino tbody th[scope="row"] { padding-block: 12px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .notifica, .telefono-corpo { animation: none; }
-  .telefono-corpo { transition: none; }
-  .avanzamento .binario i { transition: none; }
-}
-/* ---------- Strumenti gratuiti ---------- */
-.strumenti-oggetto { display: block; width: 150px; height: 150px; margin: 0 auto 6px; mix-blend-mode: screen; -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
-.schede { display: flex; gap: 6px; width: fit-content; max-width: 100%; margin: clamp(28px, 4vw, 44px) auto 0; padding: 5px; overflow-x: auto; background: var(--tessera); border-radius: 980px; box-shadow: inset 0 0 0 1px rgba(242, 237, 233, 0.06); scrollbar-width: none; }
-.schede::-webkit-scrollbar { display: none; }
-.scheda { flex: none; border: 0; background: transparent; color: var(--grigio); font: 500 15px/1 var(--font); padding: 12px 18px; border-radius: 980px; cursor: pointer; white-space: nowrap; }
-.scheda:hover { color: var(--testo); }
-.scheda[aria-selected="true"] { background: var(--pillola); color: #fff; }
-.pannello { margin-top: 18px; background: var(--tessera); border-radius: 28px; padding: clamp(20px, 3.4vw, 40px); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 28px 44px; box-shadow: inset 0 0 0 1px rgba(242, 237, 233, 0.06); }
-.pannello[hidden] { display: none; }
-.strumento { min-width: 0; border: 0; }
-.strumento h3 { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.08; }
-.strumento .intro { margin-top: 10px; color: var(--grigio); font-size: 15px; }
-.campo-s { display: grid; gap: 6px; margin-top: 16px; border: 0; padding: 0; min-width: 0; }
-.campo-s > label, .campo-s legend { font-size: 14px; color: var(--grigio); }
-.campo-s output { color: var(--testo); font-weight: 600; }
-.campo-s input[type="text"], .campo-s input[type="number"], .campo-s select, .ipotesi input {
-  width: 100%; background: var(--rilievo); color: var(--testo); border: 0; border-radius: 12px; padding: 12px 14px; font: 400 17px/1.3 var(--font);
-  box-shadow: inset 0 0 0 1px rgba(242, 237, 233, 0.06); -webkit-appearance: none; appearance: none;
-}
-.campo-s select { background-image: linear-gradient(45deg, transparent 50%, var(--grigio) 50%), linear-gradient(135deg, var(--grigio) 50%, transparent 50%); background-position: calc(100% - 20px) 55%, calc(100% - 15px) 55%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
-.campo-s input:focus-visible, .campo-s select:focus-visible, .ipotesi input:focus-visible { outline: 2px solid var(--azzurro); outline-offset: 1px; }
-.campo-s input[type="range"] { width: 100%; accent-color: #6FB3C2; }
-.colori { display: flex; flex-wrap: wrap; gap: 8px; }
-.colori legend { width: 100%; margin-bottom: 6px; }
-.colori label { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px 8px 8px; border-radius: 980px; background: var(--rilievo); cursor: pointer; font-size: 14px; }
-.colori input { position: absolute; opacity: 0; }
-.colori i { width: 20px; height: 20px; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25); }
-.colori label:has(input:checked) { box-shadow: inset 0 0 0 1.5px #6FB3C2; }
-.colori label:has(input:focus-visible) { outline: 2px solid var(--azzurro); outline-offset: 2px; }
-.ipotesi { margin-top: 18px; font-size: 14px; }
-.ipotesi summary { cursor: pointer; color: var(--azzurro); }
-.ipotesi-griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
-.ipotesi-griglia label { display: grid; gap: 4px; color: var(--grigio); font-size: 13px; }
-.esito { background: var(--rilievo); border-radius: 22px; padding: clamp(18px, 2.6vw, 28px); display: grid; gap: 14px; align-content: start; min-width: 0; }
-.esito .etichetta { font-size: 12px; letter-spacing: 0.08em; color: var(--grigio); }
-.esito .stato { font-size: 15px; color: var(--grigio); }
-.esito .grande { font-family: var(--titoli); font-size: clamp(44px, 6vw, 68px); line-height: 1; color: #8CC6D0; letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
-.righe { display: grid; }
-.righe div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--linea); font-size: 15px; }
-.righe dt { color: var(--grigio); }
-.righe dd { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.esito .pillola, .strumento .pillola { justify-self: start; border: 0; cursor: pointer; }
-.strumento .pillola { margin-top: 18px; }
-.esito .nota, .strumento .nota { font-size: 13px; color: var(--grigio); }
-/* bozza */
-.esito-bozza { justify-items: center; text-align: center; }
-.esito-bozza .pillola { justify-self: center; }
-.bz-telefono { width: min(270px, 100%); border-radius: 38px; padding: 9px; background: #0D0C0C; box-shadow: 0 40px 70px -30px rgba(0, 0, 0, 0.9), inset 0 0 0 1.5px rgba(255, 255, 255, 0.14); --bz: #275B66; }
-.bz-schermo { border-radius: 30px; overflow: hidden; background: #F7F4F1; color: #1D1B1A; text-align: left; min-height: 420px; display: flex; flex-direction: column; }
-.bz-testa { display: flex; justify-content: space-between; align-items: center; padding: 16px 16px 12px; font-size: 15px; }
-.bz-testa b { font-family: var(--titoli); font-weight: 400; font-size: 19px; letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--bz); }
-.bz-copertina { margin: 0 10px; border-radius: 20px; padding: 26px 16px 18px; color: #fff; background: linear-gradient(150deg, color-mix(in srgb, var(--bz) 55%, #000) 0%, var(--bz) 70%, color-mix(in srgb, var(--bz) 70%, #fff) 100%); }
-.bz-copertina p { font-family: var(--titoli); font-size: 27px; line-height: 1.05; letter-spacing: 0.01em; }
-.bz-bottone { display: inline-block; margin-top: 16px; background: #fff; color: var(--bz); font-weight: 600; font-size: 13px; padding: 9px 14px; border-radius: 980px; }
-.bz-voci { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 12px 10px; list-style: none; }
-.bz-voci li { background: #fff; border-radius: 14px; padding: 12px 8px; font-size: 12px; font-weight: 600; text-align: center; box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05); }
-.bz-voci li::before { content: ""; display: block; width: 22px; height: 22px; margin: 0 auto 6px; border-radius: 7px; background: color-mix(in srgb, var(--bz) 22%, #fff); }
-.bz-orari { margin: auto 10px 12px; padding: 10px 12px; border-radius: 12px; background: #fff; font-size: 12px; color: #2E7A4A; font-weight: 600; }
-/* check-up */
-.punteggi { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-.punteggi div { display: grid; justify-items: center; gap: 6px; padding: 14px 6px; border-radius: 16px; background: var(--tessera); text-align: center; }
-.punteggi b { font-family: var(--titoli); font-weight: 400; font-size: 34px; line-height: 1; }
-.punteggi span { font-size: 12px; color: var(--grigio); }
-.punteggi .buono { color: #6FD39B; } .punteggi .medio { color: #E8C15A; } .punteggi .basso { color: #F07C6A; }
-.controlli { list-style: none; display: grid; gap: 8px; font-size: 14px; }
-.controlli li { display: flex; gap: 10px; align-items: baseline; }
-.controlli li::before { content: "✓"; color: #6FD39B; font-weight: 700; }
-.controlli li.no::before { content: "✕"; color: #F07C6A; }
-@media (max-width: 860px) {
-  .pannello { grid-template-columns: minmax(0, 1fr); }
-  .schede { border-radius: 18px; }
-}
-@media (max-width: 640px) {
-  .punteggi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ipotesi-griglia { grid-template-columns: minmax(0, 1fr); }
-}
-
-/* ---------- Palette «Your Mom»: titoli Anton, dettagli più tecnici ---------- */
-h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .gruppo th, .logo { font-family: var(--titoli); font-weight: 400 !important; font-synthesis: none; letter-spacing: 0.01em; }
-.motto, .testa h2 { }
-.motto { line-height: 1.02; }
-.testa h2 { line-height: 1.05; }
-.tessera h3 { line-height: 1.12; }
-.piede .titoletto-vecchio { font-family: var(--font); font-weight: 600; letter-spacing: 0; text-transform: none; }
-.hero { background-image: radial-gradient(rgba(242, 237, 233, 0.07) 1px, transparent 1.2px); background-size: 22px 22px; background-position: center top; }
-.galleria .settore, .tessera .novita, .listino thead th { letter-spacing: 0.08em; font-size: 12px; }
-.tessera, .galleria li, .conti { box-shadow: inset 0 0 0 1px rgba(242, 237, 233, 0.06); }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .tessera, .galleria li { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease; }
-  .tessera:hover, .galleria li:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(111, 179, 194, 0.45), 0 24px 50px -28px rgba(39, 91, 102, 0.9); }
-}
-/* ---------- Tema «Pop»: blu elettrico, rosso, grottesco nerissimo minuscolo ---------- */
-@font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-400.woff) format("woff"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-500.woff) format("woff"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-600.woff) format("woff"); font-weight: 600; font-display: swap; }
-@font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-700.woff) format("woff"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Inter Tight"; src: url(media/font/InterTight-900.woff) format("woff"); font-weight: 900; font-display: swap; }
-:root {
-  --blu: #0B0A0B; --rosso: #A9B37F; --bianco: #FFFFFF; --carta: #434A31;
-  --nero: var(--blu); --tessera: var(--carta); --rilievo: #4E5639; --testo: #FFFFFF; --grigio: #B9B5A3; --linea: rgba(255,255,255,.28);
-  --azzurro: #FFFFFF; --pillola: var(--rosso); --verde-wa: #0E7A43;
-  --font: "Inter Tight", -apple-system, BlinkMacSystemFont, sans-serif; --titoli: "Inter Tight", sans-serif;
-  --ombra: 7px 7px 0 var(--rosso);
-  color-scheme: light;
-}
-html, body { background: var(--blu); color: var(--testo); }
-body { font-family: var(--font); }
-::selection { background: var(--rosso); color: #fff; }
-/* titoli: rossi, nerissimi, minuscoli, stretti come nel riferimento */
-h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .gruppo th, .strumento h3, .esito .grande, .invito-titolo, .passi li::before {
-  font-family: var(--titoli) !important; font-weight: 900 !important; letter-spacing: -0.04em !important; word-spacing: .06em; -webkit-text-stroke: 0 !important; }
-.motto { color: var(--rosso) !important; -webkit-text-fill-color: var(--rosso) !important; background: none !important;
-  font-size: clamp(54px, 11.5vw, 138px) !important; line-height: .9 !important; letter-spacing: -0.05em !important; word-spacing: .08em; margin-top: 18px !important; text-wrap: balance; }
-.hero h1 { color: #fff !important; font-weight: 600 !important; letter-spacing: -0.01em !important; text-transform: none !important; font-size: clamp(14px, 1.6vw, 17px) !important; }
-.hero .sotto { color: #fff !important; font-weight: 500; }
-.testa h2 { color: var(--rosso) !important; font-size: clamp(40px, 7vw, 84px) !important; line-height: .95 !important; letter-spacing: -0.045em !important; word-spacing: .07em; }
-.testa p { color: #fff !important; }
-.manifesto p { color: #fff !important; font-weight: 700 !important; letter-spacing: -0.04em !important; }
-.manifesto strong { color: var(--rosso) !important; }
-/* logo e barra */
-.barra { background: rgba(11, 10, 11, .9) !important; border-bottom: 1px solid rgba(255,255,255,.18) !important; }
-.logo { font-family: var(--titoli) !important; font-weight: 900 !important; letter-spacing: -0.05em !important; font-size: 24px !important; color: #fff !important; }
-.logo span { color: var(--rosso) !important; }
-.logo::before { content: none !important; }
-.menu a:not(.pillola) { color: #fff !important; font-weight: 500; }
-/* pulsanti: rossi pieni con ombra netta, stile stampa */
-.pillola { background: var(--rosso) !important; color: #fff !important; font-weight: 700 !important; box-shadow: 4px 4px 0 #2A2F1E; transition: transform .15s ease, box-shadow .15s ease; }
-.pillola:hover { background: var(--rosso) !important; transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #2A2F1E; text-decoration: none; }
-.pillola.piccola { box-shadow: 3px 3px 0 #2A2F1E; }
-.freccia { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-/* nastro che scorre al posto delle tre card */
-.nastro { margin-top: 30px; background: var(--rosso); color: #fff; overflow: hidden; transform: rotate(-1.2deg); box-shadow: 0 6px 0 #2A2F1E; }
-.nastro-corsa { display: flex; width: max-content; animation: nastro 38s linear infinite; }
-.nastro ul { display: flex; flex: none; list-style: none; margin: 0; padding: 0; }
-.nastro li { white-space: nowrap; padding: 13px 0; font-weight: 800; font-size: clamp(15px, 1.7vw, 19px); letter-spacing: -0.02em; }
-.nastro li::after { content: "✶"; margin: 0 22px; }
-@keyframes nastro { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .nastro-corsa { animation: none; flex-wrap: wrap; justify-content: center; width: auto; } .nastro ul[aria-hidden] { display: none; } .nastro ul { flex-wrap: wrap; justify-content: center; } }
-/* apertura: retino pop rosso dietro al telefono */
-.scena { background-color: var(--rosso) !important; background-image: radial-gradient(circle, rgba(0,0,128,.38) 32%, transparent 34%) !important; background-size: 16px 16px !important; background-position: 0 0 !important;
-  border-radius: 28px !important; box-shadow: 10px 10px 0 #2A2F1E !important; }
-.scena::before { background: radial-gradient(70% 60% at 50% 40%, rgba(229,50,37,.95) 30%, rgba(229,50,37,0) 75%) !important; inset: 0 !important; height: auto !important; }
-.schermo { background: linear-gradient(180deg, #EFEBDD 0%, #2E3322 60%, #1A1D12 100%) !important; }
-.telefono-corpo { background: #121410 !important; }
-/* carte bianche: testo blu, titoli rossi, ombra netta rossa */
-.tessera, .galleria li, .conti, .pannello, .invito, .passi li, .recapiti > div, .incluso {
-  --testo: #EFEBDD; --grigio: #D2CEBB; --rilievo: #4E5639; --linea: #5C6446; --azzurro: #A9B37F; --tessera: #434A31;
-  background: var(--carta) !important; color: var(--testo) !important; border: 2px solid #2A2F1E; box-shadow: var(--ombra) !important; }
-.tessera h3, .galleria strong, .passi h3, .strumento h3, .incluso h3, .invito-titolo, .passo legend { color: var(--rosso) !important; }
-.tessera h3 { font-size: clamp(26px, 3.2vw, 38px) !important; line-height: .95 !important; }
-.tessera h3 span { color: #EFEBDD !important; display: block; margin-top: 4px; }
-.tessera .costo, .tessera .costo strong { color: #EFEBDD !important; }
-.tessera .freccia, .tessera summary, .pannello .freccia, .invito .freccia, .galleria .visita { color: var(--rosso) !important; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .tessera, .galleria li { transition: transform .2s ease, box-shadow .2s ease; }
-  .tessera:hover, .galleria li:hover { transform: translate(-3px, -3px); box-shadow: 10px 10px 0 var(--rosso) !important; }
-}
-.tessera .oggetto, .strumenti-oggetto { mix-blend-mode: normal !important; filter: none !important; -webkit-mask-image: none !important; mask-image: none !important; background: transparent; }
-.strumenti-oggetto { background: var(--carta); border-radius: 50%; border: 2px solid #2A2F1E; box-shadow: 5px 5px 0 var(--rosso); mix-blend-mode: normal !important; }
-.tessera .novita { background: var(--rosso) !important; color: #fff !important; }
-.figura > * { box-shadow: 5px 5px 0 #EFEBDD !important; border: 2px solid #2A2F1E; }
-.m-copertina, .m-tessera, .m-reel { background: linear-gradient(135deg, #EFEBDD, #2E3322 55%, #A9B37F) !important; }
-.m-bollini i.pieno, .m-grafico i:last-child, .m-lato i:first-child { background: var(--rosso) !important; }
-:root { --ui-azzurro: #EFEBDD; }
-.m-chips em { background: #E6E8FF !important; color: #0000C0 !important; }
-.passi li::before { color: var(--rosso) !important; font-size: 64px !important; }
-.passi p { color: #D2CEBB !important; }
-.recapiti dt { color: #D2CEBB !important; } .recapiti dd, .recapiti dd a { color: #EFEBDD !important; }
-.zone li { background: transparent !important; border: 2px solid #fff; color: #fff; font-weight: 600; }
-/* tutto incluso: carta rossa */
-.incluso { --testo: #fff; background: var(--rosso) !important; color: #fff !important; box-shadow: 10px 10px 0 #2A2F1E !important; }
-.incluso h3, .incluso .cifra { color: #fff !important; }
-.incluso p, .incluso .cifra-nota { color: #fff !important; }
-.incluso .cifra .eur { font-family: var(--font) !important; font-weight: 800 !important; }
-.incluso .pillola { background: #EFEBDD !important; }
-/* listino e domande sul blu */
-.listino .gruppo th { color: var(--rosso) !important; font-size: clamp(26px, 3vw, 34px) !important; }
-.listino thead th, .listino td.poi, .listino caption { color: #B9B5A3 !important; }
-.listino td, .listino tbody th[scope="row"] { color: #fff; border-top-color: rgba(255,255,255,.3) !important; }
-.domande summary h3 { color: #fff !important; text-transform: none !important; letter-spacing: -0.02em !important; font-weight: 700 !important; }
-.domande summary::after { color: var(--rosso) !important; font-weight: 900; }
-.domande details p { color: #E3E4FF !important; }
-.domande, .domande details { border-color: rgba(255,255,255,.3) !important; }
-/* preventivo e strumenti */
-.scelta { background: #4E5639 !important; color: #EFEBDD !important; }
-.scelta:has(input:checked) { background: #FFE3DF !important; box-shadow: inset 0 0 0 2px var(--rosso) !important; }
-.scelta input, .campo-s input[type="range"] { accent-color: var(--rosso) !important; }
-.esito { background: #EFEBDD !important; color: #fff !important; --testo: #fff; --grigio: #B9B5A3; --linea: rgba(255,255,255,.3); }
-.esito .grande { color: #fff !important; font-size: clamp(44px, 6vw, 72px) !important; }
-.esito .etichetta, .esito .nota, .righe dt { color: #B9B5A3 !important; }
-.esito-bozza { background: #4E5639 !important; color: #EFEBDD !important; }
-.esito-bozza .nota { color: #D2CEBB !important; }
-.schede { background: #fff !important; border: 2px solid #2A2F1E; box-shadow: 4px 4px 0 var(--rosso); }
-.scheda { color: #EFEBDD !important; font-weight: 600 !important; }
-.scheda[aria-selected="true"] { background: var(--rosso) !important; color: #fff !important; }
-.campo-s input[type="text"], .campo-s input[type="number"], .campo-s select, .ipotesi input { background: #4E5639 !important; color: #EFEBDD !important; }
-.colori label { background: #4E5639 !important; color: #EFEBDD; }
-.colori label:has(input:checked) { box-shadow: inset 0 0 0 2px var(--rosso) !important; }
-.galleria .settore { color: #EFEBDD !important; }
-.galleria .fatto { color: #D2CEBB !important; }
-.galleria .anteprima { border-bottom: 2px solid #2A2F1E; }
-/* piede */
-.piede { background: #434A31 !important; color: #B9B5A3 !important; border-top: 0 !important; }
-.piede a { color: #fff !important; }
-.piede .titoletto { font-size: 12px; font-weight: 700; color: var(--rosso); letter-spacing: .06em; margin-bottom: 10px; }
-/* invito dopo i lavori */
-.invito { margin-top: clamp(28px, 4vw, 48px); border-radius: 28px; padding: clamp(24px, 4vw, 44px); text-align: center; }
-.invito-titolo { font-size: clamp(36px, 6vw, 72px) !important; line-height: .9 !important; }
-.invito p + p { margin: 14px auto 0; max-width: 34em; color: #D2CEBB; }
-.invito .azioni { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 28px; margin-top: 22px; }
-/* barra contatto rapido su telefono */
-.cta-mobile { display: none; }
-.piede-legale .legali { margin-top: 6px; }
-/* banner consenso: compare solo quando sono attive le statistiche */
-.consenso { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 560px; margin: 0 auto; background: #434A31; color: #EFEBDD; border: 2px solid #2A2F1E; border-radius: 20px; box-shadow: 7px 7px 0 #A9B37F; padding: 18px 20px; font-size: 15px; }
-.consenso p { margin: 0 0 12px; }
-.consenso a { color: #A9B37F; }
-.consenso-azioni { display: flex; gap: 10px; flex-wrap: wrap; }
-.consenso button { flex: 1; min-width: 130px; border: 2px solid #2A2F1E; border-radius: 980px; padding: 11px 16px; font: 700 15px var(--font); cursor: pointer; background: #fff; color: #EFEBDD; }
-.consenso button.si { background: #A9B37F; color: #fff; }
-@media (max-width: 640px) {
-  .cta-mobile { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 29; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(11, 10, 11, .95); border-top: 2px solid #2A2F1E; }
-  .cta-mobile .pillola, .cta-mobile .cta-wa { flex: 1; text-align: center; padding: 12px 14px; border-radius: 980px; font-weight: 700; }
-  .cta-mobile .cta-wa { background: var(--verde-wa); color: #fff; }
-  .wa-fisso { display: none; }
-  .scena { background-size: 12px 12px !important; }
-  .tessera, .galleria li, .conti, .pannello, .invito, .passi li, .recapiti > div { box-shadow: 5px 5px 0 var(--rosso) !important; }
-}
-/* ---------- Versione calma: le sezioni da leggere su carta ---------- */
-#prezzi, #preventivo, #zone, #domande, #contatti {
-  --testo: #EFEBDD; --grigio: #B9B5A3; --linea: #3A4029; --azzurro: #A9B37F;
-  background: var(--carta); color: var(--testo); }
-#prezzi .testa p, #preventivo .testa p, #zone .testa p, #domande .testa p, #contatti .testa p, #contatti p { color: #EFEBDD !important; }
-#prezzi .listino td, #prezzi .listino tbody th[scope="row"] { color: #EFEBDD !important; border-top-color: #3A4029 !important; }
-#prezzi .listino thead th, #prezzi .listino td.poi, #prezzi .listino caption { color: #B9B5A3 !important; }
-#domande .domande summary h3 { color: #EFEBDD !important; }
-#domande .domande details p { color: #B9B5A3 !important; }
-#domande .domande, #domande .domande details { border-color: #3A4029 !important; }
-#zone .zone li { border-color: #EFEBDD !important; color: #EFEBDD !important; }
-#prezzi .freccia, #preventivo .freccia, #contatti .freccia, #domande .freccia { color: #A9B37F !important; }
-.conti, .recapiti > div { background: #fff !important; }
-.incluso { box-shadow: 10px 10px 0 #EFEBDD !important; }
-.incluso .pillola { background: #EFEBDD !important; }
-.pillola { box-shadow: 4px 4px 0 #2A2F1E; } .pillola:hover { box-shadow: 6px 6px 0 #2A2F1E; }
-</style>
-<style>
-/* ---- Fatto per il tuo mestiere: settori + servizi IA ---- */
-.settori-scelta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: clamp(30px, 4vw, 48px) auto 0; max-width: 980px; padding: 0; list-style: none; }
-.settori-scelta button { font: 700 16px/1 var(--font); letter-spacing: -0.01em; padding: 13px 20px; border-radius: 980px; border: 2px solid #fff; background: transparent; color: #fff; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
-.settori-scelta button:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #2A2F1E; }
-.settori-scelta button[aria-selected="true"] { background: #fff; color: var(--blu); box-shadow: 4px 4px 0 var(--rosso); border-color: #fff; }
-.settori-scelta button:focus-visible { outline: 3px solid #FFB800; outline-offset: 3px; }
-.settore { margin-top: 26px; background: var(--carta); color: #EFEBDD; border: 2px solid #2A2F1E; border-radius: 30px; box-shadow: 10px 10px 0 var(--rosso); padding: clamp(22px, 3.6vw, 44px); }
-.settore[hidden] { display: none; }
-.settore-testa { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px 40px; align-items: end; }
-.settore-testa h3 { color: var(--rosso); font-size: clamp(30px, 4.4vw, 54px); line-height: .92; margin: 0; }
-.settore-testa .problema { margin: 0; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; color: #D2CEBB; }
-.settore-testa .problema b { color: #EFEBDD; }
-.soluzioni { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: sol; }
-.soluzioni li { counter-increment: sol; position: relative; background: #fff; border: 2px solid #5C6446; border-radius: 22px; padding: 22px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
-.soluzioni li::before { content: "0" counter(sol); font-weight: 900; font-size: 15px; letter-spacing: .02em; color: var(--rosso); }
-.soluzioni b { font-size: 19px; line-height: 1.15; letter-spacing: -0.02em; }
-.soluzioni span { color: #D2CEBB; font-size: 15.5px; line-height: 1.4; flex: 1; }
-.soluzioni em { font-style: normal; font-weight: 800; font-size: 15px; color: #EFEBDD; background: #4E5639; border-radius: 980px; padding: 6px 12px; align-self: flex-start; font-variant-numeric: tabular-nums; }
-.settore-piede { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 26px; }
-.settore-piede p { margin: 0; font-size: 15px; color: #D2CEBB; max-width: 36em; }
-/* calcolatore commissioni (ristoranti) */
-.risparmio { margin-top: 22px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px 28px; align-items: center; background: #EFEBDD; color: #fff; border-radius: 22px; padding: 20px 22px; }
-.risparmio label { display: block; font-weight: 700; font-size: 15px; margin-bottom: 8px; }
-.risparmio output { font-variant-numeric: tabular-nums; }
-.risparmio input[type="range"] { width: 100%; accent-color: var(--rosso); }
-.risparmio .riga-r { display: flex; justify-content: space-between; font-size: 13px; color: #B9B5A3; margin-top: 4px; }
-.risparmio .esito-r { text-align: right; }
-.risparmio .esito-r small { display: block; font-size: 14px; color: #B9B5A3; }
-.risparmio .esito-r strong { display: block; font-weight: 900; letter-spacing: -0.04em; font-size: clamp(36px, 5vw, 54px); line-height: 1; color: #fff; }
-.risparmio .esito-r strong span { color: #FFB3AB; }
-/* servizi IA nuovi */
-.nuovi { margin-top: clamp(72px, 9vw, 112px); }
-.nuovi-griglia { list-style: none; margin: clamp(30px, 4vw, 48px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.nuovo { position: relative; background: var(--carta); color: #EFEBDD; border: 2px solid #2A2F1E; border-radius: 24px; box-shadow: 6px 6px 0 var(--rosso); padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 8px; transition: transform .2s ease, box-shadow .2s ease; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) { .nuovo:hover { transform: translate(-3px, -3px) rotate(-.4deg); box-shadow: 9px 9px 0 var(--rosso); } }
-.nuovo .icona { width: 46px; height: 46px; border-radius: 14px; background: #EFEBDD; color: #fff; display: grid; place-items: center; }
-.nuovo .icona svg { width: 26px; height: 26px; }
-.nuovo h3 { color: var(--rosso) !important; font-size: clamp(22px, 2.3vw, 27px) !important; line-height: .98 !important; margin: 6px 0 0; }
-.nuovo p { margin: 0; color: #D2CEBB; font-size: 15.5px; line-height: 1.4; flex: 1; }
-.nuovo .prezzo { font-weight: 800; font-size: 15px; color: #EFEBDD; font-variant-numeric: tabular-nums; }
-.nuovo .badge { position: absolute; top: -12px; right: 16px; background: var(--rosso); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .05em; padding: 5px 10px; border-radius: 980px; border: 2px solid #2A2F1E; transform: rotate(3deg); }
-.nuovo a { color: var(--rosso); font-weight: 700; font-size: 15px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.nuovi-invito { text-align: center; margin-top: 36px; }
-.nuovi-invito p { color: #fff; font-size: clamp(17px, 1.8vw, 20px); font-weight: 500; margin: 0 0 16px; }
-@media (max-width: 900px) {
-  .settore-testa, .risparmio { grid-template-columns: 1fr; }
-  .risparmio .esito-r { text-align: left; }
-  .soluzioni, .nuovi-griglia { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 620px) {
-  .settori-scelta { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding: 4px 16px 10px; scroll-snap-type: x mandatory; }
-  .settori-scelta::-webkit-scrollbar { display: none; }
-  .settori-scelta li { flex: none; scroll-snap-align: start; }
-  .settori-scelta button { padding: 11px 16px; font-size: 15px; }
-  .soluzioni, .nuovi-griglia { grid-template-columns: 1fr; }
-  .settore { box-shadow: 6px 6px 0 var(--rosso); border-radius: 24px; }
-}
-</style>
-<style id="tema-rifle">
-/* Tema 21Labs: nero + Rifle Green (Pantone 19-0419), titoli Poppins ExtraBold con bordo "spray", maiuscole solo dove le vuole l'italiano */
-@font-face { font-family: "Poppins"; src: url(media/font/poppins-latin-800-normal.woff2) format("woff2"); font-weight: 800; font-display: swap; }
-@font-face { font-family: "Poppins"; src: url(media/font/poppins-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
-:root { --nero-21: #0B0A0B; --rifle: #434A31; --rifle-scuro: #2A2F1E; --rifle-chiaro: #A9B37F; --crema: #EFEBDD; --ombra: 7px 7px 0 #6E7752; --rosso: #A9B37F; }
-html, body { background: var(--nero-21) !important; color: var(--crema) !important; }
-::selection { background: var(--rifle-chiaro); color: var(--nero-21); }
-h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .gruppo th, .strumento h3, .esito .grande, .invito-titolo, .passi li::before, .logo, .nuovo h3, .settore-testa h3 {
-  font-family: "Poppins", "Avenir Next", sans-serif !important; font-weight: 800 !important; letter-spacing: -0.045em !important; word-spacing: .03em !important; }
-.motto, .testa h2 { color: var(--crema) !important; -webkit-text-fill-color: var(--crema) !important; text-shadow: 0 0 1.2px rgba(239,235,221,.9), 0 0 3px rgba(239,235,221,.85), 0 0 7px rgba(239,235,221,.22); }
-.motto { line-height: .98 !important; font-size: clamp(50px, 9.6vw, 132px) !important; }
-.motto em { font-style: normal; color: var(--rifle-chiaro) !important; -webkit-text-fill-color: var(--rifle-chiaro) !important; text-shadow: 0 0 1.2px rgba(169,179,127,.9), 0 0 3px rgba(169,179,127,.8), 0 0 7px rgba(169,179,127,.2); }
-.testa h2 { line-height: 1 !important; }
-.tessera h3, .nuovo h3, .settore-testa h3, .galleria strong, .passi h3, .strumento h3, .incluso h3, .invito-titolo, .passo legend { color: var(--crema) !important; line-height: 1.02 !important; }
-.tessera h3 span { color: #CFD6A6 !important; }
-.logo { font-weight: 800 !important; letter-spacing: -0.04em !important; color: var(--crema) !important; } .logo span { color: var(--rifle-chiaro) !important; }
-.hero h1, .hero .sotto, .testa p, .manifesto p, .menu a:not(.pillola), .freccia, .nuovi-invito p, .settori-scelta button { color: var(--crema) !important; }
-.hero h1 { color: #B9B5A3 !important; }
-.manifesto strong { color: var(--rifle-chiaro) !important; }
-.pillola { background: var(--crema) !important; color: var(--nero-21) !important; box-shadow: 4px 4px 0 #6E7752 !important; }
-.pillola:hover { background: #FFFFFF !important; box-shadow: 6px 6px 0 #6E7752 !important; }
-.pillola.verde, .pillola.wa { background: #0E7A43 !important; color: #fff !important; }
-.tessera, .galleria li, .conti, .pannello, .invito, .passi li, .recapiti > div, .incluso, .settore, .nuovo { background: var(--rifle) !important; color: var(--crema) !important; border: 2px solid var(--rifle-scuro) !important; box-shadow: var(--ombra) !important; }
-.tessera .costo, .tessera .costo strong { color: var(--crema) !important; }
-.tessera .freccia, .tessera summary, .pannello .freccia, .invito .freccia, .galleria .visita, .nuovo a { color: #DDE3B8 !important; }
-.settori-scelta button { border-color: #5C6446 !important; }
-.settori-scelta button[aria-selected="true"] { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--crema) !important; box-shadow: 4px 4px 0 #6E7752 !important; }
-.soluzioni li { background: #4E5639 !important; border-color: #5C6446 !important; } .soluzioni b { color: var(--crema); } .soluzioni span { color: #D2CEBB !important; }
-.soluzioni em { background: var(--nero-21) !important; color: var(--crema) !important; } .soluzioni li::before { color: var(--rifle-chiaro) !important; }
-.risparmio { background: var(--nero-21) !important; } .risparmio .riga-r, .risparmio .esito-r small { color: #B9B5A3 !important; } .risparmio .esito-r strong, .risparmio .esito-r strong span { color: var(--crema) !important; }
-.nuovo .icona { background: var(--nero-21) !important; color: var(--rifle-chiaro) !important; }
-.nuovo .badge { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--rifle-scuro) !important; }
-.scena { background-color: var(--rifle) !important; background-image: radial-gradient(circle, rgba(239,235,221,.22) 30%, transparent 32%) !important; box-shadow: 10px 10px 0 #6E7752 !important; }
-.scena::before { background: radial-gradient(70% 60% at 50% 40%, rgba(67,74,49,.95) 30%, rgba(67,74,49,0) 75%) !important; }
-.schermo { background: linear-gradient(180deg, #4B5238 0%, #1A1D12 100%) !important; } .telefono-corpo { background: #121410 !important; }
-.nastro { background: var(--rifle) !important; box-shadow: 0 6px 0 #6E7752 !important; } .nastro li { color: var(--crema) !important; }
-.barra { border-bottom: 1px solid #2A2F1E !important; }
-.piede { background: var(--rifle) !important; } .piede, .piede p, .piede small, .piede span, .piede a { color: #E3DFCE !important; } .piede .titoletto { color: #CFD6A6 !important; }
-.schede { background: #1A1D12 !important; border: 2px solid #5C6446 !important; box-shadow: 4px 4px 0 #6E7752 !important; }
-.scheda { color: #D2CEBB !important; }
-.scheda[aria-selected="true"] { background: var(--crema) !important; color: var(--nero-21) !important; }
-#prezzi, #preventivo, #zone, #domande, #contatti { --grigio: #B9B5A3 !important; --linea: #3A4029 !important; background: #121410 !important; }
-#prezzi .listino td, #prezzi .listino tbody th[scope="row"] { border-top-color: #3A4029 !important; }
-.listino thead th, .listino td.poi, .listino caption { color: #B9B5A3 !important; }
-.listino .gruppo th { color: var(--rifle-chiaro) !important; }
-#prezzi .listino td.prezzo { color: var(--crema) !important; }
-.scelta, .passo .scelta { background: #2A2F1E !important; } .scelta .da { color: #B9B5A3 !important; }
-.tessera .novita { background: var(--crema) !important; color: var(--nero-21) !important; }
-.notifica time { color: #E3E1D6 !important; }
-.consenso a { text-decoration: underline !important; }
-.m-giorni .scelto, .m-slot .scelto { background: #434A31 !important; color: #fff !important; }
-.m-msg time { color: #4F4F55 !important; }
-.consenso { border-color: #2A2F1E !important; box-shadow: 7px 7px 0 #6E7752 !important; }
-.consenso a { color: #DDE3B8 !important; }
-.consenso button { background: transparent !important; color: var(--crema) !important; border-color: #B9B5A3 !important; }
-.consenso button.si { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--crema) !important; }
-.tessera .oggetto { mix-blend-mode: normal !important; filter: grayscale(1) contrast(1.05) brightness(1.15) !important; background-color: transparent !important; }
-.strumenti-oggetto { mix-blend-mode: normal !important; filter: none !important; background-color: var(--rifle) !important; }
-
-/* Home snella: 4 aree, settori come link */
-.listino caption a { text-decoration: underline; text-underline-offset: 3px; }
-.tessera.area .voci { list-style: none; padding: 0; margin: 4px 0 0; }
-.tessera.area .voci li { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 10px 0; border-top: 1px solid #5C6446; font-size: 16px; }
-.tessera.area .voci li:last-child { border-bottom: 1px solid #5C6446; }
-.tessera.area .voci a { color: #EFEBDD; font-weight: 600; text-decoration: none; }
-.tessera.area .voci a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.tessera.area .voci span { white-space: nowrap; font-weight: 700; color: #DDE3B8; font-variant-numeric: tabular-nums; }
-.tutti-servizi { text-align: center; margin-top: clamp(28px, 4vw, 44px); }
-.settori-griglia { list-style: none; padding: 0; margin: clamp(30px, 4vw, 48px) 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
-.settori-griglia a { height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 22px 20px 20px; background: var(--carta); border: 2px solid #2A2F1E; border-radius: 24px; box-shadow: 6px 6px 0 var(--rosso); text-decoration: none; color: #EFEBDD; transition: transform .15s ease, box-shadow .15s ease; }
-.settori-griglia a:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--rosso); }
-.settori-griglia .nome { font-size: 14px; font-weight: 700; color: #D2CEBB; }
-.settori-griglia b { font-family: "Poppins", sans-serif; font-weight: 800; font-size: clamp(20px, 1.9vw, 23px); line-height: 1.05; letter-spacing: -0.04em; }
-.settori-griglia .vai { margin-top: auto; padding-top: 4px; font-size: 15px; font-weight: 700; color: var(--rosso); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.settori-griglia .vai::after { content: " ›"; }
-@media (max-width: 980px) { .settori-griglia { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .settori-griglia { grid-template-columns: 1fr; gap: 12px; } .settori-griglia a { flex-direction: row; align-items: center; justify-content: space-between; padding: 15px 18px; box-shadow: 4px 4px 0 var(--rosso); border-radius: 18px; } .settori-griglia .nome { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 18px; letter-spacing: -0.03em; color: #EFEBDD; } .settori-griglia b { display: none; } .settori-griglia .vai { margin: 0; padding: 0; font-size: 0; text-decoration: none; } .settori-griglia .vai::after { content: "›"; font-size: 26px; line-height: 1; } .tessera.area .figura { display: none; } }
-/* 08-12: leggibilità del risultato sponsor e della voce scelta nel preventivo */
-.esito:not(.esito-bozza) { background: #2A2F1E !important; color: var(--crema) !important; --testo: #EFEBDD; --grigio: #B9B5A3; --linea: #434A31; }
-.esito:not(.esito-bozza) .grande { color: var(--rifle-chiaro) !important; }
-.esito:not(.esito-bozza) .righe dd { color: var(--crema) !important; }
-.scelta:has(input:checked) { background: var(--crema) !important; color: var(--nero-21) !important; box-shadow: inset 0 0 0 2px var(--rifle-chiaro) !important; }
-.scelta:has(input:checked) .nome { color: var(--nero-21) !important; font-weight: 700; }
-.scelta:has(input:checked) .da { color: #434A31 !important; }
-.scelta:has(input:checked) input { accent-color: #434A31 !important; }
-</style>
 </head>
-
 <body>
-
 <header class="barra">
-  <div class="wrap">
-    <a class="logo" href="#inizio" aria-label="21Labs, torna all'inizio"><span>21</span>Labs</a>
-    <nav class="menu" aria-label="Menu principale">
-      <a href="#servizi">Servizi</a>
-      <a href="#settori">Settori</a>
-      <a href="#lavori">Lavori</a>
-      <a href="#strumenti">Strumenti</a>
-      <a href="#prezzi">Prezzi</a>
-      <a href="#domande">Domande</a>
-      <a href="#contatti">Contatti</a>
-      <a class="pillola piccola" href="#preventivo">Preventivo</a>
-    </nav>
+  <a class="logo" href="#inizio" aria-label="21Labs, torna all'inizio"><b>21</b> Labs</a>
+  <div class="barra-azioni">
+    <a class="barra-link" href="#contatti">Contatti</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-overlay">Menu</button>
   </div>
 </header>
 
+<div class="nav-overlay" id="nav-overlay" hidden>
+  <nav aria-label="Menu principale">
+    <a href="#servizi">Servizi</a>
+    <a href="#settori">Settori</a>
+    <a href="#metodo">Approccio</a>
+    <a href="#lavori">Lavori</a>
+    <a href="#prezzi">Prezzi</a>
+    <a href="#preventivo">Preventivo</a>
+    <a href="#domande">Domande</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+  <div class="nav-meta">
+    <a href="https://wa.me/393471903026" data-wa>WhatsApp</a>
+    <a href="tel:+393471903026">+39 347 190 3026</a>
+    <a href="/chi-siamo/">Chi siamo</a>
+    <a href="/servizi/">Tutti i servizi</a>
+    <a href="/guide/">Guide</a>
+  </div>
+</div>
+
 <main id="inizio">
-
-  <!-- ===== Apertura ===== -->
   <section class="hero" aria-labelledby="titolo">
-    <div class="wrap">
-      <h1 id="titolo">Agenzia web a Napoli: siti, e-commerce, gestionali e automazioni</h1>
-      <p class="motto">Il digitale che lavora <em>per te.</em></p>
-      <p class="sotto">A prezzo fisso.<br>Prima vedi la bozza, poi decidi.</p>
+    <picture>
+      <source srcset="media/hero-leak.webp" type="image/webp">
+      <img class="hero-bg" src="media/hero-leak.jpg" alt="" width="1280" height="720" decoding="async">
+    </picture>
+    <div class="hero-copy">
+      <p class="kicker">Digital studio · Napoli</p>
+      <h1 id="titolo">Il digitale<br>che lavora<br>per te.</h1>
+      <p class="sotto">Siti web, e-commerce, gestionali su misura e automazioni IA. Prezzi trasparenti, IVA inclusa. Prima vedi la bozza gratuita, poi decidi.</p>
       <div class="azioni">
-        <a class="pillola" href="#preventivo">Chiedi la bozza gratuita</a>
-        <a class="freccia" href="#prezzi">Guarda i prezzi</a>
-      </div>
-
-      <div class="scena">
-        <figure class="telefono" aria-label="Esempio: le notifiche che trovi al mattino sul telefono">
-          <div class="telefono-corpo">
-            <div class="schermo">
-              <p class="ora">07:30</p>
-              <p class="giorno">Mentre eri chiuso</p>
-              <ul class="notifiche">
-                <li class="notifica" style="--i:0">
-                  <span class="icona" style="--c:#FF9A62"><svg viewBox="0 0 18 18" fill="none" stroke="#0F1535" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 6.5h11l-1 8.5h-9z"/><path d="M6.5 6.5V5a2.5 2.5 0 0 1 5 0v1.5" stroke-linecap="round"/></svg></span>
-                  <div><b>Negozio online</b><p>Nuovo ordine da 64&nbsp;€</p></div>
-                  <time>23:47</time>
-                </li>
-                <li class="notifica" style="--i:1">
-                  <span class="icona" style="--c:#FFD08A"><svg viewBox="0 0 18 18" fill="none" stroke="#0F1535" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="4.5" width="12" height="10.5" rx="2"/><path d="M3 8h12M6.5 3v3M11.5 3v3"/></svg></span>
-                  <div><b>Prenotazioni</b><p>Sabato alle 10:30, confermata</p></div>
-                  <time>01:12</time>
-                </li>
-                <li class="notifica" style="--i:2">
-                  <span class="icona" style="--c:#F27A90"><svg viewBox="0 0 18 18" fill="#0F1535"><path d="M10.2 2 4 10h4l-.6 6L14 8h-4z"/></svg></span>
-                  <div><b>Automazione</b><p>Preventivo inviato a un nuovo contatto</p></div>
-                  <time>06:58</time>
-                </li>
-                <li class="notifica" style="--i:3">
-                  <span class="icona" style="--c:#BFC3FF"><svg viewBox="0 0 18 18" fill="#0F1535"><path d="m9 2 2.1 4.4 4.9.6-3.6 3.3.9 4.8L9 12.800 4.700 15.100l.9-4.800L2 7l4.900-.6z"/></svg></span>
-                  <div><b>Recensioni</b><p>Richiesta inviata al cliente di ieri</p></div>
-                  <time>07:21</time>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </figure>
+        <a class="cta" href="#preventivo">Chiedi la bozza gratuita</a>
+        <a class="cta cta-ghost" href="#servizi">Guarda i servizi</a>
       </div>
     </div>
   </section>
 
-  <!-- ===== Manifesto: chi siamo in tre righe ===== -->
-  <div class="nastro" role="region" aria-label="Le nostre garanzie"><div class="nastro-corsa"><ul><li>Bozza gratuita: la vedi prima di decidere</li><li>Prezzo fisso, IVA inclusa</li><li>Se non ti convince, non ci devi niente</li><li>Siti, e-commerce, gestionali, automazioni</li><li>Fatto a Napoli</li></ul><ul aria-hidden="true"><li>Bozza gratuita: la vedi prima di decidere</li><li>Prezzo fisso, IVA inclusa</li><li>Se non ti convince, non ci devi niente</li><li>Siti, e-commerce, gestionali, automazioni</li><li>Fatto a Napoli</li></ul></div></div>
+  <section class="manifesto" id="manifesto" aria-label="Manifesto 21Labs">
+    <div class="manifesto-pin">
+      <p class="kicker">Studio · Napoli</p>
+      <p class="manifesto-testo" data-reveal>21Labs è uno studio digitale di Napoli. Costruiamo siti, e-commerce, gestionali su misura e automazioni IA per negozi, studi e piccole imprese. Ogni progetto parte da un prezzo fisso, IVA inclusa, e da una bozza gratuita: prima vedi il lavoro, poi decidi.</p>
+    </div>
+  </section>
 
-  <section class="manifesto" aria-label="Chi siamo">
+  <section class="sezione" id="servizi" aria-labelledby="t-servizi">
     <div class="wrap">
-      <p><strong>21Labs è un'agenzia web di Napoli.</strong> Realizziamo siti vetrina, e-commerce, prenotazioni online, gestionali su misura, app e automazioni per negozi, studi e piccole imprese. <strong>Prezzi fissi IVA inclusa, da 499&nbsp;€.</strong> Consulenza e bozza sono gratuite.</p>
+      <div class="sezione-testa">
+        <p class="kicker">01 / Servizi</p>
+        <h2 id="t-servizi">Ventinove servizi, un indice chiaro.</h2>
+        <p>Prezzi fissi, IVA inclusa. Apri la pagina del servizio e chiedi la bozza quando vuoi.</p>
+      </div>
+      <div class="filtri" role="tablist" aria-label="Categorie servizi">
+        <button class="filtro" type="button" role="tab" data-cat="siti" aria-selected="false">Siti Web</button>
+        <button class="filtro" type="button" role="tab" data-cat="ecommerce" aria-selected="false">E-commerce</button>
+        <button class="filtro" type="button" role="tab" data-cat="gestionali" aria-selected="false">Gestionali &amp; IA</button>
+        <button class="filtro" type="button" role="tab" data-cat="seo" aria-selected="false">SEO &amp; Marketing</button>
+        <button class="filtro" type="button" role="tab" data-cat="tutti" aria-selected="true">Tutti</button>
+      </div>
+      <div class="indice">
+      <a class="voce-riga" data-cat="siti" href="/quanto-costa-un-sito-web-napoli/"><span class="voce-nome">Sito vetrina</span><span class="voce-desc">Ti trovano su Google e su Maps.</span><span class="voce-prezzo">Da 499 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/come-farsi-trovare-su-chatgpt/"><span class="voce-nome">Visibilità su Google e sulle IA</span><span class="voce-desc">Lavoriamo perché Google, ChatGPT e Perplexity conoscano la tua attività.</span><span class="voce-prezzo">390 € + 190 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#scheda"><span class="voce-nome">Gestione della scheda Google</span><span class="voce-desc">La scheda su Maps sempre aggiornata, senza pensarci tu.</span><span class="voce-prezzo">89 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#stelle"><span class="voce-nome">Più stelle su Google</span><span class="voce-desc">Dopo ogni acquisto il cliente riceve il link per la recensione.</span><span class="voce-prezzo">290 € + 29 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#campagne"><span class="voce-nome">Campagne Google e Meta</span><span class="voce-desc">Clienti nuovi, senza vincoli.</span><span class="voce-prezzo">199 €/mese + 290 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#contenuti"><span class="voce-nome">Contenuti social</span><span class="voce-desc">Sei video e sei grafiche, senza abbonamento.</span><span class="voce-prezzo">390 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#foto"><span class="voce-nome">Foto prodotto con IA</span><span class="voce-desc">Dalla foto del telefono a immagini da catalogo.</span><span class="voce-prezzo">20 foto a 249 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="siti" href="/servizi/#lingue"><span class="voce-nome">Il sito parla le lingue</span><span class="voce-desc">Inglese, tedesco, francese e spagnolo tradotti bene.</span><span class="voce-prezzo">Da 290 € a lingua</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/quanto-costa-un-ecommerce-shopify/"><span class="voce-nome">E-commerce su Shopify</span><span class="voce-desc">Vendi anche a serranda abbassata.</span><span class="voce-prezzo">Da 999 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/passare-da-woocommerce-a-shopify/"><span class="voce-nome">Passaggio a Shopify</span><span class="voce-desc">Da WooCommerce, PrestaShop o Wix, senza perdere Google.</span><span class="voce-prezzo">Da 1.690 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/ordini-online-ristoranti-senza-commissioni/"><span class="voce-nome">Ordini online senza commissioni</span><span class="voce-desc">Domicilio e asporto dal tuo sito, senza percentuale alle app.</span><span class="voce-prezzo">Da 990 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/servizi/#ritiro"><span class="voce-nome">Ordina online e ritira in negozio</span><span class="voce-desc">Catalogo, pagamento online e ritiro in negozio.</span><span class="voce-prezzo">Da 999 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/servizi/#prova"><span class="voce-nome">Prova a casa tua con l'IA</span><span class="voce-desc">Il cliente vede il prodotto già nella sua stanza.</span><span class="voce-prezzo">Da 1.490 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#firmato"><span class="voce-nome">Preventivo firmato e pagato</span><span class="voce-desc">Il cliente firma dal telefono e paga l'acconto.</span><span class="voce-prezzo">Da 590 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/servizi/#b2b"><span class="voce-nome">Catalogo B2B con listini riservati</span><span class="voce-desc">Ogni rivenditore entra con il suo listino.</span><span class="voce-prezzo">Da 3.500 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/gestionale-su-misura-piccole-imprese/"><span class="voce-nome">Gestionale su misura</span><span class="voce-desc">Addio fogli Excel e quaderni.</span><span class="voce-prezzo">Da 1.500 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#automazioni"><span class="voce-nome">Automazioni per la tua azienda</span><span class="voce-desc">Il computer fatica, tu no.</span><span class="voce-prezzo">Da 299 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#contatti"><span class="voce-nome">Contatti dalle pubblicità sul telefono</span><span class="voce-desc">Chi compila il modulo ti arriva in pochi secondi.</span><span class="voce-prezzo">Da 490 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/centralino-intelligenza-artificiale-piccole-imprese/"><span class="voce-nome">Centralino IA</span><span class="voce-desc">Risponde lui, anche quando sei occupato.</span><span class="voce-prezzo">Da 120 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#assistente"><span class="voce-nome">Assistente WhatsApp con IA</span><span class="voce-desc">Risponde su orari, prezzi e disponibilità a qualsiasi ora.</span><span class="voce-prezzo">790 € + 79 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="siti" href="/prenotazioni-online-parrucchieri-estetisti/"><span class="voce-nome">Prenotazioni online</span><span class="voce-desc">L'agenda si riempie da sola.</span><span class="voce-prezzo">Da 699 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#app"><span class="voce-nome">App dedicata</span><span class="voce-desc">Con il tuo nome sopra.</span><span class="voce-prezzo">Da 1.490 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#cruscotto"><span class="voce-nome">Il tuo cruscotto del mese</span><span class="voce-desc">Incassi, contatti e recensioni ogni lunedì sul telefono.</span><span class="voce-prezzo">490 € + 39 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#assistente-interno"><span class="voce-nome">Assistente interno con IA</span><span class="voce-desc">Il personale chiede in chat e trova la risposta.</span><span class="voce-prezzo">Da 1.490 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#documenti"><span class="voce-nome">Lettura documenti con IA</span><span class="voce-desc">Fatture e ricevute lette, i dati finiscono in un foglio.</span><span class="voce-prezzo">Da 690 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#tornano"><span class="voce-nome">Clienti che tornano</span><span class="voce-desc">Offerte e auguri di compleanno partono da soli.</span><span class="voce-prezzo">Da 39 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="seo" href="/servizi/#riattiva"><span class="voce-nome">Riattiva i clienti persi</span><span class="voce-desc">Chi non compra da 6 mesi riceve un'offerta pensata per lui.</span><span class="voce-prezzo">Da 490 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="ecommerce" href="/carta-fedelta-digitale-negozi/"><span class="voce-nome">Gift card e carta fedeltà</span><span class="voce-desc">Buoni regalo e tessera punti in Apple e Google Wallet.</span><span class="voce-prezzo">Da 590 €</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      <a class="voce-riga" data-cat="gestionali" href="/servizi/#promemoria"><span class="voce-nome">Promemoria su WhatsApp</span><span class="voce-desc">Appuntamenti, scadenze e rinnovi: il messaggio parte da solo.</span><span class="voce-prezzo">Da 39 €/mese</span><span class="voce-vai" aria-hidden="true">→</span></a>
+      </div>
+      <p class="indice-piede"><a class="cta" href="/servizi/">Apri il catalogo completo</a></p>
     </div>
   </section>
 
-  <!-- ===== Servizi ===== -->
-  <section class="sezione" id="servizi" aria-labelledby="t-servizi" style="padding-top:0">
-    <div class="wrap">
-      <div class="testa">
-        <h2 id="t-servizi">Cosa possiamo fare per la tua attività?</h2>
-        <p>Quattro cose che possiamo fare per te. Prendi quello che ti serve oggi, il resto lo aggiungi quando vuoi.</p>
-      </div>
-
-      <div class="bento">
-        <article class="tessera t7 area" id="trovare">
-          <img class="oggetto" src="media/vetrina.webp" alt="" width="112" height="112" loading="lazy" decoding="async">
-          <h3>Farti trovare. <span>Su Google, su Maps e nelle risposte delle IA.</span></h3>
-          <ul class="voci">
-            <li><a href="/servizi/#vetrina">Sito vetrina</a><span>da 499 €</span></li>
-            <li><a href="/servizi/#visibilita">Visibilità su Google e sulle IA</a><span>190 €/mese</span></li>
-            <li><a href="/servizi/#scheda">Gestione della scheda Google</a><span>89 €/mese</span></li>
-            <li><a href="/servizi/#campagne">Campagne Google e Meta</a><span>199 €/mese</span></li>
-          </ul>
-          <p><a class="freccia" href="/servizi/#trovare">Tutti gli 8 servizi per farti trovare</a></p>
-          <div class="figura" aria-hidden="true">
-            <div class="m-mappa">
-              <div class="m-cerca">pasticceria vicino a me</div>
-              <div class="m-scheda"><b>La tua attività</b><span>Aperto, chiude alle 20:00</span><div class="m-chips"><em>Indicazioni</em><em>Chiama</em><em>Sito web</em></div></div>
-            </div>
-          </div>
-        </article>
-        <article class="tessera t5 area" id="vendere">
-          <img class="oggetto" src="media/ecommerce.webp" alt="" width="112" height="112" loading="lazy" decoding="async">
-          <h3>Vendere online. <span>Ordini e pagamenti anche a negozio chiuso.</span></h3>
-          <ul class="voci">
-            <li><a href="/servizi/#ecommerce">E-commerce su Shopify</a><span>da 999 €</span></li>
-            <li><a href="/servizi/#shopify">Passaggio a Shopify</a><span>da 1.690 €</span></li>
-            <li><a href="/servizi/#ordini">Ordini senza commissioni</a><span>da 990 €</span></li>
-            <li><a href="/servizi/#ritiro">Ordina e ritira in negozio</a><span>da 999 €</span></li>
-          </ul>
-          <p><a class="freccia" href="/servizi/#vendere">Tutti i 7 servizi per vendere online</a></p>
-          <div class="figura" aria-hidden="true">
-            <div class="m-finestra">
-              <div class="m-barra"><i></i><i></i><i></i><span>latuaattivita.it</span></div>
-              <div class="m-copertina"><b>La tua attività</b><span>Aperti online, sempre</span><em>Ordina ora</em></div>
-              <div class="m-prodotti">
-                <div class="m-prod"><i style="--c:#FFE1CC"></i><b>Prodotto</b><span>12,00 €</span></div>
-                <div class="m-prod"><i style="--c:#DDEFFA"></i><b>Prodotto</b><span>18,50 €</span></div>
-                <div class="m-prod"><i style="--c:#FBD9E0"></i><b>Prodotto</b><span>24,00 €</span></div>
-              </div>
-            </div>
-          </div>
-        </article>
-        <article class="tessera t5 area" id="lavorare">
-          <img class="oggetto" src="media/automazioni.webp" alt="" width="112" height="112" loading="lazy" decoding="async">
-          <h3>Lavorare meno. <span>Le cose ripetitive le fa il computer.</span></h3>
-          <ul class="voci">
-            <li><a href="/servizi/#gestionale">Gestionale su misura</a><span>da 1.500 €</span></li>
-            <li><a href="/servizi/#automazioni">Automazioni</a><span>da 299 €</span></li>
-            <li><a href="/servizi/#centralino">Centralino IA</a><span>da 120 €/mese</span></li>
-            <li><a href="/servizi/#contatti">Contatti dalle pubblicità sul telefono</a><span>da 490 €</span></li>
-          </ul>
-          <p><a class="freccia" href="/servizi/#lavorare">Tutti i 10 servizi per lavorare meno</a></p>
-          <div class="figura" aria-hidden="true">
-            <div class="m-chat">
-              <div class="m-chat-testa"><i></i><b>La tua attività</b><span>risponde in automatico</span></div>
-              <div class="m-chat-corpo">
-                <p class="m-msg">Buonasera, siete aperti domenica? Mi serve un preventivo per 40 persone.<time>22:14</time></p>
-                <p class="m-msg esce">Buonasera! Domenica siamo aperti dalle 9 alle 14. Le ho appena inviato il preventivo.<time>22:14</time></p>
-              </div>
-              <ul class="m-fatto">
-                <li>Contatto salvato nel gestionale</li>
-                <li>Preventivo inviato</li>
-                <li>Promemoria per te domani alle 9:00</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-        <article class="tessera t7 area" id="tornare">
-          <img class="oggetto" src="media/app.webp" alt="" width="112" height="112" loading="lazy" decoding="async">
-          <h3>Far tornare i clienti. <span>Chi ha comprato una volta, ricompra.</span></h3>
-          <ul class="voci">
-            <li><a href="/servizi/#tornano">Clienti che tornano</a><span>da 39 €/mese</span></li>
-            <li><a href="/servizi/#riattiva">Riattiva i clienti persi</a><span>da 490 €</span></li>
-            <li><a href="/servizi/#fedelta">Gift card e carta fedeltà</a><span>da 590 €</span></li>
-            <li><a href="/servizi/#promemoria">Promemoria su WhatsApp</a><span>da 39 €/mese</span></li>
-          </ul>
-          <p><a class="freccia" href="/servizi/#tornare">Tutti i 4 servizi per far tornare i clienti</a></p>
-          <div class="figura" aria-hidden="true">
-            <div class="m-tessera">
-              <b>Tessera fedeltà</b>
-              <div class="m-bollini"><i class="pieno"></i><i class="pieno"></i><i class="pieno"></i><i class="pieno"></i><i class="pieno"></i><i class="pieno"></i><i class="pieno"></i><i></i><i></i><i></i></div>
-              <span>Sette caffè su dieci. Il decimo è offerto.</span>
-            </div>
-          </div>
-        </article>
-      </div>
-      <p class="tutti-servizi"><a class="pillola" href="/servizi/">Tutti i 29 servizi, con i prezzi</a></p>
-    </div>
-  </section>
-
-  <!-- ===== Settori ===== -->
   <section class="sezione" id="settori" aria-labelledby="t-settori">
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
+        <p class="kicker">Settori</p>
         <h2 id="t-settori">Fatto per il tuo mestiere.</h2>
-        <p>Scegli il tuo settore: ti mostriamo cosa fa guadagnare tempo e clienti proprio a te, con i prezzi.</p>
+        <p>Per ogni settore, le soluzioni che fanno guadagnare tempo e clienti, con i prezzi.</p>
       </div>
-
-      <ul class="settori-griglia">
-        <li><a href="/settori/ristoranti/"><span class="nome">Ristoranti e bar</span><b>Ordini online, senza commissioni alle app.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/studi-medici/"><span class="nome">Studi medici</span><b>Meno telefonate, zero sedie vuote.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/officine/"><span class="nome">Officine</span><b>Il cliente torna da te, non da quello sotto casa.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/artigiani/"><span class="nome">Artigiani e impiantisti</span><b>Preventivi veloci, e solo a chi compra davvero.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/palestre/"><span class="nome">Palestre e corsi</span><b>Iscrizioni e rinnovi, senza inseguire nessuno.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/studi-professionali/"><span class="nome">Studi professionali</span><b>Documenti in ordine, senza WhatsApp alle 23.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/negozi/"><span class="nome">Negozi</span><b>Il negozio continua a vendere anche da chiuso.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-        <li><a href="/settori/aziende/"><span class="nome">Aziende e grossisti</span><b>Ordini dei rivenditori senza fax, telefonate ed Excel.</b><span class="vai">Soluzioni e prezzi</span></a></li>
-      </ul>
-
-      <div class="nuovi" aria-labelledby="t-nuovi">
-        <div class="testa">
-          <h2 id="t-nuovi">Novità dal laboratorio.</h2>
-          <p>Piccoli servizi che si attivano in pochi giorni e si ripagano in fretta. Vanno bene per qualsiasi attività.</p>
-        </div>
-        <ul class="nuovi-griglia">
-          <li class="nuovo"><span class="badge">Si parte da qui</span><span class="icona"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><h3>Più stelle su Google.</h3><p>Dopo ogni acquisto o visita il cliente riceve il link per la recensione. Un messaggio gentile, al momento giusto, con un tocco per lasciare le stelle.</p><span class="prezzo">290 € + 29 €/mese</span><a href="#preventivo" data-servizio="automazione">Lo voglio</a></li>
-          <li class="nuovo"><span class="badge">Nuovo</span><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/><path d="M8 11h6M11 8v6"/></svg></span><h3>Visibilità su Google e sulle IA.</h3><p>Lavoriamo perché Google, ChatGPT e Perplexity conoscano la tua attività e la citino quando un cliente chiede un consiglio. Ogni mese ti mostriamo cosa è cambiato.</p><span class="prezzo">390 € + 190 €/mese</span><a href="/servizi/#visibilita">Come funziona</a></li>
-          <li class="nuovo"><span class="icona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg></span><h3>Assistente WhatsApp con IA.</h3><p>Risponde su orari, prezzi e disponibilità a qualsiasi ora e ti passa solo chi vuole comprare o prenotare.</p><span class="prezzo">790 € + 79 €/mese</span><a href="#preventivo" data-servizio="centralino">Lo voglio</a></li>
-        </ul>
-        <div class="nuovi-invito"><p>Sono 3 dei nostri 29 servizi. Gli altri, con prezzi e dettagli, li trovi nel catalogo.</p><a class="pillola" href="/servizi/">Vedi tutti i servizi</a></div>
+      <div class="settori-lista">
+        <a class="settore-riga" href="/settori/ristoranti/"><strong>Ristoranti e bar</strong><span>Ordini online, senza commissioni alle app.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/studi-medici/"><strong>Studi medici</strong><span>Meno telefonate, zero sedie vuote.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/officine/"><strong>Officine</strong><span>Il cliente torna da te, non da quello sotto casa.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/artigiani/"><strong>Artigiani e impiantisti</strong><span>Preventivi veloci, e solo a chi compra davvero.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/palestre/"><strong>Palestre e corsi</strong><span>Iscrizioni e rinnovi, senza inseguire nessuno.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/studi-professionali/"><strong>Studi professionali</strong><span>Documenti in ordine, senza WhatsApp alle 23.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/negozi/"><strong>Negozi</strong><span>Il negozio continua a vendere anche da chiuso.</span><span aria-hidden="true">→</span></a>
+        <a class="settore-riga" href="/settori/aziende/"><strong>Aziende e grossisti</strong><span>Ordini dei rivenditori senza fax, telefonate ed Excel.</span><span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
-  <section class="sezione" id="metodo" aria-labelledby="t-metodo">
+  <section class="sezione vetro" id="metodo" aria-labelledby="t-metodo">
+    <picture>
+      <source srcset="media/vetro.webp" type="image/webp">
+      <img class="vetro-bg" src="media/vetro.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    </picture>
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
+        <p class="kicker">02 / Approccio</p>
         <h2 id="t-metodo" lang="nap">Ce penzammo nuje.</h2>
         <p>Ci pensiamo noi, dalla bozza gratuita alla consegna.</p>
       </div>
       <ol class="passi">
-        <li><h3>Ci scrivi</h3><p>Raccontaci su WhatsApp cosa ti serve. La consulenza è gratuita, al telefono o di persona.</p></li>
-        <li><h3>Vedi la bozza</h3><p>Prepariamo gratis la bozza della tua home e te la mostriamo in videochiamata o di persona.</p></li>
-        <li><h3>Decidi tu</h3><p>Ricevi un preventivo scritto con prezzo e tempi. Se ti convince, confermi con un anticipo del 40%. Se no, non ci devi niente.</p></li>
-        <li><h3>Consegniamo</h3><p>Saldi alla consegna e ti spieghiamo come usare tutto.</p></li>
+        <li><span class="n">01</span><div><h3>Ci scrivi</h3><p>Raccontaci su WhatsApp cosa ti serve. La consulenza è gratuita, al telefono o di persona.</p></div></li>
+        <li><span class="n">02</span><div><h3>Vedi la bozza</h3><p>Prepariamo gratis la bozza della tua home e te la mostriamo in videochiamata o di persona.</p></div></li>
+        <li><span class="n">03</span><div><h3>Decidi tu</h3><p>Ricevi un preventivo scritto con prezzo e tempi. Se ti convince, confermi con un anticipo del 40%. Se no, non ci devi niente.</p></div></li>
+        <li><span class="n">04</span><div><h3>Consegniamo</h3><p>Saldi alla consegna e ti spieghiamo come usare tutto.</p></div></li>
       </ol>
     </div>
   </section>
 
-  <!-- ===== Lavori ===== -->
   <section class="sezione" id="lavori" aria-labelledby="t-lavori">
     <div class="wrap">
-      <div class="testa">
-        <h2 id="t-lavori">Chi ha già scelto 21Labs?</h2>
+      <div class="sezione-testa">
+        <p class="kicker">Lavori</p>
+        <h2 id="t-lavori">Chi ha già scelto 21Labs.</h2>
         <p>Alcune delle attività che si sono affidate a noi.</p>
       </div>
-    </div>
-    <ul class="galleria" aria-label="Clienti di 21Labs" tabindex="0">
-      <li><img class="anteprima" src="media/lavori/finissima.webp" alt="Il sito di Pasticceria La Finissima su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Pasticceria</span><strong>Pasticceria La Finissima</strong><span class="fatto">E-commerce su Shopify per una pasticceria storica.</span></li>
-      <li><img class="anteprima" src="media/lavori/arum.webp" alt="Il sito di Arum K-Beauty su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Cosmetica</span><strong>Arum K-Beauty</strong><span class="fatto">E-commerce di skincare coreana.</span><a class="freccia visita" href="https://arum-kbeauty.com" target="_blank" rel="noopener">Guarda il sito</a></li>
-      <li><img class="anteprima" src="media/lavori/capriello.webp" alt="Il sito di Capriello Group su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Edilizia</span><strong>Capriello Group</strong><span class="fatto">Sito aziendale per un'impresa di costruzioni attiva dal 1970.</span><a class="freccia visita" href="https://www.capriellogroup.it" target="_blank" rel="noopener">Guarda il sito</a></li>
-      <li><img class="anteprima" src="media/lavori/bsconciliazioni.webp" alt="Il sito di B.S. Conciliazioni su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Mediazione civile</span><strong>B.S. Conciliazioni</strong><span class="fatto">Sito per un organismo di mediazione iscritto al registro.</span><a class="freccia visita" href="https://www.bsconciliazionisas.it" target="_blank" rel="noopener">Guarda il sito</a></li>
-      <li><img class="anteprima" src="media/lavori/ondance.webp" alt="Il sito di ODS On Dance Studio su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Scuola di danza</span><strong>ODS On Dance Studio</strong><span class="fatto">Iscrizioni online a corsi e camp.</span><a class="freccia visita" href="https://ondancestudio.it" target="_blank" rel="noopener">Guarda il sito</a></li>
-      <li><img class="anteprima" src="media/lavori/mood.webp" alt="Il sito di Mood Collection Privèe su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Moda</span><strong>Mood Collection Privèe</strong><span class="fatto">Negozio online con grafica su misura.</span><a class="freccia visita" href="https://moodcollection-privee.it" target="_blank" rel="noopener">Guarda il sito</a></li>
-      <li><img class="anteprima" src="media/lavori/emme.webp" alt="Il sito di EMME Print su smartphone" width="600" height="500" loading="lazy" decoding="async"><span class="settore">Tipografia</span><strong>EMME Print</strong><span class="fatto">Sito con catalogo e contatto WhatsApp su ogni prodotto.</span><a class="freccia visita" href="https://emmeprintnapoli.com" target="_blank" rel="noopener">Guarda il sito</a></li>
-    </ul>
-    <div class="wrap">
-      <div class="invito">
-        <p class="invito-titolo">Il prossimo può essere il tuo.</p>
-        <p>Raccontaci la tua attività: in pochi giorni ti mostriamo, gratis, la bozza della tua home.</p>
-        <div class="azioni">
-          <a class="pillola" href="#preventivo">Chiedi la bozza gratuita</a>
-          <a class="freccia" data-wa href="https://wa.me/393471903026?text=Ciao%2021Labs!%20Vorrei%20la%20bozza%20gratuita%20del%20mio%20sito.">Scrivici su WhatsApp</a>
-        </div>
+      <div class="lavori-lista">
+        <div class="lavoro"><img src="media/lavori/finissima.webp" alt="Il sito di Pasticceria La Finissima su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Pasticceria</span><strong>Pasticceria La Finissima</strong><span class="fatto">E-commerce su Shopify per una pasticceria storica.</span></div></div>
+        <a class="lavoro" href="https://arum-kbeauty.com" target="_blank" rel="noopener"><img src="media/lavori/arum.webp" alt="Il sito di Arum K-Beauty su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Cosmetica</span><strong>Arum K-Beauty</strong><span class="fatto">E-commerce di skincare coreana.</span></div><span aria-hidden="true">→</span></a>
+        <a class="lavoro" href="https://www.capriellogroup.it" target="_blank" rel="noopener"><img src="media/lavori/capriello.webp" alt="Il sito di Capriello Group su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Edilizia</span><strong>Capriello Group</strong><span class="fatto">Sito aziendale per un'impresa di costruzioni attiva dal 1970.</span></div><span aria-hidden="true">→</span></a>
+        <a class="lavoro" href="https://www.bsconciliazionisas.it" target="_blank" rel="noopener"><img src="media/lavori/bsconciliazioni.webp" alt="Il sito di B.S. Conciliazioni su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Mediazione civile</span><strong>B.S. Conciliazioni</strong><span class="fatto">Sito per un organismo di mediazione iscritto al registro.</span></div><span aria-hidden="true">→</span></a>
+        <a class="lavoro" href="https://ondancestudio.it" target="_blank" rel="noopener"><img src="media/lavori/ondance.webp" alt="Il sito di ODS On Dance Studio su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Scuola di danza</span><strong>ODS On Dance Studio</strong><span class="fatto">Iscrizioni online a corsi e camp.</span></div><span aria-hidden="true">→</span></a>
+        <a class="lavoro" href="https://moodcollection-privee.it" target="_blank" rel="noopener"><img src="media/lavori/mood.webp" alt="Il sito di Mood Collection Privèe su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Moda</span><strong>Mood Collection Privèe</strong><span class="fatto">Negozio online con grafica su misura.</span></div><span aria-hidden="true">→</span></a>
+        <a class="lavoro" href="https://emmeprintnapoli.com" target="_blank" rel="noopener"><img src="media/lavori/emme.webp" alt="Il sito di EMME Print su smartphone" width="600" height="500" loading="lazy" decoding="async"><div><span class="settore">Tipografia</span><strong>EMME Print</strong><span class="fatto">Sito con catalogo e contatto WhatsApp su ogni prodotto.</span></div><span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
-  <!-- ===== Prezzi ===== -->
   <!-- ===== Strumenti gratuiti ===== -->
   <section class="sezione" id="strumenti" aria-labelledby="t-strumenti" data-psi-key="">
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
+        <p class="kicker">Strumenti</p>
         <img class="strumenti-oggetto" src="media/strumenti.webp" alt="" width="150" height="150" loading="lazy" decoding="async">
         <h2 id="t-strumenti">Quanto vale il digitale per te?</h2>
         <p>Sei strumenti gratuiti per capire quanto vale il digitale per la tua attività. Bastano trenta secondi.</p>
@@ -1829,13 +965,15 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
     </div>
   </section>
 
+
+
   <section class="sezione" id="prezzi" aria-labelledby="t-prezzi">
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
+        <p class="kicker">Listino</p>
         <h2 id="t-prezzi">Quanto costa un sito web?</h2>
         <p>Da 21Labs un sito vetrina parte da 499&nbsp;€, un e-commerce da 999&nbsp;€ e un gestionale su misura da 1.500&nbsp;€. Tutti i prezzi sono IVA inclusa.</p>
       </div>
-
       <div class="tabella">
         <table class="listino">
           <caption>Listino 21Labs aggiornato a <time datetime="2026-12">dicembre 2026</time>. «Da» è il prezzo della versione base: quello esatto lo trovi nel preventivo scritto, prima di pagare qualsiasi cosa. Tutte le voci spiegate: <a href="/quanto-costa-un-sito-web-napoli/">sito web</a>, <a href="/quanto-costa-un-ecommerce-shopify/">e-commerce</a>, <a href="/gestionale-su-misura-piccole-imprese/">gestionale</a>. Tutti i servizi, anche quelli per settore: <a href="/servizi/">catalogo completo</a>.</caption>
@@ -1871,16 +1009,15 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
           </tbody>
         </table>
       </div>
-
       <div class="incluso" id="tutto-incluso">
         <div>
           <h3>Tutto incluso, in un unico progetto.</h3>
           <p>Sito o e-commerce, gestionale su misura e due automazioni. Un solo preventivo, un solo referente, e risparmi fino a 600&nbsp;€ rispetto ai prezzi singoli.</p>
         </div>
         <div>
-          <p class="cifra">2.490&nbsp;<span class="eur">€</span></p>
+          <p class="cifra">2.490&nbsp;€</p>
           <p class="cifra-nota">Una tantum, IVA inclusa. Manutenzione annuale come da listino.</p>
-          <a class="pillola bianca" data-wa href="https://wa.me/393471903026?text=Ciao%2021Labs%2C%20vorrei%20la%20bozza%20gratuita%20del%20Tutto%20incluso.">Chiedi la bozza su WhatsApp</a>
+          <a class="cta cta-wa" data-wa href="https://wa.me/393471903026?text=Ciao%2021Labs%2C%20vorrei%20la%20bozza%20gratuita%20del%20Tutto%20incluso.">Chiedi la bozza su WhatsApp</a>
         </div>
       </div>
     </div>
@@ -1889,7 +1026,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   <!-- ===== Preventivo guidato ===== -->
   <section class="sezione" id="preventivo" aria-labelledby="t-preventivo" style="padding-top:0">
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
         <h2 id="t-preventivo">Fatti due conti: il preventivo online.</h2>
         <p>Scegli cosa ti serve e vedi subito da quanto si parte. Poi ce lo mandi su WhatsApp con un tocco.</p>
       </div>
@@ -1964,10 +1101,12 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
     </div>
   </section>
 
-  <!-- ===== Zone ===== -->
+
+
   <section class="sezione" id="zone" aria-labelledby="t-zone">
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
+        <p class="kicker">Dove</p>
         <h2 id="t-zone">Dove lavora 21Labs?</h2>
         <p>In città e in provincia ci vediamo di persona, nella tua attività. Con il resto d'Italia lavoriamo a distanza.</p>
       </div>
@@ -1980,7 +1119,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   <!-- ===== Domande ===== -->
   <section class="sezione" id="domande" aria-labelledby="t-domande" style="padding-top:0">
     <div class="wrap">
-      <div class="testa">
+      <div class="sezione-testa">
         <h2 id="t-domande">Domande frequenti</h2>
       </div>
       <div class="domande">
@@ -2056,14 +1195,18 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
     </div>
   </section>
 
-  <!-- ===== Contatti ===== -->
-  <section class="sezione" id="contatti" aria-labelledby="t-contatti">
+
+
+  <section class="cta-finale vetro" id="contatti" aria-labelledby="t-contatti">
+    <picture>
+      <source srcset="media/vetro.webp" type="image/webp">
+      <img class="vetro-bg" src="media/vetro.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    </picture>
     <div class="wrap">
-      <div class="testa">
-        <h2 id="t-contatti">Prendiamoci un caffè.</h2>
-        <p>Di persona o su WhatsApp, la consulenza è gratuita.</p>
-        <p style="margin-top:26px"><a class="pillola verde" data-wa href="https://wa.me/393471903026">Scrivici su WhatsApp</a></p>
-      </div>
+      <p class="kicker">Contatti</p>
+      <h2 id="t-contatti">Prendiamoci un caffè.</h2>
+      <p>Di persona o su WhatsApp, la consulenza è gratuita. Napoli e provincia: veniamo noi nella tua attività.</p>
+      <p style="margin-top:28px"><a class="cta cta-wa" data-wa href="https://wa.me/393471903026">Scrivici su WhatsApp</a></p>
       <dl class="recapiti">
         <div>
           <dt>WhatsApp e telefono</dt>
@@ -2075,12 +1218,11 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
         </div>
         <div>
           <dt>Dove</dt>
-          <dd>Napoli e provincia: veniamo noi nella tua attività.<br>Nel resto d'Italia lavoriamo a distanza.</dd>
+          <dd>Viale Raffaello 15, 80129 Napoli</dd>
         </div>
       </dl>
     </div>
   </section>
-
 </main>
 
 <footer class="piede">
@@ -2155,6 +1297,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   WhatsApp
 </a>
 
+<script src="media/studio.js"></script>
 <script>
 (function () {
   var NUMERO = '393471903026';
