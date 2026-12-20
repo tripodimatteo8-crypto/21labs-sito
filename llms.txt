@@ -41,7 +41,6 @@ Ultimo aggiornamento: 6 dicembre 2026. Versione completa con il testo di tutte l
 - Gift card e tessera fedeltà digitale: da 590 €
 - Cruscotto mensile dei numeri: 490 € + 39 €/mese
 - Preventivo firmato e pagato online: da 590 €
-- Sito multilingua: da 290 € a lingua
 
 ## Domande frequenti
 
@@ -56,7 +55,7 @@ Ultimo aggiornamento: 6 dicembre 2026. Versione completa con il testo di tutte l
 
 - [Home](https://www.21labs.it/): le quattro aree di servizio, settori, lavori, strumenti gratuiti, listino, preventivo online, domande frequenti
 - [Chi siamo](https://www.21labs.it/chi-siamo/): chi è 21Labs, titolare Matteo Tripodi, metodo, clienti, zone, contatti
-- [Tutti i servizi con i prezzi](https://www.21labs.it/servizi/): catalogo completo di 29 servizi in quattro aree (farti trovare, vendere online, lavorare meno, far tornare i clienti)
+- [Tutti i servizi con i prezzi](https://www.21labs.it/servizi/): catalogo completo di 28 servizi in quattro aree (farti trovare, vendere online, lavorare meno, far tornare i clienti)
 - [Listino prezzi](https://www.21labs.it/#prezzi)
 - [Preventivo online](https://www.21labs.it/#preventivo)
 - [Domande frequenti](https://www.21labs.it/#domande)

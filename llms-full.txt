@@ -377,7 +377,7 @@ Titolo: Servizi e prezzi per negozi e imprese | 21Labs
 
 Aggiornato il 6 dicembre 2026 · Prezzi IVA inclusa
 
-21Labs fa 29 servizi digitali per negozi, studi e piccole imprese, divisi in quattro aree: farti trovare, vendere online, lavorare meno e far tornare i clienti. Si parte da 499 € per un sito vetrina. La consulenza e la bozza sono gratuite.
+21Labs fa 28 servizi digitali per negozi, studi e piccole imprese, divisi in quattro aree: farti trovare, vendere online, lavorare meno e far tornare i clienti. Si parte da 499 € per un sito vetrina. La consulenza e la bozza sono gratuite.
 
 Farti trovareVendere onlineLavorare menoFar tornare i clientiPer settore
 
@@ -459,15 +459,6 @@ Cosa include
 
 - Il prodotto resta quello vero
 - Foto da catalogo e ambientazioni per i social[Chiedi la bozza gratuita](https://www.21labs.it/?servizio=contenuti#preventivo)
-
-### Il sito parla le lingue
-
-Inglese, tedesco, francese e spagnolo tradotti bene, non a macchina.
-Da 290 € a lingua
-Cosa include
-
-- Per turisti e clienti esteri
-- Anche la scheda Google[Chiedi la bozza gratuita](https://www.21labs.it/?servizio=vetrina#preventivo)
 
 ## Vendere online
 
@@ -697,7 +688,7 @@ Aggiornato il 6 dicembre 2026
 
 ## Cosa fa 21Labs?
 
-29 servizi divisi in quattro aree:
+28 servizi divisi in quattro aree:
 
 - [Farti trovare](https://www.21labs.it/servizi/#trovare): su Google, su Maps e nelle risposte delle IA.
 - [Vendere online](https://www.21labs.it/servizi/#vendere): ordini e pagamenti anche a negozio chiuso.
@@ -719,7 +710,8 @@ I prezzi del [listino](https://www.21labs.it/#prezzi) sono fissi e IVA inclusa. 
 
 | Cliente | Settore | Cosa abbiamo fatto |
 
-| Pasticceria La Finissima | Pasticceria | E-commerce su Shopify per una pasticceria storica. |
+| Pasticceria La Finissima | Pasticceria | E-commerce su Shopify per una pasticceria storica. [Guarda il sito](https://pasticcerialafinissima.it/) |
+| Ferdinand Vintage | Borse in pelle | E-commerce Shopify per borse in pelle fatte a mano a Napoli. [Guarda il sito](https://ferdinandvintage.it/) |
 | Arum K-Beauty | Cosmetica | E-commerce di skincare coreana. [Guarda il sito](https://arum-kbeauty.com) |
 | Capriello Group | Edilizia | Sito aziendale per un'impresa di costruzioni attiva dal 1970. [Guarda il sito](https://www.capriellogroup.it) |
 | B.S. Conciliazioni | Mediazione civile | Sito per un organismo di mediazione iscritto al registro. [Guarda il sito](https://www.bsconciliazionisas.it) |
@@ -1321,7 +1313,6 @@ Pizzerie, ristoranti, bar, rosticcerie, pasticcerie e locali con asporto.
 | [Più stelle su Google](https://www.21labs.it/servizi/#stelle) | 290 € + 29 €/mese |
 | [Gestione della scheda Google](https://www.21labs.it/servizi/#scheda) | 89 €/mese |
 | [Assistente WhatsApp con IA](https://www.21labs.it/servizi/#assistente) | 790 € + 79 €/mese |
-| [Il sito parla le lingue](https://www.21labs.it/servizi/#lingue) | da 290 € a lingua |
 | [Gift card e carta fedeltà sul telefono](https://www.21labs.it/servizi/#fedelta) | da 590 € |
 | [Visibilità su Google e sulle IA](https://www.21labs.it/servizi/#visibilita) | 390 € di avvio + 190 €/mese |
 
@@ -2293,7 +2284,7 @@ No. Il canone lo paghi direttamente a Shopify, con la tua carta e a tuo nome. Co
 
 ## Posso vendere anche all'estero?
 
-Sì. Shopify gestisce valute e spedizioni internazionali. La traduzione del negozio in inglese, tedesco, francese o spagnolo costa da 290 € a lingua.
+Sì. Shopify gestisce valute e spedizioni internazionali.
 
 ## Quali costi vanno messi in conto il primo anno?
 
@@ -2438,8 +2429,6 @@ Il prezzo dipende da cosa deve fare il sito. Questi sono i prezzi di partenza di
 | E-commerce su Shopify | da 999 € | 150 € l'anno | Chi vuole vendere online con pagamenti e spedizioni |
 
 | Ordini online per ristoranti | da 990 € | nel preventivo | Pizzerie, ristoranti e bar con asporto e domicilio |
-
-| Sito multilingua | da 290 € a lingua | nel preventivo | Attività che lavorano con turisti o clienti esteri |
 
 Listino 21Labs aggiornato al 6 dicembre 2026. «Da» indica la versione base: il prezzo esatto è nel preventivo scritto.
 

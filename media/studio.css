@@ -364,6 +364,7 @@ body.menu-aperto .barra { background: #0B0A0B; }
   color: inherit;
 }
 .lavoro:last-child { border-bottom: 1px solid var(--linea); }
+.lavoro picture { display: block; width: 92px; height: 72px; overflow: hidden; }
 .lavoro img { width: 92px; height: 72px; object-fit: cover; object-position: top; background: var(--superficie); }
 .lavoro .settore { display: block; color: var(--grigio); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
 .lavoro strong { display: block; margin-top: 4px; color: var(--bianco); font-weight: 500; font-size: 20px; letter-spacing: -0.03em; }
@@ -593,7 +594,7 @@ body.menu-aperto .barra { background: #0B0A0B; }
   }
   .voce-riga { gap: 6px; }
   .voce-vai { display: none; }
-  .lavoro img { width: 100%; height: 160px; }
+  .lavoro picture, .lavoro img { width: 100%; height: 160px; }
   .scelte { grid-template-columns: minmax(0, 1fr); }
   .barra-link { display: none; }
 }
