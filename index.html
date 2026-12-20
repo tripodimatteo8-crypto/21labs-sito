@@ -1137,7 +1137,7 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
   .tessera, .galleria li { transition: transform .2s ease, box-shadow .2s ease; }
   .tessera:hover, .galleria li:hover { transform: translate(-3px, -3px); box-shadow: 10px 10px 0 var(--rosso) !important; }
 }
-.tessera .oggetto, .strumenti-oggetto { mix-blend-mode: multiply !important; filter: none !important; -webkit-mask-image: none !important; mask-image: none !important; }
+.tessera .oggetto, .strumenti-oggetto { mix-blend-mode: normal !important; filter: none !important; -webkit-mask-image: none !important; mask-image: none !important; background: transparent; }
 .strumenti-oggetto { background: var(--carta); border-radius: 50%; border: 2px solid #2A2F1E; box-shadow: 5px 5px 0 var(--rosso); mix-blend-mode: normal !important; }
 .tessera .novita { background: var(--rosso) !important; color: #fff !important; }
 .figura > * { box-shadow: 5px 5px 0 #EFEBDD !important; border: 2px solid #2A2F1E; }
@@ -1340,7 +1340,8 @@ h1, h2, h3, .motto, .galleria strong, .incluso .cifra, .passo legend, .listino .
 .consenso a { color: #DDE3B8 !important; }
 .consenso button { background: transparent !important; color: var(--crema) !important; border-color: #B9B5A3 !important; }
 .consenso button.si { background: var(--crema) !important; color: var(--nero-21) !important; border-color: var(--crema) !important; }
-.tessera .oggetto, .strumenti-oggetto { filter: grayscale(1) contrast(1.05) brightness(1.15) !important; }
+.tessera .oggetto { mix-blend-mode: normal !important; filter: grayscale(1) contrast(1.05) brightness(1.15) !important; background-color: transparent !important; }
+.strumenti-oggetto { mix-blend-mode: normal !important; filter: none !important; background-color: var(--rifle) !important; }
 
 /* Home snella: 4 aree, settori come link */
 .listino caption a { text-decoration: underline; text-underline-offset: 3px; }
