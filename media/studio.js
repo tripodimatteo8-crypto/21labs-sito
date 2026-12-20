@@ -45,6 +45,8 @@
   filtri.forEach(function (f) {
     f.addEventListener('click', function () { applicaFiltro(f.getAttribute('data-cat')); });
   });
+  var filtroAttivo = filtri.filter(function (f) { return f.getAttribute('aria-selected') === 'true'; })[0];
+  applicaFiltro(filtroAttivo ? filtroAttivo.getAttribute('data-cat') : 'siti');
 
   /* Scroll-scrubbed word reveal */
   var section = document.getElementById('manifesto');
