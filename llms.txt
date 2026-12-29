@@ -10,7 +10,7 @@ Ultimo aggiornamento: 6 dicembre 2026. Versione completa con il testo di tutte l
 - Sito con prenotazioni online: da 699 €, manutenzione 150 € l'anno
 - E-commerce (Shopify): da 999 €, manutenzione 150 € l'anno
 - Gestionale su misura: da 1.500 €, manutenzione 190 € l'anno
-- App dedicata: web app da 1.490 €, iOS da 2.900 €, manutenzione 250 € l'anno
+- App dedicata: da 4.000 € (web app o iOS), manutenzione 250 € l'anno, account sviluppatore Apple a parte per iOS
 - Automazioni: una da 299 €, tre a 690 €
 - Centralino IA che risponde alle chiamate: da 120 € al mese più 600 € di attivazione
 - Pacchetto contenuti social (6 video e 6 grafiche): 390 €
@@ -30,7 +30,7 @@ Ultimo aggiornamento: 6 dicembre 2026. Versione completa con il testo di tutte l
 - [Palestre e scuole](https://www.21labs.it/settori/palestre/): iscrizione e pagamento online (da 1.290 €), abbonamenti con rinnovo automatico (da 39 €/mese)
 - [Commercialisti e studi professionali](https://www.21labs.it/settori/studi-professionali/): portale documenti clienti (da 1.500 €), lettura automatica fatture con IA (da 690 €)
 - [Negozi](https://www.21labs.it/settori/negozi/): "prova a casa tua" con IA (da 1.490 €), ordina online e ritira in negozio (da 999 €), carta fedeltà in Apple/Google Wallet (da 590 €)
-- [Grossisti e produttori](https://www.21labs.it/settori/aziende/): catalogo B2B con listini riservati (da 3.500 €), app per agenti (da 2.900 €)
+- [Grossisti e produttori](https://www.21labs.it/settori/aziende/): catalogo B2B con listini riservati (da 3.500 €), app per agenti (da 4.000 €)
 
 ## Servizi rapidi
 
