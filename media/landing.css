@@ -156,7 +156,7 @@ strong { font-weight: 600; color: var(--bianco); }
 .domande details p { margin-top: 10px; color: var(--grigio); }
 
 .piede {
-  margin-top: 40px; padding: 28px 20px 96px;
+  margin-top: 40px; padding: 28px 20px 40px;
   border-top: 1px solid var(--linea);
   color: var(--grigio); font-size: 14px; text-align: center; line-height: 1.7;
 }
@@ -189,10 +189,20 @@ strong { font-weight: 600; color: var(--bianco); }
 .consenso button.si { background: var(--crema); color: var(--nero); border-color: var(--crema); }
 
 @media (max-width: 640px) {
-  body { font-size: 16px; }
+  body {
+    font-size: 16px;
+  }
+  body.cta-fissa-attiva {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
   .sottotitolo { font-size: 17px; }
   .lavoro img { height: 200px; }
+  main { padding-bottom: 28px; }
+  h2, .incluso, .invito, .domande { scroll-margin-bottom: calc(96px + env(safe-area-inset-bottom)); }
   .cta-fissa { display: block; }
-  .consenso { bottom: 78px; }
+  .cta-fissa[hidden] { display: none !important; }
+  .consenso { bottom: 16px; }
+  body.cta-fissa-attiva .consenso { bottom: calc(78px + env(safe-area-inset-bottom)); }
   .azioni .btn { width: 100%; }
+  .piede { padding-bottom: 28px; }
 }
