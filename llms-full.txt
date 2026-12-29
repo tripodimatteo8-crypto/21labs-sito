@@ -229,9 +229,7 @@ Listino 21Labs aggiornato a dicembre 2026. «Da» è il prezzo della versione ba
 
 | Gestionale su misura | da 1.500 € | 190 €/anno |
 
-| App dedicata, web app | da 1.490 € | 250 €/anno |
-
-| App dedicata, iOS | da 2.900 € | 250 €/anno |
+| App dedicata (web app o iOS) | da 4.000 € | 250 €/anno |
 
 | Automazioni |
 
@@ -595,7 +593,7 @@ Cosa include
 ### App dedicata
 
 Con il tuo nome sopra.
-Web app da 1.490 €, iOS da 2.900 €
+Da 4.000 € (web app o iOS), poi 250 € l'anno
 Cosa include
 
 - Area clienti, ordini, tessera fedeltà, catalogo per agenti
@@ -870,7 +868,7 @@ Titolo: Catalogo B2B e app agenti per grossisti | 21Labs
 
 Aggiornato il 6 dicembre 2026 · Prezzi IVA inclusa
 
-Per grossisti, distributori e produttori 21Labs realizza un catalogo B2B con listini riservati da 3.500 € IVA inclusa: ogni rivenditore entra con il suo listino e ordina quando vuole. L'app per gli agenti parte da 2.900 €, l'assistente interno con IA da 1.490 €.
+Per grossisti, distributori e produttori 21Labs realizza un catalogo B2B con listini riservati da 3.500 € IVA inclusa: ogni rivenditore entra con il suo listino e ordina quando vuole. L'app per gli agenti parte da 4.000 €, l'assistente interno con IA da 1.490 €.
 
 ## Qual è il problema da risolvere?
 
@@ -879,7 +877,7 @@ Agenti e clienti ordinano al telefono e qualcuno ricopia tutto a mano. Il catalo
 ## Cosa possiamo fare per te?
 
 - Catalogo B2B con listini riservati: Ogni rivenditore entra con il suo listino e ordina quando vuole. L'ordine arriva già pronto per il magazzino. Da 3.500 €
-- App per gli agenti: Catalogo, giacenze e ordini dal tablet, anche dal cliente senza rete. Si sincronizza appena torna online. Da 2.900 €
+- App per gli agenti: Catalogo, giacenze e ordini dal tablet, anche dal cliente senza rete. Si sincronizza appena torna online. Da 4.000 €
 - Assistente interno con IA: Schede tecniche, procedure e listini: il personale chiede in chat e trova la risposta in un secondo. Da 1.490 €
 
 Grossisti, distributori, produttori alimentari e aziende con una rete di vendita.
@@ -889,7 +887,7 @@ Grossisti, distributori, produttori alimentari e aziende con una rete di vendita
 | Servizio | Prezzo, IVA inclusa |
 
 | Catalogo B2B con listini riservati | da 3.500 € |
-| App per gli agenti | da 2.900 € |
+| App per gli agenti | da 4.000 € |
 | Assistente interno con IA | da 1.490 € |
 | [Gestionale su misura](https://www.21labs.it/servizi/#gestionale) | da 1.500 €, poi 190 € l'anno |
 | [Automazioni per la tua azienda](https://www.21labs.it/servizi/#automazioni) | Una da 299 €, tre a 690 € |
@@ -1207,7 +1205,7 @@ Palestre, scuole di danza, arti marziali, piscine, academy e scuole di formazion
 | Iscrizione e pagamento online | da 1.290 € |
 | Abbonamenti con rinnovo automatico | da 39 €/mese |
 | Prenota il posto al corso | da 1.490 € |
-| [App dedicata](https://www.21labs.it/servizi/#app) | Web app da 1.490 €, iOS da 2.900 € |
+| [App dedicata](https://www.21labs.it/servizi/#app) | Da 4.000 € (web app o iOS), poi 250 € l'anno |
 | [Promemoria su WhatsApp](https://www.21labs.it/servizi/#promemoria) | da 39 €/mese |
 | [Contenuti social](https://www.21labs.it/servizi/#contenuti) | 390 € una tantum |
 | [Campagne Google e Meta](https://www.21labs.it/servizi/#campagne) | 199 €/mese, più 290 € di avvio |
@@ -1221,7 +1219,7 @@ Palestre, scuole di danza, arti marziali, piscine, academy e scuole di formazion
 ### App dedicata
 
 Con il tuo nome sopra.
-Web app da 1.490 €, iOS da 2.900 €
+Da 4.000 € (web app o iOS), poi 250 € l'anno
 Cosa include
 
 - Area clienti, ordini, tessera fedeltà, catalogo per agenti
@@ -1910,7 +1908,7 @@ Per grossisti, distributori e produttori ci sono due soluzioni dedicate:
 
 - catalogo B2B con listini riservati, da 3.500 €: ogni rivenditore entra con il suo listino e ordina quando vuole;
 
-- app per gli agenti, da 2.900 €: catalogo, giacenze e ordini dal tablet, anche senza rete.
+- app per gli agenti, da 4.000 €: catalogo, giacenze e ordini dal tablet, anche senza rete.
 
 ## Come si parte?
 
