@@ -60,7 +60,7 @@
   <h2>Dati raccolti: solo statistiche anonime</h2>
   <ul>
     <li><strong>Statistiche di utilizzo.</strong> Tramite Google Firebase Analytics registriamo eventi anonimi come visualizzazioni dei capi, swipe e clic verso i negozi (ad esempio capo, brand, categoria, negozio, prezzo). Non sono associati a un nome, a un'email o a un identificativo utente. Firebase usa un identificativo casuale di installazione, non collegato alla tua identità.</li>
-    <li><strong>Clic verso i negozi.</strong> Quando apri il sito di un negozio partner, salviamo un record anonimo con solo il capo, il negozio e l'orario del clic, sotto un codice casuale. Non contiene dati che ti identificano. Ci serve per sapere quali capi e negozi interessano e per verificare il funzionamento dei link di affiliazione.</li>
+    <li><strong>Clic verso i negozi (codice clic anonimo).</strong> Ogni volta che apri il sito di un negozio, l'app genera un nuovo codice casuale (UUID), diverso a ogni clic. Lo stesso codice viene aggiunto al link di affiliazione come sub-id per la rete (clickref su Awin, pubref su Partnerize) e salvato in Firestore insieme a capo, negozio e orario del clic. Il codice non contiene dati che ti identificano e non è collegato a un account, a un nome o a un'email. Ci serve per sapere quali capi e negozi interessano e per abbinare le commissioni segnalate dalle reti al clic che le ha generate.</li>
     <li><strong>Diagnostica degli arresti anomali.</strong> Se l'app si chiude in modo anomalo, Firebase Crashlytics invia un rapporto tecnico (ad esempio modello del dispositivo, versione di iOS e dell'app, punto del codice in cui si è verificato l'errore) che usiamo solo per correggere i problemi.</li>
     <li><strong>Messaggi che ci invii.</strong> Se ci scrivi per email, WhatsApp o telefono, trattiamo i recapiti e il contenuto del messaggio per risponderti.</li>
   </ul>
@@ -77,7 +77,7 @@
 
   <h2>Link di affiliazione e siti dei negozi</h2>
   <p>Quando tocchi Acquista, vanto apre la pagina del rivenditore o della boutique. L'acquisto, il pagamento, la spedizione e l'eventuale reso avvengono lì, non dentro vanto.</p>
-  <p>I link possono essere link di affiliazione. Reti come Awin, Partnerize e i negozi partner possono impostare cookie o tecnologie simili secondo le proprie informative. vanto non controlla quei cookie e non trasmette loro dati che ti identificano. Ti invitiamo a leggere la privacy policy del negozio e della rete prima di acquistare.</p>
+  <p>I link possono essere link di affiliazione. Reti come Awin, Partnerize e i negozi partner possono impostare cookie o tecnologie simili secondo le proprie informative. vanto non controlla quei cookie. Alle reti trasmettiamo solo il codice clic anonimo descritto sopra, che possono riportarci nei loro report sulle commissioni, e nessun dato che ti identifica. Ti invitiamo a leggere la privacy policy del negozio e della rete prima di acquistare.</p>
   <p>vanto può ricevere una commissione sugli acquisti fatti tramite i link presenti nell'app, senza costi aggiuntivi per te.</p>
 
   <h2>Fornitori</h2>
