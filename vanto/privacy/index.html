@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy | vanto.</title>
-<meta name="description" content="Informativa privacy di vanto, app iOS di 21Labs: nessun account, dati solo sul dispositivo, statistiche anonime, link di affiliazione e diritti GDPR.">
+<meta name="description" content="Informativa privacy di vanto, app iOS di 21Labs: nessun account, nessuno strumento di analisi, dati solo sul dispositivo, clic pseudonimi per le affiliazioni e diritti GDPR.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.21labs.it/vanto/privacy/">
 <meta name="theme-color" content="#F9F7F4">
@@ -34,7 +34,7 @@
   <h1>Privacy</h1>
   <p class="agg">Ultimo aggiornamento: 30 dicembre 2026</p>
   <div class="riquadro">
-    <p><strong>In breve:</strong> vanto non ha account né login. Swipe, Wishlist e preferenze restano solo sul tuo iPhone. Raccogliamo soltanto statistiche anonime su clic e utilizzo e diagnostica degli arresti anomali, non collegate alla tua identità e non usate per il tracciamento. Puoi cancellare tutto dal Profilo con «Cancella i miei dati» o disinstallando l'app.</p>
+    <p><strong>In breve:</strong> vanto non ha account né login e non contiene strumenti di analisi, di tracciamento o di diagnostica degli arresti anomali. Swipe, Wishlist e preferenze restano solo sul tuo iPhone. Quando apri un negozio registriamo un clic con un codice casuale (dato pseudonimo), che conserviamo per 24 mesi per calcolare le commissioni di affiliazione. Puoi cancellare i dati sul telefono dal Profilo con «Cancella i miei dati» o disinstallando l'app.</p>
   </div>
 
   <h2>Titolare del trattamento</h2>
@@ -55,45 +55,55 @@
     <li><strong>Swipe e Wishlist.</strong> I capi che scarti o salvi.</li>
     <li><strong>Preferenze e profilo di gusto.</strong> Scelte di onboarding, aspetto chiaro o scuro e i segnali che vanto usa per adattare feed e catalogo ai tuoi gusti.</li>
   </ul>
-  <p>Questi dati sono salvati solo nello spazio dell'app sul tuo iPhone. Non vengono inviati ai nostri server né a quelli di terzi, e noi non possiamo vederli.</p>
+  <p>Questi dati sono salvati solo nello spazio dell'app sul tuo iPhone e sono inclusi nel backup del dispositivo, se lo hai attivato. Non vengono inviati ai nostri server né a quelli di terzi, e noi non possiamo vederli. I suggerimenti del feed sono calcolati sul telefono.</p>
 
-  <h2>Dati raccolti: solo statistiche anonime</h2>
+  <h2>Cosa non usiamo</h2>
+  <p>L'app non contiene strumenti di statistica, di analisi del comportamento, di pubblicità o di diagnostica degli arresti anomali (ad esempio Firebase Analytics o Crashlytics). Non usa l'identificativo pubblicitario (IDFA), non ti chiede il permesso di tracciamento e non ti traccia tra app o siti di altre aziende. Non accede a posizione, contatti, foto o fotocamera.</p>
+
+  <h2>Dati che trattiamo</h2>
   <ul>
-    <li><strong>Statistiche di utilizzo.</strong> Tramite Google Firebase Analytics registriamo eventi anonimi come visualizzazioni dei capi, swipe e clic verso i negozi (ad esempio capo, brand, categoria, negozio, prezzo). Non sono associati a un nome, a un'email o a un identificativo utente. Firebase usa un identificativo casuale di installazione, non collegato alla tua identità.</li>
-    <li><strong>Clic verso i negozi (codice clic anonimo).</strong> Ogni volta che apri il sito di un negozio, l'app genera un nuovo codice casuale (UUID), diverso a ogni clic. Lo stesso codice viene aggiunto al link di affiliazione come sub-id per la rete (clickref su Awin, pubref su Partnerize) e salvato in Firestore insieme a capo, negozio e orario del clic. Il codice non contiene dati che ti identificano e non è collegato a un account, a un nome o a un'email. Ci serve per sapere quali capi e negozi interessano e per abbinare le commissioni segnalate dalle reti al clic che le ha generate.</li>
-    <li><strong>Diagnostica degli arresti anomali.</strong> Se l'app si chiude in modo anomalo, Firebase Crashlytics invia un rapporto tecnico (ad esempio modello del dispositivo, versione di iOS e dell'app, punto del codice in cui si è verificato l'errore) che usiamo solo per correggere i problemi.</li>
-    <li><strong>Messaggi che ci invii.</strong> Se ci scrivi per email, WhatsApp o telefono, trattiamo i recapiti e il contenuto del messaggio per risponderti.</li>
+    <li><strong>Clic verso i negozi (codice clic).</strong> Ogni volta che tocchi Acquista, l'app genera un nuovo codice casuale (UUID), diverso a ogni clic, e salva in Google Firestore un documento con solo questo codice, il capo, il negozio e l'orario del clic. Lo stesso codice viene aggiunto al link di affiliazione come sub-id per la rete (clickref su Awin). Il codice non contiene il tuo nome, la tua email o un identificativo del dispositivo e non è collegato a un account. È però un <strong>dato pseudonimo</strong>: se la rete o il negozio ci riportano una vendita con quel codice, possiamo collegare il clic a quell'ordine. Ci serve per sapere quali capi e negozi interessano e per abbinare le commissioni segnalate dalle reti al clic che le ha generate.</li>
+    <li><strong>Dati tecnici di connessione.</strong> Per mostrarti il catalogo l'app scarica i dati da Google Firebase. Le foto dei capi sono caricate direttamente dai server dei negozi o dei loro fornitori di immagini. Come per qualsiasi pagina web, questi server ricevono l'indirizzo IP del tuo dispositivo e dati tecnici della richiesta (ad esempio orario e versione dell'app o del sistema), secondo le loro informative. Noi non salviamo il tuo indirizzo IP.</li>
+    <li><strong>Messaggi che ci invii.</strong> Se ci scrivi per email, WhatsApp o telefono, anche tramite «Assistenza e segnalazioni» nel Profilo, trattiamo i recapiti e il contenuto del messaggio per risponderti.</li>
   </ul>
-  <p>Questi dati non sono collegati alla tua identità e non sono usati per tracciarti tra app o siti di altre aziende. vanto non usa l'identificativo pubblicitario (IDFA).</p>
 
   <h2>Perché li trattiamo</h2>
   <ul>
-    <li>Statistiche anonime e diagnostica: legittimo interesse a far funzionare, misurare e migliorare l'app (art. 6.1.f GDPR).</li>
+    <li>Registro dei clic e attribuzione delle commissioni: legittimo interesse a far funzionare il modello di affiliazione che rende vanto gratuita e a capire quali capi e negozi interessano (art. 6.1.f GDPR).</li>
+    <li>Dati tecnici di connessione: necessari per mostrarti catalogo e foto; legittimo interesse a far funzionare l'app in modo sicuro (art. 6.1.f).</li>
     <li>Rispondere a richieste di utenti, brand e boutique: misure precontrattuali o legittimo interesse a gestire i contatti (art. 6.1.b e 6.1.f).</li>
-    <li>Sicurezza e funzionamento di app e sito: legittimo interesse (art. 6.1.f).</li>
     <li>Obblighi di legge, se applicabili: art. 6.1.c.</li>
   </ul>
-  <p>Non vendiamo dati personali.</p>
+  <p>Non vendiamo dati personali e non li usiamo per pubblicità.</p>
 
   <h2>Link di affiliazione e siti dei negozi</h2>
   <p>Quando tocchi Acquista, vanto apre la pagina del rivenditore o della boutique. L'acquisto, il pagamento, la spedizione e l'eventuale reso avvengono lì, non dentro vanto.</p>
-  <p>I link possono essere link di affiliazione. Reti come Awin, Partnerize e i negozi partner possono impostare cookie o tecnologie simili secondo le proprie informative. vanto non controlla quei cookie. Alle reti trasmettiamo solo il codice clic anonimo descritto sopra, che possono riportarci nei loro report sulle commissioni, e nessun dato che ti identifica. Ti invitiamo a leggere la privacy policy del negozio e della rete prima di acquistare.</p>
-  <p>vanto può ricevere una commissione sugli acquisti fatti tramite i link presenti nell'app, senza costi aggiuntivi per te.</p>
+  <p>I link verso i negozi sono link di affiliazione. La rete di affiliazione (oggi Awin) e i negozi partner possono impostare cookie o tecnologie simili e trattare i dati della tua visita e del tuo acquisto secondo le proprie informative, come titolari autonomi. vanto non controlla quei cookie. Alla rete trasmettiamo solo il codice clic descritto sopra, che può riportarci nei suoi report sulle commissioni insieme a dati dell'ordine come importo e stato, senza nome, email o indirizzo. Ti invitiamo a leggere la privacy policy del negozio e la <a href="https://www.awin.com/it/privacy">privacy policy di Awin</a> prima di acquistare.</p>
+  <p>vanto riceve una commissione sugli acquisti fatti tramite i link presenti nell'app, senza costi aggiuntivi per te.</p>
 
   <h2>Fornitori</h2>
   <ul>
-    <li><strong>Google</strong> per Firebase: Firestore (catalogo e registro anonimo dei clic), Firebase Analytics e Firebase Crashlytics.</li>
+    <li><strong>Google</strong> per Firebase Cloud Firestore (catalogo e registro dei clic), come responsabile del trattamento. <a href="https://firebase.google.com/support/privacy">Privacy e sicurezza di Firebase</a> · <a href="https://policies.google.com/privacy?hl=it">Privacy policy di Google</a>.</li>
+    <li><strong>Awin</strong> come rete di affiliazione: <a href="https://www.awin.com/it/privacy">privacy policy di Awin</a>.</li>
     <li><strong>GitHub, Inc.</strong> per l'hosting di queste pagine pubbliche.</li>
     <li><strong>Apple</strong> per la distribuzione dell'app tramite App Store, secondo le regole di Apple.</li>
   </ul>
   <p>Alcuni fornitori possono trattare dati anche fuori dallo Spazio economico europeo. In quel caso il trasferimento avviene con le garanzie previste dal GDPR, come la decisione di adeguatezza sul Data Privacy Framework UE-USA o le clausole contrattuali standard, quando applicabili.</p>
 
+  <h2>Per quanto tempo li conserviamo</h2>
+  <ul>
+    <li><strong>Dati sul tuo iPhone</strong> (swipe, Wishlist, preferenze, profilo di gusto): finché non li cancelli o disinstalli l'app.</li>
+    <li><strong>Registro dei clic:</strong> 24 mesi dalla data del clic, il tempo necessario a riconciliare commissioni, storni e pagamenti con le reti di affiliazione. Poi lo cancelliamo.</li>
+    <li><strong>Messaggi di contatto:</strong> per il tempo necessario a gestire la richiesta e al massimo 24 mesi dall'ultimo scambio, salvo obblighi di legge.</li>
+  </ul>
+
   <h2>Cancellare i tuoi dati</h2>
   <p>Puoi cancellare in qualsiasi momento swipe, Wishlist, preferenze e profilo di gusto dall'app, nella sezione Profilo, con «Cancella i miei dati». Anche disinstallare vanto elimina tutti i dati salvati sul dispositivo.</p>
-  <p>Le statistiche anonime, i clic e i rapporti sugli arresti anomali già inviati non sono collegati a te, quindi non possiamo ritrovarli o attribuirli a una persona. Li conserviamo per il tempo utile all'analisi e secondo i tempi dei fornitori. I messaggi di contatto restano per il tempo necessario a gestirli.</p>
+  <p>«Cancella i miei dati» non elimina i clic già inviati: quei documenti non contengono nulla che li colleghi al tuo telefono, quindi l'app non può ritrovarli. Se conosci il codice di un clic o vuoi esercitare i tuoi diritti, scrivici e faremo il possibile per individuarlo.</p>
 
   <h2>I tuoi diritti</h2>
-  <p>Puoi chiedere accesso, rettifica, cancellazione, limitazione, opposizione e portabilità dei dati, nei casi previsti dagli articoli 15-22 del GDPR. Scrivi a <a href="mailto:21labsweb@gmail.com">21labsweb@gmail.com</a>. Rispondiamo entro 30 giorni.</p>
+  <p>Puoi chiedere accesso, rettifica, cancellazione, limitazione, opposizione e portabilità dei dati, nei casi previsti dagli articoli 15-22 del GDPR. Scrivi a <a href="mailto:21labsweb@gmail.com">21labsweb@gmail.com</a>. Rispondiamo senza ingiustificato ritardo e comunque entro un mese dalla richiesta, prorogabile di altri due mesi nei casi complessi previsti dall'art. 12 GDPR, con avviso entro il primo mese.</p>
+  <p>Poiché non raccogliamo nome, email o identificativi del dispositivo, potremmo non riuscire a ricondurre alcuni dati a te; in quel caso te lo diremo (art. 11 GDPR).</p>
   <p>Puoi anche proporre reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>).</p>
 
   <h2>Cookie su queste pagine</h2>
